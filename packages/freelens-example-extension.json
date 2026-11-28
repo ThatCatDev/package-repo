@@ -159,7 +159,7 @@
         {
           "name": "freelensapp-example-extension-2.1.0.tgz",
           "size": 21759,
-          "downloadCount": 1,
+          "downloadCount": 8,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0.tgz",
           "createdAt": "2026-11-21T13:59:18Z",
@@ -169,7 +169,7 @@
         {
           "name": "freelensapp-example-extension-2.1.0.tgz.sha256",
           "size": 106,
-          "downloadCount": 2,
+          "downloadCount": 9,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0.tgz.sha256",
           "createdAt": "2026-11-21T13:59:18Z",
@@ -1374,7 +1374,7 @@
       "releaseName": "v2.1.0",
       "size": 21759,
       "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0.tgz",
-      "downloadCount": 1,
+      "downloadCount": 8,
       "type": "tar.gz",
       "createdAt": "2026-11-21T13:59:18Z"
     },
@@ -1656,7 +1656,7 @@
       {
         "name": "freelensapp-example-extension-2.1.0.tgz",
         "size": 21759,
-        "downloadCount": 1,
+        "downloadCount": 8,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0.tgz",
         "createdAt": "2026-11-21T13:59:18Z",
@@ -1666,7 +1666,7 @@
       {
         "name": "freelensapp-example-extension-2.1.0.tgz.sha256",
         "size": 106,
-        "downloadCount": 2,
+        "downloadCount": 9,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0.tgz.sha256",
         "createdAt": "2026-11-21T13:59:18Z",
@@ -1677,5 +1677,5 @@
   },
   "totalReleases": 25,
   "hasTarFiles": true,
-  "lastScanned": "2026-11-28T18:21:43.416Z"
+  "lastScanned": "2026-11-28T23:46:29.852Z"
 }

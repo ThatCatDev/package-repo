@@ -183,7 +183,7 @@
         {
           "name": "freelensapp-agentbridge-extension-2.1.0.tgz",
           "size": 122617,
-          "downloadCount": 7,
+          "downloadCount": 8,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-agentbridge-extension/releases/download/v2.1.0/freelensapp-agentbridge-extension-2.1.0.tgz",
           "createdAt": "2026-11-08T17:03:49Z",
@@ -295,7 +295,7 @@
         {
           "name": "freelensapp-agentbridge-extension-1.3.0.tgz",
           "size": 9000601,
-          "downloadCount": 9,
+          "downloadCount": 10,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-agentbridge-extension/releases/download/v1.3.0/freelensapp-agentbridge-extension-1.3.0.tgz",
           "createdAt": "2026-09-25T18:48:39Z",
@@ -452,7 +452,7 @@
       "releaseName": "v2.1.0",
       "size": 122617,
       "downloadUrl": "https://github.com/freelensapp/freelens-agentbridge-extension/releases/download/v2.1.0/freelensapp-agentbridge-extension-2.1.0.tgz",
-      "downloadCount": 7,
+      "downloadCount": 8,
       "type": "tar.gz",
       "createdAt": "2026-11-08T17:03:49Z"
     },
@@ -472,7 +472,7 @@
       "releaseName": "v1.3.0",
       "size": 9000601,
       "downloadUrl": "https://github.com/freelensapp/freelens-agentbridge-extension/releases/download/v1.3.0/freelensapp-agentbridge-extension-1.3.0.tgz",
-      "downloadCount": 9,
+      "downloadCount": 10,
       "type": "tar.gz",
       "createdAt": "2026-09-25T18:48:39Z"
     },
@@ -524,7 +524,7 @@
       {
         "name": "freelensapp-agentbridge-extension-2.1.0.tgz",
         "size": 122617,
-        "downloadCount": 7,
+        "downloadCount": 8,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-agentbridge-extension/releases/download/v2.1.0/freelensapp-agentbridge-extension-2.1.0.tgz",
         "createdAt": "2026-11-08T17:03:49Z",
@@ -545,5 +545,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-11-28T18:21:55.418Z"
+  "lastScanned": "2026-11-28T23:46:40.270Z"
 }
