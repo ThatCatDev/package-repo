@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-21T23:04:27Z",
   "updatedAt": "2026-11-21T23:11:37Z",
-  "pushedAt": "2026-11-27T08:40:01Z",
+  "pushedAt": "2026-11-28T15:12:43Z",
   "defaultBranch": "main",
   "topics": [
     "capi",
@@ -82,9 +82,11 @@
       "test:real-project": "vitest run --config vitest.real-project.config.ts",
       "e2e:cluster:up": "node e2e/scripts/environment.mts up",
       "e2e:cluster:up:definitions": "node e2e/scripts/environment.mts up-definitions",
+      "e2e:cluster:up:kamaji": "node e2e/scripts/environment.mts up-kamaji",
       "e2e:cluster:down": "node e2e/scripts/environment.mts down",
       "e2e:pins:check": "node e2e/scripts/environment.mts check-pins",
       "e2e:fixtures:capture": "node e2e/scripts/environment.mts capture",
+      "e2e:fixtures:capture:kamaji": "node e2e/scripts/environment.mts capture-kamaji",
       "e2e:fixtures:up": "node e2e/scripts/environment.mts fixtures-up",
       "e2e:fixtures:down": "node e2e/scripts/environment.mts fixtures-down",
       "e2e:fixtures:check": "node e2e/scripts/environment.mts fixtures-check",
@@ -150,5 +152,5 @@
   "latestRelease": null,
   "totalReleases": 0,
   "hasTarFiles": false,
-  "lastScanned": "2026-11-28T10:29:45.389Z"
+  "lastScanned": "2026-11-28T18:22:16.464Z"
 }

@@ -215,7 +215,7 @@
     "description": "The method for building a Freelens extension with an AI coding agent",
     "stars": 1,
     "updatedAt": "2026-11-21T22:56:31Z",
-    "latestVersion": "v0.1.5",
+    "latestVersion": "v0.1.6",
     "hasReleases": true,
     "hasTarFiles": false
   },
@@ -332,13 +332,13 @@
   {
     "name": "freelens-istio-extension",
     "repoName": "freelens-istio-extension",
-    "fullName": "edwardccg/freelens-istio-extension",
-    "description": "Freelens extension for Istio service mesh visibility",
+    "fullName": "nidiodolfini/freelens-istio-extension",
+    "description": "Freelens extension for Istio",
     "stars": 0,
-    "updatedAt": "2026-05-07T17:50:51Z",
-    "latestVersion": "v0.1.0",
-    "hasReleases": true,
-    "hasTarFiles": true
+    "updatedAt": "2026-11-28T11:59:09Z",
+    "latestVersion": "2.0.0-0",
+    "hasReleases": false,
+    "hasTarFiles": false
   },
   {
     "name": "@mike-callahan/jobset-extension",
