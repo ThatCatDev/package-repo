@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-06-07T17:06:04Z",
   "updatedAt": "2026-11-11T16:00:16Z",
-  "pushedAt": "2026-11-28T15:13:08Z",
+  "pushedAt": "2026-11-29T16:52:14Z",
   "defaultBranch": "main",
   "topics": [
     "aws",
@@ -55,7 +55,7 @@
     ],
     "engines": {
       "node": ">= 24.0.0",
-      "freelens": "^2.0.0"
+      "freelens": "^2.1.0"
     },
     "copyright": "© 2025-2026 Freelens Authors",
     "license": "MIT",
@@ -418,5 +418,5 @@
   },
   "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-11-29T12:55:36.139Z"
+  "lastScanned": "2026-11-29T21:02:40.809Z"
 }

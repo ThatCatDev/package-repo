@@ -215,7 +215,7 @@
     "description": "The method for building a Freelens extension with an AI coding agent",
     "stars": 1,
     "updatedAt": "2026-11-21T22:56:31Z",
-    "latestVersion": "v0.1.6",
+    "latestVersion": "v0.1.7",
     "hasReleases": true,
     "hasTarFiles": false
   },
@@ -578,7 +578,7 @@
     "description": "Freelens extension for Velero",
     "stars": 4,
     "updatedAt": "2026-11-12T12:38:19Z",
-    "latestVersion": "v1.0.0",
+    "latestVersion": "v1.0.1",
     "hasReleases": true,
     "hasTarFiles": true
   },

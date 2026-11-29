@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-11T21:00:06Z",
   "updatedAt": "2026-11-14T11:36:34Z",
-  "pushedAt": "2026-11-29T12:30:53Z",
+  "pushedAt": "2026-11-29T14:49:23Z",
   "defaultBranch": "main",
   "topics": [
     "external-secrets",
@@ -45,7 +45,7 @@
     ],
     "engines": {
       "node": ">= 24.0.0",
-      "freelens": "^2.0.0"
+      "freelens": "^2.1.0"
     },
     "copyright": "© 2025-2026 Freelens Authors",
     "license": "MIT",
@@ -432,5 +432,5 @@
   },
   "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-11-29T12:56:04.854Z"
+  "lastScanned": "2026-11-29T21:03:13.475Z"
 }

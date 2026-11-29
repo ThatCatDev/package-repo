@@ -9,7 +9,7 @@
   "language": null,
   "createdAt": "2026-11-21T22:25:57Z",
   "updatedAt": "2026-11-21T22:56:31Z",
-  "pushedAt": "2026-11-28T12:01:58Z",
+  "pushedAt": "2026-11-29T14:31:35Z",
   "defaultBranch": "main",
   "topics": [
     "ai-agents",
@@ -30,6 +30,21 @@
   },
   "packageJson": null,
   "releases": [
+    {
+      "id": 462412354,
+      "tagName": "v0.1.7",
+      "name": "v0.1.7",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-11-29T14:31:23Z",
+      "publishedAt": "2026-11-29T14:31:35Z",
+      "body": "The host fills every shape of an icon with the color of the text, so a shape drawn as an outline says `style=\"fill:none\"`, and the icon is looked at in the sidebar of the application in a dark and in a light theme.\n",
+      "author": {
+        "login": "robertobandini",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/11294865?v=4"
+      },
+      "assets": []
+    },
     {
       "id": 461528159,
       "tagName": "v0.1.6",
@@ -138,6 +153,13 @@
   ],
   "tags": [
     {
+      "name": "v0.1.7",
+      "commitSha": "ff39fe53d5a813595ec77fd83090bfb697ab0365",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-extension-kit/commits/ff39fe53d5a813595ec77fd83090bfb697ab0365",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-extension-kit/zipball/refs/tags/v0.1.7",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-extension-kit/tarball/refs/tags/v0.1.7"
+    },
+    {
       "name": "v0.1.6",
       "commitSha": "9432251da07736ed1501f4800828ef5ffd23455e",
       "commitUrl": "https://api.github.com/repos/freelensapp/freelens-extension-kit/commits/9432251da07736ed1501f4800828ef5ffd23455e",
@@ -188,6 +210,13 @@
     }
   ],
   "versionHistory": [
+    {
+      "version": "v0.1.7",
+      "name": "v0.1.7",
+      "publishedAt": "2026-11-29T14:31:35Z",
+      "isPrerelease": false,
+      "notes": "The host fills every shape of an icon with the color of the text, so a shape drawn as an outline says `style=\"fill:none\"`, and the icon is looked at in the sidebar of the application in a dark and in a light theme.\n"
+    },
     {
       "version": "v0.1.6",
       "name": "v0.1.6",
@@ -240,21 +269,21 @@
   ],
   "tarFiles": [],
   "latestRelease": {
-    "id": 461528159,
-    "tagName": "v0.1.6",
-    "name": "v0.1.6",
+    "id": 462412354,
+    "tagName": "v0.1.7",
+    "name": "v0.1.7",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-11-28T12:01:40Z",
-    "publishedAt": "2026-11-28T12:01:58Z",
-    "body": "An extension follows the latest release of Freelens, with `engines.freelens`, the Freelens of the tests and the matrix of CI; a project that resumes after a pause brings in the rules given for every extension meanwhile; a planted run is written down as seen failing only once it ran; a session of two extensions together is written from a probe of both in the application; each screenshot of a run is looked at before it is posted, and a defect that only a screenshot shows gets a check that fails on it; the parts of a cell of a list stand apart.\n",
+    "createdAt": "2026-11-29T14:31:23Z",
+    "publishedAt": "2026-11-29T14:31:35Z",
+    "body": "The host fills every shape of an icon with the color of the text, so a shape drawn as an outline says `style=\"fill:none\"`, and the icon is looked at in the sidebar of the application in a dark and in a light theme.\n",
     "author": {
       "login": "robertobandini",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11294865?v=4"
     },
     "assets": []
   },
-  "totalReleases": 7,
+  "totalReleases": 8,
   "hasTarFiles": false,
-  "lastScanned": "2026-11-29T12:56:04.103Z"
+  "lastScanned": "2026-11-29T21:03:08.924Z"
 }

@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-09-05T18:44:25Z",
   "updatedAt": "2026-11-07T16:33:36Z",
-  "pushedAt": "2026-11-28T15:24:02Z",
+  "pushedAt": "2026-11-29T18:46:13Z",
   "defaultBranch": "main",
   "topics": [
     "apache-kafka",
@@ -47,7 +47,7 @@
     ],
     "engines": {
       "node": ">= 24.0.0",
-      "freelens": "^2.0.0"
+      "freelens": "^2.1.0"
     },
     "copyright": "© 2025-2026 Freelens Authors",
     "license": "MIT",
@@ -838,5 +838,5 @@
   },
   "totalReleases": 11,
   "hasTarFiles": true,
-  "lastScanned": "2026-11-29T12:55:41.830Z"
+  "lastScanned": "2026-11-29T21:02:46.199Z"
 }

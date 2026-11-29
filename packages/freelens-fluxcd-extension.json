@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-05-13T15:46:23Z",
   "updatedAt": "2026-11-12T16:42:17Z",
-  "pushedAt": "2026-11-29T06:32:54Z",
+  "pushedAt": "2026-11-29T18:33:52Z",
   "defaultBranch": "main",
   "topics": [
     "fluxcd",
@@ -190,7 +190,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.2.0.tgz",
           "size": 229454,
-          "downloadCount": 4,
+          "downloadCount": 9,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz",
           "createdAt": "2026-11-27T14:29:21Z",
@@ -200,7 +200,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.2.0.tgz.sha256",
           "size": 105,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz.sha256",
           "createdAt": "2026-11-27T14:29:21Z",
@@ -502,7 +502,7 @@
         {
           "name": "freelensapp-fluxcd-extension-5.2.1.tgz",
           "size": 288649,
-          "downloadCount": 128,
+          "downloadCount": 129,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v5.2.1/freelensapp-fluxcd-extension-5.2.1.tgz",
           "createdAt": "2025-11-26T23:21:41Z",
@@ -995,7 +995,7 @@
       "releaseName": "v6.2.0",
       "size": 229454,
       "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz",
-      "downloadCount": 4,
+      "downloadCount": 9,
       "type": "tar.gz",
       "createdAt": "2026-11-27T14:29:21Z"
     },
@@ -1065,7 +1065,7 @@
       "releaseName": "v5.2.1",
       "size": 288649,
       "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v5.2.1/freelensapp-fluxcd-extension-5.2.1.tgz",
-      "downloadCount": 128,
+      "downloadCount": 129,
       "type": "tar.gz",
       "createdAt": "2025-11-26T23:21:41Z"
     },
@@ -1217,7 +1217,7 @@
       {
         "name": "freelensapp-fluxcd-extension-6.2.0.tgz",
         "size": 229454,
-        "downloadCount": 4,
+        "downloadCount": 9,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz",
         "createdAt": "2026-11-27T14:29:21Z",
@@ -1227,7 +1227,7 @@
       {
         "name": "freelensapp-fluxcd-extension-6.2.0.tgz.sha256",
         "size": 105,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz.sha256",
         "createdAt": "2026-11-27T14:29:21Z",
@@ -1238,5 +1238,5 @@
   },
   "totalReleases": 17,
   "hasTarFiles": true,
-  "lastScanned": "2026-11-29T12:55:26.499Z"
+  "lastScanned": "2026-11-29T21:02:32.006Z"
 }

@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-04-23T16:59:51Z",
   "updatedAt": "2026-11-01T14:14:41Z",
-  "pushedAt": "2026-11-28T18:08:26Z",
+  "pushedAt": "2026-11-29T18:04:55Z",
   "defaultBranch": "main",
   "topics": [
     "force-graph",
@@ -44,7 +44,7 @@
     ],
     "engines": {
       "node": ">= 24.0.0",
-      "freelens": "^2.0.0"
+      "freelens": "^2.1.0"
     },
     "license": "MIT",
     "type": "module",
@@ -439,5 +439,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-11-29T12:55:34.175Z"
+  "lastScanned": "2026-11-29T21:02:39.065Z"
 }
