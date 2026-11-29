@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-11T21:00:06Z",
   "updatedAt": "2026-11-14T11:36:34Z",
-  "pushedAt": "2026-11-15T14:13:29Z",
+  "pushedAt": "2026-11-29T12:30:53Z",
   "defaultBranch": "main",
   "topics": [
     "external-secrets",
@@ -31,7 +31,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/eso-extension",
-    "version": "2.3.2-0",
+    "version": "2.3.2",
     "description": "Freelens extension for External Secrets Operator",
     "repository": {
       "type": "git",
@@ -127,6 +127,62 @@
     "packageManager": "pnpm@12.15.0+sha512.b3951d6d6ff4a9f13dc7cf56cd28d2b8eb37dbcc9c68e52e1e1191873ea9f82a017287ab50baadc5ccc494f036c67c0e47eb13608c2fa36f47711b61ea128e61"
   },
   "releases": [
+    {
+      "id": 462335116,
+      "tagName": "v2.3.2",
+      "name": "v2.3.2",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-11-29T12:30:38Z",
+      "publishedAt": "2026-11-29T12:31:34Z",
+      "body": "## Changes\n\n- The External Secrets icon in the cluster sidebar keeps its outline. Freelens fills every shape of an inline SVG icon, so the robot of the icon showed as a filled silhouette, without its password field. (#7)\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-eso-extension-2.3.2-spdx.json",
+          "size": 190168,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2-spdx.json",
+          "createdAt": "2026-11-29T12:31:34Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-eso-extension-2.3.2-spdx.json.sha256",
+          "size": 108,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2-spdx.json.sha256",
+          "createdAt": "2026-11-29T12:31:34Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-eso-extension-2.3.2.tgz",
+          "size": 44138,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2.tgz",
+          "createdAt": "2026-11-29T12:31:34Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-eso-extension-2.3.2.tgz.sha256",
+          "size": 102,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2.tgz.sha256",
+          "createdAt": "2026-11-29T12:31:34Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
     {
       "id": 446109228,
       "tagName": "v2.3.2-0",
@@ -242,6 +298,13 @@
   ],
   "tags": [
     {
+      "name": "v2.3.2",
+      "commitSha": "96adb532b00e3a42a6a0dc42cc18ca21a9463842",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-eso-extension/commits/96adb532b00e3a42a6a0dc42cc18ca21a9463842",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-eso-extension/zipball/refs/tags/v2.3.2",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-eso-extension/tarball/refs/tags/v2.3.2"
+    },
+    {
       "name": "v2.3.2-0",
       "commitSha": "87cd48a73d4aed8330ac7035f33ab68d06575e14",
       "commitUrl": "https://api.github.com/repos/freelensapp/freelens-eso-extension/commits/87cd48a73d4aed8330ac7035f33ab68d06575e14",
@@ -258,6 +321,13 @@
   ],
   "versionHistory": [
     {
+      "version": "v2.3.2",
+      "name": "v2.3.2",
+      "publishedAt": "2026-11-29T12:31:34Z",
+      "isPrerelease": false,
+      "notes": "## Changes\n\n- The External Secrets icon in the cluster sidebar keeps its outline. Freelens fills every shape of an inline SVG icon, so the robot of the icon showed as a filled silhouette, without its password field. (#7)\n"
+    },
+    {
       "version": "v2.3.2-0",
       "name": "v2.3.2-0",
       "publishedAt": "2026-11-15T14:14:05Z",
@@ -273,6 +343,16 @@
     }
   ],
   "tarFiles": [
+    {
+      "filename": "freelensapp-eso-extension-2.3.2.tgz",
+      "releaseTag": "v2.3.2",
+      "releaseName": "v2.3.2",
+      "size": 44138,
+      "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2.tgz",
+      "downloadCount": 2,
+      "type": "tar.gz",
+      "createdAt": "2026-11-29T12:31:34Z"
+    },
     {
       "filename": "freelensapp-eso-extension-2.3.2-0.tgz",
       "releaseTag": "v2.3.2-0",
@@ -295,62 +375,62 @@
     }
   ],
   "latestRelease": {
-    "id": 445395233,
-    "tagName": "v2.3.1",
-    "name": "v2.3.1",
+    "id": 462335116,
+    "tagName": "v2.3.2",
+    "name": "v2.3.2",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-11-14T15:31:57Z",
-    "publishedAt": "2026-11-14T15:32:49Z",
-    "body": null,
+    "createdAt": "2026-11-29T12:30:38Z",
+    "publishedAt": "2026-11-29T12:31:34Z",
+    "body": "## Changes\n\n- The External Secrets icon in the cluster sidebar keeps its outline. Freelens fills every shape of an inline SVG icon, so the robot of the icon showed as a filled silhouette, without its password field. (#7)\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelensapp-eso-extension-2.3.1-spdx.json",
+        "name": "freelensapp-eso-extension-2.3.2-spdx.json",
         "size": 190168,
         "downloadCount": 1,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.1/freelensapp-eso-extension-2.3.1-spdx.json",
-        "createdAt": "2026-11-14T15:32:48Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2-spdx.json",
+        "createdAt": "2026-11-29T12:31:34Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-eso-extension-2.3.1-spdx.json.sha256",
+        "name": "freelensapp-eso-extension-2.3.2-spdx.json.sha256",
         "size": 108,
         "downloadCount": 1,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.1/freelensapp-eso-extension-2.3.1-spdx.json.sha256",
-        "createdAt": "2026-11-14T15:32:48Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2-spdx.json.sha256",
+        "createdAt": "2026-11-29T12:31:34Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-eso-extension-2.3.1.tgz",
-        "size": 44132,
-        "downloadCount": 15,
+        "name": "freelensapp-eso-extension-2.3.2.tgz",
+        "size": 44138,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.1/freelensapp-eso-extension-2.3.1.tgz",
-        "createdAt": "2026-11-14T15:32:48Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2.tgz",
+        "createdAt": "2026-11-29T12:31:34Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelensapp-eso-extension-2.3.1.tgz.sha256",
+        "name": "freelensapp-eso-extension-2.3.2.tgz.sha256",
         "size": 102,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.1/freelensapp-eso-extension-2.3.1.tgz.sha256",
-        "createdAt": "2026-11-14T15:32:48Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2.tgz.sha256",
+        "createdAt": "2026-11-29T12:31:34Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 2,
+  "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-11-29T03:58:09.396Z"
+  "lastScanned": "2026-11-29T12:56:04.854Z"
 }
