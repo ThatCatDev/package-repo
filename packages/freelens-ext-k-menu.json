@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-11-20T13:16:49Z",
   "updatedAt": "2025-11-24T03:27:11Z",
-  "pushedAt": "2025-11-24T03:27:09Z",
+  "pushedAt": "2026-11-30T18:13:29Z",
   "defaultBranch": "main",
   "topics": [],
   "license": "MIT",
@@ -25,24 +25,25 @@
   },
   "packageJson": {
     "name": "@thatcatdev/k-menu",
-    "version": "1.0.3",
+    "version": "2.0.0",
     "description": "K-Menu: A powerful command palette for Freelens",
     "repository": {
       "type": "git",
       "url": "git+https://github.com/ThatCatDev/freelens-ext-k-menu.git",
       "directory": "."
     },
-    "main": "out/main/index.js",
-    "renderer": "out/renderer/index.js",
+    "main": "dist/main.js",
+    "renderer": "dist/renderer.js",
     "files": [
-      "out/**/*"
+      "dist/**/*"
     ],
     "engines": {
-      "node": ">= 22.16.0",
-      "freelens": "^1.6.0"
+      "node": ">= 24.0.0",
+      "freelens": "^2.0.0"
     },
     "copyright": "© 2025 James Trotter",
     "license": "MIT",
+    "type": "module",
     "author": {
       "name": "James Trotter",
       "email": "jamestrotter@users.noreply.github.com"
@@ -52,65 +53,67 @@
       "registry": "https://registry.npmjs.org/"
     },
     "scripts": {
-      "biome": "corepack pnpm dlx @biomejs/biome@2.3.6",
-      "biome:check": "corepack pnpm biome check",
-      "biome:fix": "corepack pnpm biome check --fix",
-      "biome:migrate": "corepack pnpm biome migrate --write",
-      "prettier": "corepack pnpm dlx prettier@3.6.2",
-      "prettier:check": "corepack pnpm prettier --check .",
-      "prettier:fix": "corepack pnpm prettier --write .",
-      "trunk": "corepack pnpm dlx @trunkio/launcher@1.3.4",
-      "trunk:check": "corepack pnpm trunk check",
-      "trunk:check:all": "corepack pnpm trunk check --all",
-      "trunk:fix": "corepack pnpm trunk check --fix",
-      "trunk:fix:all": "corepack pnpm trunk check --fix --all",
-      "lint": "corepack pnpm lint:check",
-      "lint:check": "corepack pnpm \"/^(biome|prettier):check\\$/\"",
-      "lint:fix": "corepack pnpm \"/^(biome|prettier):fix\\$/\"",
-      "knip": "corepack pnpm dlx knip@5.70.0 --dependencies --no-gitignore",
-      "knip:check": "corepack pnpm \"/^knip:(development|production)\\$/\"",
-      "knip:development": "corepack pnpm knip",
-      "knip:production": "corepack pnpm knip --production --strict",
-      "type:check": "tsc --noEmit -p tsconfig.json --composite false",
-      "prebuild": "corepack pnpm type:check",
-      "build": "electron-vite build",
-      "build:production": "VITE_PRESERVE_MODULES=false electron-vite build",
-      "build:force": "electron-vite build",
-      "bump-version": "corepack pnpm version --no-commit-hooks --no-git-tag-version",
-      "pack:dev": "corepack pnpm bump-version prerelease && corepack pnpm build:force && corepack pnpm build && corepack pnpm clean:tgz && corepack pnpm pack && corepack pnpm dlx shx@0.4.0 ls \"$PWD/*.tgz\"",
-      "dev": "./scripts/dev-watch.sh",
-      "install:freelens": "./scripts/install-to-freelens.sh",
-      "uninstall:freelens": "./scripts/uninstall-from-freelens.sh",
-      "clean": "corepack pnpm clean:out",
-      "clean:dts": "corepack pnpm dlx shx@0.4.0 rm -f \"src/**/*.scss.d.ts\"",
-      "clean:node_modules": "corepack pnpm dlx shx@0.4.0 rm -rf node_modules",
-      "clean:out": "corepack pnpm dlx shx@0.4.0 rm -rf out",
-      "clean:tgz": "corepack pnpm dlx shx@0.4.0 rm -f \"*.tgz\"",
-      "clean:all": "corepack pnpm \"/^clean:(dts|node_modules|out|tgz)\\$/\"",
-      "postupdate": "corepack pnpm biome:migrate",
+      "biome": "pnpm dlx @biomejs/biome@2.6.8",
+      "biome:check": "pnpm biome check",
+      "biome:fix": "pnpm biome check --fix",
+      "biome:migrate": "pnpm biome migrate --write",
+      "trunk": "pnpm dlx @trunkio/launcher@1.3.4",
+      "trunk:check": "pnpm trunk check",
+      "trunk:check:all": "pnpm trunk check --all",
+      "trunk:fix": "pnpm trunk check --fix",
+      "trunk:fix:all": "pnpm trunk check --fix --all",
+      "lint": "pnpm lint:check",
+      "lint:check": "pnpm biome:check",
+      "lint:fix": "pnpm biome:fix",
+      "knip": "pnpm dlx knip@6.45.1 --dependencies --files --no-gitignore --no-config-hints",
+      "knip:check": "pnpm \"/^knip:(development|production)\\$/\"",
+      "knip:development": "pnpm knip",
+      "knip:production": "pnpm knip --production --strict",
+      "test": "pnpm test:unit",
+      "test:unit": "vitest run",
+      "type:check": "pnpm type:check:sources && pnpm type:check:tests && pnpm type:check:tooling",
+      "type:check:sources": "tsc -p src/main && tsc -p src/renderer",
+      "type:check:tests": "tsc -p src/tsconfig.json",
+      "type:check:tooling": "tsc -p tsconfig.json",
+      "build": "vite build && vite build --mode main",
+      "dev": "pnpm \"/^dev:(renderer|main)\\$/\"",
+      "dev:main": "vite build --watch --mode main",
+      "dev:renderer": "vite build --watch --no-emptyOutDir",
+      "bump-version": "pnpm version --no-commit-hooks --no-git-checks --no-git-tag-version",
+      "pack:dev": "pnpm bump-version prerelease && pnpm build && pnpm clean:tgz && pnpm pack && pnpm dlx shx@0.4.0 ls \"$PWD/*.tgz\"",
+      "clean": "pnpm clean:dist",
+      "clean:dist": "pnpm dlx shx@0.4.0 rm -rf dist",
+      "clean:dts": "pnpm dlx shx@0.4.0 rm -f \"src/**/*.d.css.ts\" \"src/**/*.d.scss.ts\"",
+      "clean:node_modules": "pnpm dlx shx@0.4.0 rm -rf node_modules",
+      "clean:tgz": "pnpm dlx shx@0.4.0 rm -f \"*.tgz\"",
+      "clean:all": "pnpm \"/^clean:(dist|dts|node_modules|tgz)\\$/\"",
       "semantic-release": "semantic-release"
     },
     "devDependencies": {
-      "@babel/plugin-proposal-decorators": "^7.28.0",
-      "@electron-toolkit/tsconfig": "^2.0.0",
-      "@freelensapp/extensions": "^1.6.1",
+      "@freelensapp/extensions": "2.1.0",
       "@semantic-release/changelog": "^6.0.3",
+      "@semantic-release/exec": "7.1.0",
       "@semantic-release/git": "^10.0.1",
       "@semantic-release/github": "^12.0.2",
       "@semantic-release/npm": "^13.1.2",
-      "@types/node": "~22.15.35",
-      "@types/react": "^17.0.90",
-      "@vitejs/plugin-react": "^5.1.1",
-      "electron-vite": "^4.0.1",
-      "mobx": "6.13.7",
-      "mobx-react": "7.6.0",
-      "react": "17.0.2",
-      "sass": "^1.94.1",
+      "@testing-library/dom": "10.4.2",
+      "@testing-library/react": "16.3.3",
+      "@types/node": "24.19.2",
+      "@types/react": "19.3.0",
+      "@types/react-dom": "19.3.0",
+      "@vitejs/plugin-react": "6.3.0",
+      "electron": "44.11.5",
+      "esbuild": "0.28.2",
+      "jsdom": "31.0.1",
+      "mobx": "7.1.7",
+      "mobx-react": "10.0.4",
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "sass-embedded": "1.108.2",
       "semantic-release": "^25.0.2",
-      "typescript": "5.9.3",
-      "vite": "^7.2.2",
-      "vite-plugin-external": "^6.2.2",
-      "vite-plugin-sass-dts": "^1.3.34"
+      "typescript": "7.0.2",
+      "vite": "8.3.8",
+      "vitest": "5.1.1"
     },
     "keywords": [
       "extension",
@@ -121,9 +124,45 @@
       "kubernetes",
       "navigation"
     ],
-    "packageManager": "pnpm@10.22.0"
+    "packageManager": "pnpm@12.23.0"
   },
   "releases": [
+    {
+      "id": 463759746,
+      "tagName": "v2.0.0",
+      "name": "v2.0.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-11-30T18:13:25Z",
+      "publishedAt": "2026-11-30T18:13:32Z",
+      "body": "# [2.0.0](https://github.com/ThatCatDev/freelens-ext-k-menu/compare/v1.0.3...v2.0.0) (2026-11-30)\n\n\n* feat!: require Freelens 2 ([3d59f0a](https://github.com/ThatCatDev/freelens-ext-k-menu/commit/3d59f0a642ec591eb1ded38b66af0a014117d842))\n\n\n### BREAKING CHANGES\n\n* requires Freelens >= 2.0.0.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "thatcatdev-k-menu-2.0.0.tgz",
+          "size": 58965,
+          "downloadCount": 0,
+          "contentType": "text/plain",
+          "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.0/thatcatdev-k-menu-2.0.0.tgz",
+          "createdAt": "2026-11-30T18:13:30Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "thatcatdev-k-menu-2.0.0.tgz.sha256",
+          "size": 94,
+          "downloadCount": 0,
+          "contentType": "text/plain",
+          "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.0/thatcatdev-k-menu-2.0.0.tgz.sha256",
+          "createdAt": "2026-11-30T18:13:31Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
     {
       "id": 264671929,
       "tagName": "v1.0.3",
@@ -209,6 +248,13 @@
   ],
   "tags": [
     {
+      "name": "v2.0.0",
+      "commitSha": "e020460c8bd58d92090c7561c9e550bcf38b0f8a",
+      "commitUrl": "https://api.github.com/repos/ThatCatDev/freelens-ext-k-menu/commits/e020460c8bd58d92090c7561c9e550bcf38b0f8a",
+      "zipballUrl": "https://api.github.com/repos/ThatCatDev/freelens-ext-k-menu/zipball/refs/tags/v2.0.0",
+      "tarballUrl": "https://api.github.com/repos/ThatCatDev/freelens-ext-k-menu/tarball/refs/tags/v2.0.0"
+    },
+    {
       "name": "v1.0.3",
       "commitSha": "44add2799869d6059207e9220330a9a40754469a",
       "commitUrl": "https://api.github.com/repos/ThatCatDev/freelens-ext-k-menu/commits/44add2799869d6059207e9220330a9a40754469a",
@@ -238,6 +284,13 @@
     }
   ],
   "versionHistory": [
+    {
+      "version": "v2.0.0",
+      "name": "v2.0.0",
+      "publishedAt": "2026-11-30T18:13:32Z",
+      "isPrerelease": false,
+      "notes": "# [2.0.0](https://github.com/ThatCatDev/freelens-ext-k-menu/compare/v1.0.3...v2.0.0) (2026-11-30)\n\n\n* feat!: require Freelens 2 ([3d59f0a](https://github.com/ThatCatDev/freelens-ext-k-menu/commit/3d59f0a642ec591eb1ded38b66af0a014117d842))\n\n\n### BREAKING CHANGES\n\n* requires Freelens >= 2.0.0.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
+    },
     {
       "version": "v1.0.3",
       "name": "v1.0.3",
@@ -269,6 +322,16 @@
   ],
   "tarFiles": [
     {
+      "filename": "thatcatdev-k-menu-2.0.0.tgz",
+      "releaseTag": "v2.0.0",
+      "releaseName": "v2.0.0",
+      "size": 58965,
+      "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.0/thatcatdev-k-menu-2.0.0.tgz",
+      "downloadCount": 0,
+      "type": "tar.gz",
+      "createdAt": "2026-11-30T18:13:30Z"
+    },
+    {
       "filename": "thatcatdev-k-menu-1.0.3.tgz",
       "releaseTag": "v1.0.3",
       "releaseName": "v1.0.3",
@@ -290,32 +353,42 @@
     }
   ],
   "latestRelease": {
-    "id": 264671929,
-    "tagName": "v1.0.3",
-    "name": "v1.0.3",
+    "id": 463759746,
+    "tagName": "v2.0.0",
+    "name": "v2.0.0",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2025-11-24T03:27:07Z",
-    "publishedAt": "2025-11-24T03:27:11Z",
-    "body": "## [1.0.3](https://github.com/ThatCatDev/freelens-ext-k-menu/compare/v1.0.2...v1.0.3) (2025-11-24)\n\n\n### Bug Fixes\n\n* release name ([8bfd8a5](https://github.com/ThatCatDev/freelens-ext-k-menu/commit/8bfd8a5f02ec97550a800ac5ff7002f20b1f61e0))\n\n\n\n",
+    "createdAt": "2026-11-30T18:13:25Z",
+    "publishedAt": "2026-11-30T18:13:32Z",
+    "body": "# [2.0.0](https://github.com/ThatCatDev/freelens-ext-k-menu/compare/v1.0.3...v2.0.0) (2026-11-30)\n\n\n* feat!: require Freelens 2 ([3d59f0a](https://github.com/ThatCatDev/freelens-ext-k-menu/commit/3d59f0a642ec591eb1ded38b66af0a014117d842))\n\n\n### BREAKING CHANGES\n\n* requires Freelens >= 2.0.0.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "thatcatdev-k-menu-1.0.3.tgz",
-        "size": 66621,
-        "downloadCount": 5,
+        "name": "thatcatdev-k-menu-2.0.0.tgz",
+        "size": 58965,
+        "downloadCount": 0,
         "contentType": "text/plain",
-        "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v1.0.3/thatcatdev-k-menu-1.0.3.tgz",
-        "createdAt": "2025-11-24T03:27:10Z",
+        "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.0/thatcatdev-k-menu-2.0.0.tgz",
+        "createdAt": "2026-11-30T18:13:30Z",
         "isTarGz": true,
+        "isTar": false
+      },
+      {
+        "name": "thatcatdev-k-menu-2.0.0.tgz.sha256",
+        "size": 94,
+        "downloadCount": 0,
+        "contentType": "text/plain",
+        "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.0/thatcatdev-k-menu-2.0.0.tgz.sha256",
+        "createdAt": "2026-11-30T18:13:31Z",
+        "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 4,
+  "totalReleases": 5,
   "hasTarFiles": true,
-  "lastScanned": "2026-11-30T12:13:50.737Z"
+  "lastScanned": "2026-11-30T18:16:25.436Z"
 }
