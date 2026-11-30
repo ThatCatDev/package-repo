@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-11-20T13:16:49Z",
   "updatedAt": "2025-11-24T03:27:11Z",
-  "pushedAt": "2026-11-30T18:13:29Z",
+  "pushedAt": "2026-11-30T19:18:32Z",
   "defaultBranch": "main",
   "topics": [],
   "license": "MIT",
@@ -25,7 +25,7 @@
   },
   "packageJson": {
     "name": "@thatcatdev/k-menu",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "K-Menu: A powerful command palette for Freelens",
     "repository": {
       "type": "git",
@@ -128,6 +128,42 @@
   },
   "releases": [
     {
+      "id": 463830442,
+      "tagName": "v2.0.1",
+      "name": "v2.0.1",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-11-30T19:18:29Z",
+      "publishedAt": "2026-11-30T19:18:35Z",
+      "body": "## [2.0.1](https://github.com/ThatCatDev/freelens-ext-k-menu/compare/v2.0.0...v2.0.1) (2026-11-30)\n\n\n### Bug Fixes\n\n* palette stuck on \"Loading resources...\", wrong context and broken actions ([#2](https://github.com/ThatCatDev/freelens-ext-k-menu/issues/2)) ([b11c3eb](https://github.com/ThatCatDev/freelens-ext-k-menu/commit/b11c3eb96e1d31005097fd45f3ad7ea6fb826316))\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "thatcatdev-k-menu-2.0.1.tgz",
+          "size": 60629,
+          "downloadCount": 1,
+          "contentType": "text/plain",
+          "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.1/thatcatdev-k-menu-2.0.1.tgz",
+          "createdAt": "2026-11-30T19:18:33Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "thatcatdev-k-menu-2.0.1.tgz.sha256",
+          "size": 94,
+          "downloadCount": 1,
+          "contentType": "text/plain",
+          "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.1/thatcatdev-k-menu-2.0.1.tgz.sha256",
+          "createdAt": "2026-11-30T19:18:34Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
+    {
       "id": 463759746,
       "tagName": "v2.0.0",
       "name": "v2.0.0",
@@ -144,7 +180,7 @@
         {
           "name": "thatcatdev-k-menu-2.0.0.tgz",
           "size": 58965,
-          "downloadCount": 0,
+          "downloadCount": 2,
           "contentType": "text/plain",
           "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.0/thatcatdev-k-menu-2.0.0.tgz",
           "createdAt": "2026-11-30T18:13:30Z",
@@ -154,7 +190,7 @@
         {
           "name": "thatcatdev-k-menu-2.0.0.tgz.sha256",
           "size": 94,
-          "downloadCount": 0,
+          "downloadCount": 2,
           "contentType": "text/plain",
           "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.0/thatcatdev-k-menu-2.0.0.tgz.sha256",
           "createdAt": "2026-11-30T18:13:31Z",
@@ -180,7 +216,7 @@
         {
           "name": "thatcatdev-k-menu-1.0.3.tgz",
           "size": 66621,
-          "downloadCount": 5,
+          "downloadCount": 7,
           "contentType": "text/plain",
           "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v1.0.3/thatcatdev-k-menu-1.0.3.tgz",
           "createdAt": "2025-11-24T03:27:10Z",
@@ -206,7 +242,7 @@
         {
           "name": "thatcatdev-k-menu-1.0.2.tgz",
           "size": 66623,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "text/plain",
           "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v1.0.2/thatcatdev-k-menu-1.0.2.tgz",
           "createdAt": "2025-11-24T03:22:33Z",
@@ -248,6 +284,13 @@
   ],
   "tags": [
     {
+      "name": "v2.0.1",
+      "commitSha": "40767e3438538d557fc9b86d69c113276cbd0879",
+      "commitUrl": "https://api.github.com/repos/ThatCatDev/freelens-ext-k-menu/commits/40767e3438538d557fc9b86d69c113276cbd0879",
+      "zipballUrl": "https://api.github.com/repos/ThatCatDev/freelens-ext-k-menu/zipball/refs/tags/v2.0.1",
+      "tarballUrl": "https://api.github.com/repos/ThatCatDev/freelens-ext-k-menu/tarball/refs/tags/v2.0.1"
+    },
+    {
       "name": "v2.0.0",
       "commitSha": "e020460c8bd58d92090c7561c9e550bcf38b0f8a",
       "commitUrl": "https://api.github.com/repos/ThatCatDev/freelens-ext-k-menu/commits/e020460c8bd58d92090c7561c9e550bcf38b0f8a",
@@ -284,6 +327,13 @@
     }
   ],
   "versionHistory": [
+    {
+      "version": "v2.0.1",
+      "name": "v2.0.1",
+      "publishedAt": "2026-11-30T19:18:35Z",
+      "isPrerelease": false,
+      "notes": "## [2.0.1](https://github.com/ThatCatDev/freelens-ext-k-menu/compare/v2.0.0...v2.0.1) (2026-11-30)\n\n\n### Bug Fixes\n\n* palette stuck on \"Loading resources...\", wrong context and broken actions ([#2](https://github.com/ThatCatDev/freelens-ext-k-menu/issues/2)) ([b11c3eb](https://github.com/ThatCatDev/freelens-ext-k-menu/commit/b11c3eb96e1d31005097fd45f3ad7ea6fb826316))\n"
+    },
     {
       "version": "v2.0.0",
       "name": "v2.0.0",
@@ -322,12 +372,22 @@
   ],
   "tarFiles": [
     {
+      "filename": "thatcatdev-k-menu-2.0.1.tgz",
+      "releaseTag": "v2.0.1",
+      "releaseName": "v2.0.1",
+      "size": 60629,
+      "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.1/thatcatdev-k-menu-2.0.1.tgz",
+      "downloadCount": 1,
+      "type": "tar.gz",
+      "createdAt": "2026-11-30T19:18:33Z"
+    },
+    {
       "filename": "thatcatdev-k-menu-2.0.0.tgz",
       "releaseTag": "v2.0.0",
       "releaseName": "v2.0.0",
       "size": 58965,
       "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.0/thatcatdev-k-menu-2.0.0.tgz",
-      "downloadCount": 0,
+      "downloadCount": 2,
       "type": "tar.gz",
       "createdAt": "2026-11-30T18:13:30Z"
     },
@@ -337,7 +397,7 @@
       "releaseName": "v1.0.3",
       "size": 66621,
       "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v1.0.3/thatcatdev-k-menu-1.0.3.tgz",
-      "downloadCount": 5,
+      "downloadCount": 7,
       "type": "tar.gz",
       "createdAt": "2025-11-24T03:27:10Z"
     },
@@ -347,48 +407,48 @@
       "releaseName": "v1.0.2",
       "size": 66623,
       "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v1.0.2/thatcatdev-k-menu-1.0.2.tgz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "type": "tar.gz",
       "createdAt": "2025-11-24T03:22:33Z"
     }
   ],
   "latestRelease": {
-    "id": 463759746,
-    "tagName": "v2.0.0",
-    "name": "v2.0.0",
+    "id": 463830442,
+    "tagName": "v2.0.1",
+    "name": "v2.0.1",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-11-30T18:13:25Z",
-    "publishedAt": "2026-11-30T18:13:32Z",
-    "body": "# [2.0.0](https://github.com/ThatCatDev/freelens-ext-k-menu/compare/v1.0.3...v2.0.0) (2026-11-30)\n\n\n* feat!: require Freelens 2 ([3d59f0a](https://github.com/ThatCatDev/freelens-ext-k-menu/commit/3d59f0a642ec591eb1ded38b66af0a014117d842))\n\n\n### BREAKING CHANGES\n\n* requires Freelens >= 2.0.0.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n",
+    "createdAt": "2026-11-30T19:18:29Z",
+    "publishedAt": "2026-11-30T19:18:35Z",
+    "body": "## [2.0.1](https://github.com/ThatCatDev/freelens-ext-k-menu/compare/v2.0.0...v2.0.1) (2026-11-30)\n\n\n### Bug Fixes\n\n* palette stuck on \"Loading resources...\", wrong context and broken actions ([#2](https://github.com/ThatCatDev/freelens-ext-k-menu/issues/2)) ([b11c3eb](https://github.com/ThatCatDev/freelens-ext-k-menu/commit/b11c3eb96e1d31005097fd45f3ad7ea6fb826316))\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "thatcatdev-k-menu-2.0.0.tgz",
-        "size": 58965,
-        "downloadCount": 0,
+        "name": "thatcatdev-k-menu-2.0.1.tgz",
+        "size": 60629,
+        "downloadCount": 1,
         "contentType": "text/plain",
-        "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.0/thatcatdev-k-menu-2.0.0.tgz",
-        "createdAt": "2026-11-30T18:13:30Z",
+        "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.1/thatcatdev-k-menu-2.0.1.tgz",
+        "createdAt": "2026-11-30T19:18:33Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "thatcatdev-k-menu-2.0.0.tgz.sha256",
+        "name": "thatcatdev-k-menu-2.0.1.tgz.sha256",
         "size": 94,
-        "downloadCount": 0,
+        "downloadCount": 1,
         "contentType": "text/plain",
-        "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.0/thatcatdev-k-menu-2.0.0.tgz.sha256",
-        "createdAt": "2026-11-30T18:13:31Z",
+        "downloadUrl": "https://github.com/ThatCatDev/freelens-ext-k-menu/releases/download/v2.0.1/thatcatdev-k-menu-2.0.1.tgz.sha256",
+        "createdAt": "2026-11-30T19:18:34Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 5,
+  "totalReleases": 6,
   "hasTarFiles": true,
-  "lastScanned": "2026-11-30T18:16:25.436Z"
+  "lastScanned": "2026-11-30T19:41:50.228Z"
 }
