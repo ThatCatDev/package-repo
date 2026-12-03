@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-21T23:04:27Z",
   "updatedAt": "2026-11-21T23:11:37Z",
-  "pushedAt": "2026-12-02T12:55:38Z",
+  "pushedAt": "2026-12-03T16:59:34Z",
   "defaultBranch": "main",
   "topics": [
     "capi",
@@ -79,10 +79,12 @@
       "test:unit": "vitest run",
       "test:integration": "vitest run --config vitest.integration.config.ts",
       "test:integration:real-project": "vitest run --config vitest.integration-real-project.config.ts",
+      "test:integration:large": "vitest run --config vitest.integration-large.config.ts",
       "test:real-project": "vitest run --config vitest.real-project.config.ts",
       "e2e:cluster:up": "node e2e/scripts/environment.mts up",
       "e2e:cluster:up:definitions": "node e2e/scripts/environment.mts up-definitions",
       "e2e:cluster:up:kamaji": "node e2e/scripts/environment.mts up-kamaji",
+      "e2e:cluster:up:bare": "node e2e/scripts/environment.mts up-bare",
       "e2e:cluster:down": "node e2e/scripts/environment.mts down",
       "e2e:pins:check": "node e2e/scripts/environment.mts check-pins",
       "e2e:fixtures:capture": "node e2e/scripts/environment.mts capture",
@@ -143,7 +145,7 @@
       "capi",
       "kubernetes"
     ],
-    "packageManager": "pnpm@12.25.1+sha512.a6c677d7034d3d79af136f33db33cd6d4133d73fa565a06bd64a8f096d2537dd87a08d68e18ff377771ff51c18e2ec31be03b44670eb19e241890eae3aed016a"
+    "packageManager": "pnpm@12.26.0+sha512.5b4e5e08e703dcbc8bfe091e747d1cf70b3449d96da39137b050cb4904f3eaa4ce3cf9e45fb09a3290a64f03d8e8b370f95b90ef9a937fd00fb39f83348345a9"
   },
   "releases": [],
   "tags": [],
@@ -152,5 +154,5 @@
   "latestRelease": null,
   "totalReleases": 0,
   "hasTarFiles": false,
-  "lastScanned": "2026-12-02T15:20:12.386Z"
+  "lastScanned": "2026-12-03T17:21:19.731Z"
 }

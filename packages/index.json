@@ -39,9 +39,9 @@
     "description": "Freelens extension for ArgoCD",
     "stars": 4,
     "updatedAt": "2026-07-27T14:55:47Z",
-    "latestVersion": "0.1.0",
-    "hasReleases": false,
-    "hasTarFiles": false
+    "latestVersion": "v0.1.1",
+    "hasReleases": true,
+    "hasTarFiles": true
   },
   {
     "name": "@freelensapp/capi-extension",
@@ -215,7 +215,7 @@
     "description": "The method for building a Freelens extension with an AI coding agent",
     "stars": 1,
     "updatedAt": "2026-11-21T22:56:31Z",
-    "latestVersion": "v0.1.7",
+    "latestVersion": "v0.1.9",
     "hasReleases": true,
     "hasTarFiles": false
   },

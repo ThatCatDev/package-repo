@@ -9,7 +9,7 @@
   "language": null,
   "createdAt": "2026-11-21T22:25:57Z",
   "updatedAt": "2026-11-21T22:56:31Z",
-  "pushedAt": "2026-11-29T14:31:35Z",
+  "pushedAt": "2026-12-03T12:54:23Z",
   "defaultBranch": "main",
   "topics": [
     "ai-agents",
@@ -30,6 +30,36 @@
   },
   "packageJson": null,
   "releases": [
+    {
+      "id": 467743642,
+      "tagName": "v0.1.9",
+      "name": "v0.1.9",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-03T12:54:08Z",
+      "publishedAt": "2026-12-03T12:54:23Z",
+      "body": "The limit of use decides how many sessions run at once and on which model: they are chosen for the work done per unit of the limit, not for time alone, with one proposal to the maintainer and the cost of each session in the session notes. And what the checks taught: a reader waits for the view to draw, a mutation counts only over a baseline that passes, a planted job is judged by its checker, a view that lands before the pre-review pass joins it through a pending list, and a resumption after lost sessions checks the sessions, the worktrees, the reminders and CI first.",
+      "author": {
+        "login": "robertobandini",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/11294865?v=4"
+      },
+      "assets": []
+    },
+    {
+      "id": 466570176,
+      "tagName": "v0.1.8",
+      "name": "v0.1.8",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-02T16:11:13Z",
+      "publishedAt": "2026-12-02T16:11:32Z",
+      "body": "Whoever uses the kit gives back what the work taught it, at every milestone review: a defect, or an improvement that made the work faster or cheaper with the same quality, measured on the extension, from a private extension too, with the rule and its measure and nothing of the extension.\n",
+      "author": {
+        "login": "robertobandini",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/11294865?v=4"
+      },
+      "assets": []
+    },
     {
       "id": 462412354,
       "tagName": "v0.1.7",
@@ -153,6 +183,20 @@
   ],
   "tags": [
     {
+      "name": "v0.1.9",
+      "commitSha": "d9b0aa9a82fd271e8610b6e9ff275f4e214a9f78",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-extension-kit/commits/d9b0aa9a82fd271e8610b6e9ff275f4e214a9f78",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-extension-kit/zipball/refs/tags/v0.1.9",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-extension-kit/tarball/refs/tags/v0.1.9"
+    },
+    {
+      "name": "v0.1.8",
+      "commitSha": "daef0e0d7886c99115449e3aae3e22432860fffd",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-extension-kit/commits/daef0e0d7886c99115449e3aae3e22432860fffd",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-extension-kit/zipball/refs/tags/v0.1.8",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-extension-kit/tarball/refs/tags/v0.1.8"
+    },
+    {
       "name": "v0.1.7",
       "commitSha": "ff39fe53d5a813595ec77fd83090bfb697ab0365",
       "commitUrl": "https://api.github.com/repos/freelensapp/freelens-extension-kit/commits/ff39fe53d5a813595ec77fd83090bfb697ab0365",
@@ -210,6 +254,20 @@
     }
   ],
   "versionHistory": [
+    {
+      "version": "v0.1.9",
+      "name": "v0.1.9",
+      "publishedAt": "2026-12-03T12:54:23Z",
+      "isPrerelease": false,
+      "notes": "The limit of use decides how many sessions run at once and on which model: they are chosen for the work done per unit of the limit, not for time alone, with one proposal to the maintainer and the cost of each session in the session notes. And what the checks taught: a reader waits for the view to draw, a mutation counts only over a baseline that passes, a planted job is judged by its checker, a view that lands before the pre-review pass joins it through a pending list, and a resumption after lost sessions checks the sessions, the worktrees, the reminders and CI first."
+    },
+    {
+      "version": "v0.1.8",
+      "name": "v0.1.8",
+      "publishedAt": "2026-12-02T16:11:32Z",
+      "isPrerelease": false,
+      "notes": "Whoever uses the kit gives back what the work taught it, at every milestone review: a defect, or an improvement that made the work faster or cheaper with the same quality, measured on the extension, from a private extension too, with the rule and its measure and nothing of the extension.\n"
+    },
     {
       "version": "v0.1.7",
       "name": "v0.1.7",
@@ -269,21 +327,21 @@
   ],
   "tarFiles": [],
   "latestRelease": {
-    "id": 462412354,
-    "tagName": "v0.1.7",
-    "name": "v0.1.7",
+    "id": 467743642,
+    "tagName": "v0.1.9",
+    "name": "v0.1.9",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-11-29T14:31:23Z",
-    "publishedAt": "2026-11-29T14:31:35Z",
-    "body": "The host fills every shape of an icon with the color of the text, so a shape drawn as an outline says `style=\"fill:none\"`, and the icon is looked at in the sidebar of the application in a dark and in a light theme.\n",
+    "createdAt": "2026-12-03T12:54:08Z",
+    "publishedAt": "2026-12-03T12:54:23Z",
+    "body": "The limit of use decides how many sessions run at once and on which model: they are chosen for the work done per unit of the limit, not for time alone, with one proposal to the maintainer and the cost of each session in the session notes. And what the checks taught: a reader waits for the view to draw, a mutation counts only over a baseline that passes, a planted job is judged by its checker, a view that lands before the pre-review pass joins it through a pending list, and a resumption after lost sessions checks the sessions, the worktrees, the reminders and CI first.",
     "author": {
       "login": "robertobandini",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11294865?v=4"
     },
     "assets": []
   },
-  "totalReleases": 8,
+  "totalReleases": 10,
   "hasTarFiles": false,
-  "lastScanned": "2026-12-02T15:20:19.414Z"
+  "lastScanned": "2026-12-03T17:21:26.291Z"
 }
