@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-21T23:04:27Z",
   "updatedAt": "2026-11-21T23:11:37Z",
-  "pushedAt": "2026-12-03T16:59:34Z",
+  "pushedAt": "2026-12-03T21:37:14Z",
   "defaultBranch": "main",
   "topics": [
     "capi",
@@ -94,6 +94,7 @@
       "e2e:fixtures:check": "node e2e/scripts/environment.mts fixtures-check",
       "demo:up": "pnpm e2e:cluster:up && node e2e/scripts/environment.mts demo",
       "demo:down": "pnpm e2e:cluster:down",
+      "pre-review": "node e2e/scripts/pre-review.mts",
       "type:check": "pnpm type:check:sources && pnpm type:check:tests && pnpm type:check:tooling && pnpm type:check:integration && pnpm type:check:scripts && pnpm type:check:environments",
       "type:check:sources": "tsc -p src/main && tsc -p src/renderer",
       "type:check:tests": "tsc -p src/tsconfig.json",
@@ -154,5 +155,5 @@
   "latestRelease": null,
   "totalReleases": 0,
   "hasTarFiles": false,
-  "lastScanned": "2026-12-03T17:21:19.731Z"
+  "lastScanned": "2026-12-04T09:12:30.543Z"
 }
