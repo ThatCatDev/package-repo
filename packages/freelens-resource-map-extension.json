@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-04-23T16:59:51Z",
   "updatedAt": "2026-11-01T14:14:41Z",
-  "pushedAt": "2026-12-04T17:42:27Z",
+  "pushedAt": "2026-12-05T15:29:21Z",
   "defaultBranch": "main",
   "topics": [
     "force-graph",
@@ -439,5 +439,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-05T08:04:47.390Z"
+  "lastScanned": "2026-12-05T17:03:22.181Z"
 }
