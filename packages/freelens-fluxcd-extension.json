@@ -190,7 +190,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.2.0.tgz",
           "size": 229454,
-          "downloadCount": 21,
+          "downloadCount": 22,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz",
           "createdAt": "2026-11-27T14:29:21Z",
@@ -246,7 +246,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.1.0.tgz",
           "size": 215668,
-          "downloadCount": 111,
+          "downloadCount": 115,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.1.0/freelensapp-fluxcd-extension-6.1.0.tgz",
           "createdAt": "2026-11-01T15:39:56Z",
@@ -995,7 +995,7 @@
       "releaseName": "v6.2.0",
       "size": 229454,
       "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz",
-      "downloadCount": 21,
+      "downloadCount": 22,
       "type": "tar.gz",
       "createdAt": "2026-11-27T14:29:21Z"
     },
@@ -1005,7 +1005,7 @@
       "releaseName": "v6.1.0",
       "size": 215668,
       "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.1.0/freelensapp-fluxcd-extension-6.1.0.tgz",
-      "downloadCount": 111,
+      "downloadCount": 115,
       "type": "tar.gz",
       "createdAt": "2026-11-01T15:39:56Z"
     },
@@ -1217,7 +1217,7 @@
       {
         "name": "freelensapp-fluxcd-extension-6.2.0.tgz",
         "size": 229454,
-        "downloadCount": 21,
+        "downloadCount": 22,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz",
         "createdAt": "2026-11-27T14:29:21Z",
@@ -1238,5 +1238,5 @@
   },
   "totalReleases": 17,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-05T00:21:54.470Z"
+  "lastScanned": "2026-12-05T08:04:40.196Z"
 }
