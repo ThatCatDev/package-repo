@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-09-18T13:53:42Z",
   "updatedAt": "2026-11-03T09:02:59Z",
-  "pushedAt": "2026-12-05T15:18:39Z",
+  "pushedAt": "2026-12-06T20:14:11Z",
   "defaultBranch": "main",
   "topics": [
     "cloudnativepg",
@@ -33,7 +33,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/cnpg-extension",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "description": "Freelens extension for CloudNativePG",
     "repository": {
       "type": "git",
@@ -61,7 +61,7 @@
       "registry": "https://registry.npmjs.org/"
     },
     "scripts": {
-      "biome": "pnpm dlx @biomejs/biome@2.6.3",
+      "biome": "pnpm dlx @biomejs/biome@2.6.8",
       "biome:check": "pnpm biome check",
       "biome:fix": "pnpm biome check --fix",
       "biome:migrate": "pnpm biome migrate --write",
@@ -73,7 +73,7 @@
       "lint": "pnpm lint:check",
       "lint:check": "pnpm biome:check",
       "lint:fix": "pnpm biome:fix",
-      "knip": "pnpm dlx knip@6.41.0 --dependencies --files --no-gitignore --no-config-hints",
+      "knip": "pnpm dlx knip@6.45.1 --dependencies --files --no-gitignore --no-config-hints",
       "knip:check": "pnpm \"/^knip:(development|production)\\$/\"",
       "knip:development": "pnpm knip",
       "knip:production": "pnpm knip --production --strict",
@@ -108,29 +108,29 @@
       "clean:all": "pnpm \"/^clean:(dist|dts|node_modules|tgz)\\$/\""
     },
     "dependencies": {
-      "cronstrue": "3.32.0",
+      "cronstrue": "3.43.0",
       "js-yaml": "5.5.0"
     },
     "devDependencies": {
-      "@freelensapp/extensions": "2.0.0",
+      "@freelensapp/extensions": "2.1.0",
       "@testing-library/dom": "10.4.2",
       "@testing-library/react": "16.3.3",
       "@types/node": "24.19.2",
       "@types/react": "19.3.0",
       "@types/react-dom": "19.3.0",
-      "@vitejs/plugin-react": "6.1.2",
-      "electron": "44.10.0",
+      "@vitejs/plugin-react": "6.3.0",
+      "electron": "44.11.5",
       "esbuild": "0.28.2",
       "jsdom": "30.1.3",
-      "mobx": "7.0.6",
-      "mobx-react": "10.0.2",
-      "playwright": "1.64.1",
+      "mobx": "7.1.7",
+      "mobx-react": "10.0.4",
+      "playwright": "1.65.1",
       "react": "19.3.1",
       "react-dom": "19.3.1",
-      "sass-embedded": "1.105.2",
+      "sass-embedded": "1.108.2",
       "typescript": "7.0.2",
-      "vite": "8.3.5",
-      "vitest": "5.0.5"
+      "vite": "8.3.8",
+      "vitest": "5.1.1"
     },
     "keywords": [
       "extension",
@@ -147,6 +147,62 @@
     "packageManager": "pnpm@12.15.0+sha512.b3951d6d6ff4a9f13dc7cf56cd28d2b8eb37dbcc9c68e52e1e1191873ea9f82a017287ab50baadc5ccc494f036c67c0e47eb13608c2fa36f47711b61ea128e61"
   },
   "releases": [
+    {
+      "id": 471503452,
+      "tagName": "v2.1.0",
+      "name": "v2.1.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-06T20:13:58Z",
+      "publishedAt": "2026-12-06T20:14:49Z",
+      "body": "The release for Freelens 2.1. It needs Freelens 2.1.0 or a later 2.x (`engines.freelens: ^2.1.0`), and 2.0.0 stays the release for Freelens 2.0.\n\n### Changed\n\n- Built against `@freelensapp/extensions` 2.1.0 with the stack of Freelens 2.1.0, and the integration tests run against the Freelens `v2.1.0` tag (#113, #107).\n- cronstrue 3.43.0, which puts the schedules of the scheduled backups into words (#107).\n- The README says which credential the Connect section reads (#112).\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/cnpg-extension\n```\n\nRequires Freelens 2.1.0 or a later 2.x and a cluster with the CloudNativePG operator, reviewed at 1.30.1. See the [README](https://github.com/freelensapp/freelens-cnpg-extension#readme) and the [video demo](https://github.com/user-attachments/assets/fa708e56-a775-4bf7-827f-a1a8b461b9a1).\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-cnpg-extension-2.1.0-spdx.json",
+          "size": 198921,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0-spdx.json",
+          "createdAt": "2026-12-06T20:14:48Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cnpg-extension-2.1.0-spdx.json.sha256",
+          "size": 109,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0-spdx.json.sha256",
+          "createdAt": "2026-12-06T20:14:48Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cnpg-extension-2.1.0.tgz",
+          "size": 893177,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0.tgz",
+          "createdAt": "2026-12-06T20:14:48Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cnpg-extension-2.1.0.tgz.sha256",
+          "size": 103,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0.tgz.sha256",
+          "createdAt": "2026-12-06T20:14:48Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
     {
       "id": 432477028,
       "tagName": "v2.0.0",
@@ -262,6 +318,13 @@
   ],
   "tags": [
     {
+      "name": "v2.1.0",
+      "commitSha": "8e30ca3da439b4b0e99268bfd62e16faeffb8e93",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-cnpg-extension/commits/8e30ca3da439b4b0e99268bfd62e16faeffb8e93",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-cnpg-extension/zipball/refs/tags/v2.1.0",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-cnpg-extension/tarball/refs/tags/v2.1.0"
+    },
+    {
       "name": "v2.0.0",
       "commitSha": "92afb2bcc837748c57d1d2b4f506d48041b9b876",
       "commitUrl": "https://api.github.com/repos/freelensapp/freelens-cnpg-extension/commits/92afb2bcc837748c57d1d2b4f506d48041b9b876",
@@ -278,6 +341,13 @@
   ],
   "versionHistory": [
     {
+      "version": "v2.1.0",
+      "name": "v2.1.0",
+      "publishedAt": "2026-12-06T20:14:49Z",
+      "isPrerelease": false,
+      "notes": "The release for Freelens 2.1. It needs Freelens 2.1.0 or a later 2.x (`engines.freelens: ^2.1.0`), and 2.0.0 stays the release for Freelens 2.0.\n\n### Changed\n\n- Built against `@freelensapp/extensions` 2.1.0 with the stack of Freelens 2.1.0, and the integration tests run against the Freelens `v2.1.0` tag (#113, #107).\n- cronstrue 3.43.0, which puts the schedules of the scheduled backups into words (#107).\n- The README says which credential the Connect section reads (#112).\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/cnpg-extension\n```\n\nRequires Freelens 2.1.0 or a later 2.x and a cluster with the CloudNativePG operator, reviewed at 1.30.1. See the [README](https://github.com/freelensapp/freelens-cnpg-extension#readme) and the [video demo](https://github.com/user-attachments/assets/fa708e56-a775-4bf7-827f-a1a8b461b9a1).\n"
+    },
+    {
       "version": "v2.0.0",
       "name": "v2.0.0",
       "publishedAt": "2026-11-03T09:12:04Z",
@@ -293,6 +363,16 @@
     }
   ],
   "tarFiles": [
+    {
+      "filename": "freelensapp-cnpg-extension-2.1.0.tgz",
+      "releaseTag": "v2.1.0",
+      "releaseName": "v2.1.0",
+      "size": 893177,
+      "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0.tgz",
+      "downloadCount": 2,
+      "type": "tar.gz",
+      "createdAt": "2026-12-06T20:14:48Z"
+    },
     {
       "filename": "freelensapp-cnpg-extension-2.0.0.tgz",
       "releaseTag": "v2.0.0",
@@ -315,62 +395,62 @@
     }
   ],
   "latestRelease": {
-    "id": 432477028,
-    "tagName": "v2.0.0",
-    "name": "v2.0.0",
+    "id": 471503452,
+    "tagName": "v2.1.0",
+    "name": "v2.1.0",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-11-03T09:02:53Z",
-    "publishedAt": "2026-11-03T09:12:04Z",
-    "body": "The first release for Freelens 2.x. It needs Freelens 2.0.0 or a later 2.x (`engines.freelens: ^2.0.0`), and 1.0.0 stays the release for Freelens 1.10.3 and later 1.x, which is why this is a major version. Beyond the port, it adds the features listed under New.\n\n### New\n\n- **Connect and local ports** (#96). The drawer of a cluster and of a pooler lists each service with its host, its port and what it is for, and copies the password, the URI or the JDBC URI of the application user's Secret, which is read only when the button is pressed. \"Forward a local port\" opens a port on `127.0.0.1` to the primary, the replicas or the pooler from the Freelens main process; the drawer lists the active forwards, each with a psql command to copy and a Stop button.\n- **Creation forms checked by the API server** (#97). Once a form is complete, the API server checks its YAML with a dry run, the operator's webhooks included and nothing created, and a refusal names the field. Create Cluster offers presets of PostgreSQL parameters sized on the memory of the instances and on the WAL disk. \"Recover\" on a server of an object store's recovery windows opens the form filled for that recovery, and image catalogs, of a namespace or of the whole cluster, have their own forms.\n- **More in the Live View** (#98): the multixact age next to the XID age and the extension updates available in each database, a checkpoints tile per instance, and the write, flush and replay lag of every standby.\n- **More in the cluster drawer** (#99): the volumes as one table, the jobs that bootstrapped or joined the instances, what a replica cluster replicates and how it would be promoted, and the client certificate of each role. Above the list, the count of the clusters that need attention.\n- **PostgreSQL configuration** (#100): the parameters and the HBA rules the primary runs with, as `kubectl cnpg status -v -v` prints them, where each parameter comes from, and for each instance whether a restart is pending.\n- **Installation guide and plugins** (#101). On a cluster without CloudNativePG every page shows how to install it, and the Operator page also says what backups still need and how to install it. With the operator, the Operator page shows what each CNPG-I plugin can do and lists the plugin configurations of Klio.\n- **New actions** (#102): pause and resume a pooler, open and close the maintenance window of a cluster's nodes, and destroy a broken replica, never the primary, so that the operator recreates it.\n- **Diagnostic report** (#103). \"Save diagnostic report\", in the menu of a cluster, saves one ZIP file to attach to an issue or a support case: the cluster and what it owns, its other CloudNativePG objects, the events, the status of each instance and, on request, the last lines of their logs. No Secret is read, and values under keys named like a password, a token or a key are replaced.\n- **Grafana links** (#104): with the URL of the team's Grafana set per Kubernetes cluster in the preferences of the extension, the drawer and the Live View open the CloudNativePG dashboard of the cluster.\n\n### Changed\n\n- **Ported to the Freelens v2 extension API** (#90 to #95, #105): ESM bundles in `dist/` built with Vite after freelens-example-extension, the host's React 19 and mobx 7, the stylesheet as `dist/renderer.css`, the template's error boundary, and one TypeScript program per runtime environment. Built against `@freelensapp/extensions` 2.0.0 with the stack of Freelens 2.0.0; the integration tests run against the Freelens `v2.0.0` tag, on a kind cluster with CloudNativePG 1.30.1 and the Barman Cloud plugin v0.15.1.\n- The action dialogs and the creation forms follow the theme of Freelens 2, dark included.\n- The kinds the extension shows leave the Custom Resources tree of the cluster sidebar, where they were listed a second time next to the pages of the extension.\n\n### Fixed\n\n- Lifting a fence failed at random with \"The object kept changing while the write was sent\": the retry after a conflict sent again the version the API server had refused. It now reads the cluster from the API server, and the switchover and the restart of the primary share the fix.\n- The Live View read the status of the instances before their pods were known, and logged errors in the console at every opening of the page.\n- A database, role, publication or subscription whose cluster is gone turned from orphan to failed once CloudNativePG 1.30.1 reconciled it again: it stays an orphan, with the operator's words.\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/cnpg-extension\n```\n\nRequires Freelens 2.0.0 or a later 2.x and a cluster with the CloudNativePG operator, reviewed at 1.30.1. See the [README](https://github.com/freelensapp/freelens-cnpg-extension#readme) and the [video demo](https://github.com/user-attachments/assets/fa708e56-a775-4bf7-827f-a1a8b461b9a1).\n",
+    "createdAt": "2026-12-06T20:13:58Z",
+    "publishedAt": "2026-12-06T20:14:49Z",
+    "body": "The release for Freelens 2.1. It needs Freelens 2.1.0 or a later 2.x (`engines.freelens: ^2.1.0`), and 2.0.0 stays the release for Freelens 2.0.\n\n### Changed\n\n- Built against `@freelensapp/extensions` 2.1.0 with the stack of Freelens 2.1.0, and the integration tests run against the Freelens `v2.1.0` tag (#113, #107).\n- cronstrue 3.43.0, which puts the schedules of the scheduled backups into words (#107).\n- The README says which credential the Connect section reads (#112).\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/cnpg-extension\n```\n\nRequires Freelens 2.1.0 or a later 2.x and a cluster with the CloudNativePG operator, reviewed at 1.30.1. See the [README](https://github.com/freelensapp/freelens-cnpg-extension#readme) and the [video demo](https://github.com/user-attachments/assets/fa708e56-a775-4bf7-827f-a1a8b461b9a1).\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelensapp-cnpg-extension-2.0.0-spdx.json",
+        "name": "freelensapp-cnpg-extension-2.1.0-spdx.json",
         "size": 198921,
         "downloadCount": 1,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.0.0/freelensapp-cnpg-extension-2.0.0-spdx.json",
-        "createdAt": "2026-11-03T09:12:03Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0-spdx.json",
+        "createdAt": "2026-12-06T20:14:48Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-cnpg-extension-2.0.0-spdx.json.sha256",
+        "name": "freelensapp-cnpg-extension-2.1.0-spdx.json.sha256",
         "size": 109,
+        "downloadCount": 1,
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0-spdx.json.sha256",
+        "createdAt": "2026-12-06T20:14:48Z",
+        "isTarGz": false,
+        "isTar": false
+      },
+      {
+        "name": "freelensapp-cnpg-extension-2.1.0.tgz",
+        "size": 893177,
         "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.0.0/freelensapp-cnpg-extension-2.0.0-spdx.json.sha256",
-        "createdAt": "2026-11-03T09:12:03Z",
-        "isTarGz": false,
-        "isTar": false
-      },
-      {
-        "name": "freelensapp-cnpg-extension-2.0.0.tgz",
-        "size": 908250,
-        "downloadCount": 10,
-        "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.0.0/freelensapp-cnpg-extension-2.0.0.tgz",
-        "createdAt": "2026-11-03T09:12:03Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0.tgz",
+        "createdAt": "2026-12-06T20:14:48Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelensapp-cnpg-extension-2.0.0.tgz.sha256",
+        "name": "freelensapp-cnpg-extension-2.1.0.tgz.sha256",
         "size": 103,
-        "downloadCount": 5,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.0.0/freelensapp-cnpg-extension-2.0.0.tgz.sha256",
-        "createdAt": "2026-11-03T09:12:03Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0.tgz.sha256",
+        "createdAt": "2026-12-06T20:14:48Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 2,
+  "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-06T12:41:10.525Z"
+  "lastScanned": "2026-12-06T20:55:35.564Z"
 }

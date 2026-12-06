@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-04-14T15:33:57Z",
   "updatedAt": "2026-11-12T16:32:57Z",
-  "pushedAt": "2026-12-05T15:27:18Z",
+  "pushedAt": "2026-12-06T15:29:38Z",
   "defaultBranch": "main",
   "topics": [],
   "license": "MIT",
@@ -159,7 +159,7 @@
         {
           "name": "freelensapp-example-extension-2.1.0.tgz",
           "size": 21759,
-          "downloadCount": 8,
+          "downloadCount": 9,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0.tgz",
           "createdAt": "2026-11-21T13:59:18Z",
@@ -1374,7 +1374,7 @@
       "releaseName": "v2.1.0",
       "size": 21759,
       "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0.tgz",
-      "downloadCount": 8,
+      "downloadCount": 9,
       "type": "tar.gz",
       "createdAt": "2026-11-21T13:59:18Z"
     },
@@ -1656,7 +1656,7 @@
       {
         "name": "freelensapp-example-extension-2.1.0.tgz",
         "size": 21759,
-        "downloadCount": 8,
+        "downloadCount": 9,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0.tgz",
         "createdAt": "2026-11-21T13:59:18Z",
@@ -1677,5 +1677,5 @@
   },
   "totalReleases": 25,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-06T12:40:56.728Z"
+  "lastScanned": "2026-12-06T20:55:21.773Z"
 }

@@ -83,7 +83,7 @@
     "description": "Freelens extension for CloudNativePG",
     "stars": 4,
     "updatedAt": "2026-11-03T09:02:59Z",
-    "latestVersion": "v2.0.0",
+    "latestVersion": "v2.1.0",
     "hasReleases": true,
     "hasTarFiles": true
   },
