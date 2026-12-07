@@ -290,8 +290,8 @@
     "repoName": "freelens-gateway-api-extension",
     "fullName": "freelensapp/freelens-gateway-api-extension",
     "description": "Freelens extension for Gateway API",
-    "stars": 19,
-    "updatedAt": "2026-11-12T16:42:22Z",
+    "stars": 20,
+    "updatedAt": "2026-12-07T10:26:37Z",
     "latestVersion": "v1.0.0",
     "hasReleases": true,
     "hasTarFiles": true
@@ -499,8 +499,8 @@
     "repoName": "freelens-resource-map-extension",
     "fullName": "freelensapp/freelens-resource-map-extension",
     "description": "Freelens extension to visualize Kubernetes resources and their relations",
-    "stars": 14,
-    "updatedAt": "2026-11-01T14:14:41Z",
+    "stars": 15,
+    "updatedAt": "2026-12-07T10:28:16Z",
     "latestVersion": "v2.0.0",
     "hasReleases": true,
     "hasTarFiles": true
