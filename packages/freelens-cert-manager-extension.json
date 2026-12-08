@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-19T14:49:55Z",
   "updatedAt": "2026-11-30T05:44:22Z",
-  "pushedAt": "2026-12-07T11:24:02Z",
+  "pushedAt": "2026-12-07T18:11:21Z",
   "defaultBranch": "main",
   "topics": [
     "cert-manager",
@@ -31,7 +31,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/cert-manager-extension",
-    "version": "0.7.2-1",
+    "version": "0.8.1",
     "description": "Freelens extension for cert-manager",
     "repository": {
       "type": "git",
@@ -134,6 +134,158 @@
     "packageManager": "pnpm@12.21.0+sha512.66fd8278ee28935ce951792d34367ff3af5c432a2756445823029533835b8da529bbe0be5130afd56ed0713fb8789e47bad82d93bd5ae2fe54b15562d6276ef0"
   },
   "releases": [
+    {
+      "id": 472263875,
+      "tagName": "v0.8.1",
+      "name": "v0.8.1",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-07T12:25:49Z",
+      "publishedAt": "2026-12-07T12:26:50Z",
+      "body": "The 0.8.0 with the README of the release: the screenshots and the video demo now show what the 0.8.0 added, the filters of the lists, the chain of an issuance, why a certificate is stuck and the dialog of Delete (stuck). The code is the one of the 0.8.0.\n\n### Changed\n\n- The README's five screenshots and its video demo are taken on the 0.8.0 (#27).\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/cert-manager-extension\n```\n\nRequires Freelens 2.1.0 or a later 2.x and a cluster with cert-manager 1.x, reviewed at 1.21.3. See the [README](https://github.com/freelensapp/freelens-cert-manager-extension#readme) and the [video demo](https://github.com/user-attachments/assets/d937684c-ab23-4f43-b902-1c1b22939a79).\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.1-cdx.json",
+          "size": 110211,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-cdx.json",
+          "createdAt": "2026-12-07T12:26:49Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.1-cdx.json.sha256",
+          "size": 116,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-cdx.json.sha256",
+          "createdAt": "2026-12-07T12:26:49Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.1-spdx.json",
+          "size": 198494,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-spdx.json",
+          "createdAt": "2026-12-07T12:26:49Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.1-spdx.json.sha256",
+          "size": 117,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-spdx.json.sha256",
+          "createdAt": "2026-12-07T12:26:49Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.1.tgz",
+          "size": 365403,
+          "downloadCount": 3,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1.tgz",
+          "createdAt": "2026-12-07T12:26:49Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.1.tgz.sha256",
+          "size": 111,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1.tgz.sha256",
+          "createdAt": "2026-12-07T12:26:49Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
+    {
+      "id": 472204264,
+      "tagName": "v0.8.0",
+      "name": "v0.8.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-07T11:31:52Z",
+      "publishedAt": "2026-12-07T11:32:51Z",
+      "body": "The release that completes the plan of #8 to #13, all written by @maifeeulasad after the review of the 0.7.1. It needs Freelens 2.1.0 or a later 2.x (`engines.freelens: ^2.1.0`).\n\n### Added\n\n- **Why a Certificate is stuck**: when a Certificate is not Ready, its Issuance section opens with the blocking step (Failed, Blocked or Waiting at, with a link), what cert-manager reported, the next step, and on a recorded failure the last failure and the next attempt (#25, closes #13).\n- **The issuance chain** in the details of Certificates, CertificateRequests, Orders and Challenges, each object linked to the others of the same issuance (#19, closes #12).\n- **Search, sorting and filters** in the six lists, with the summary tiles of the Certificates page that filter the list (#18, closes #11).\n\n### Changed\n\n- The X.509 details follow a renewal: the panel re-reads the Secret when the Certificate's revision changes (#15, closes #8).\n- Delete (stuck) says what really happens to an Order or a Challenge in each state, and offers Open Certificate when a retry would not start (#16, closes #9).\n- Every failed action is reported with the message of the Kubernetes Status, and the menus hide what the user is not allowed to do (#17, closes #10).\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/cert-manager-extension\n```\n\nRequires Freelens 2.1.0 or a later 2.x and a cluster with cert-manager 1.x, reviewed at 1.21.3. See the [README](https://github.com/freelensapp/freelens-cert-manager-extension#readme) and the [video demo](https://github.com/user-attachments/assets/84c3de7e-81ca-43e1-8ed2-bd6dde19596d).\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.0-cdx.json",
+          "size": 110211,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0-cdx.json",
+          "createdAt": "2026-12-07T11:32:49Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.0-cdx.json.sha256",
+          "size": 116,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0-cdx.json.sha256",
+          "createdAt": "2026-12-07T11:32:49Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.0-spdx.json",
+          "size": 198494,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0-spdx.json",
+          "createdAt": "2026-12-07T11:32:49Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.0-spdx.json.sha256",
+          "size": 117,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0-spdx.json.sha256",
+          "createdAt": "2026-12-07T11:32:50Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.0.tgz",
+          "size": 365350,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0.tgz",
+          "createdAt": "2026-12-07T11:32:50Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-cert-manager-extension-0.8.0.tgz.sha256",
+          "size": 111,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0.tgz.sha256",
+          "createdAt": "2026-12-07T11:32:49Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
     {
       "id": 455983331,
       "tagName": "v0.7.2-1",
@@ -289,6 +441,20 @@
   ],
   "tags": [
     {
+      "name": "v0.8.1",
+      "commitSha": "cb7ce76c215b15cb64b56264fd4c3ec078d52762",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-cert-manager-extension/commits/cb7ce76c215b15cb64b56264fd4c3ec078d52762",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-cert-manager-extension/zipball/refs/tags/v0.8.1",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-cert-manager-extension/tarball/refs/tags/v0.8.1"
+    },
+    {
+      "name": "v0.8.0",
+      "commitSha": "6084ac56ad33921b571b781102fa64c81eb373e2",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-cert-manager-extension/commits/6084ac56ad33921b571b781102fa64c81eb373e2",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-cert-manager-extension/zipball/refs/tags/v0.8.0",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-cert-manager-extension/tarball/refs/tags/v0.8.0"
+    },
+    {
       "name": "v0.7.2-1",
       "commitSha": "3fb10d58967a0b5696eba06e3d32058717ae93b0",
       "commitUrl": "https://api.github.com/repos/freelensapp/freelens-cert-manager-extension/commits/3fb10d58967a0b5696eba06e3d32058717ae93b0",
@@ -305,6 +471,20 @@
   ],
   "versionHistory": [
     {
+      "version": "v0.8.1",
+      "name": "v0.8.1",
+      "publishedAt": "2026-12-07T12:26:50Z",
+      "isPrerelease": false,
+      "notes": "The 0.8.0 with the README of the release: the screenshots and the video demo now show what the 0.8.0 added, the filters of the lists, the chain of an issuance, why a certificate is stuck and the dialog of Delete (stuck). The code is the one of the 0.8.0.\n\n### Changed\n\n- The README's five screenshots and its video demo are taken on the 0.8.0 (#27).\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/cert-manager-extension\n```\n\nRequires Freelens 2.1.0 or a later 2.x and a cluster with cert-manager 1.x, reviewed at 1.21.3. See the [README](https://github.com/freelensapp/freelens-cert-manager-extension#readme) and the [video demo](https://github.com/user-attachments/assets/d937684c-ab23-4f43-b902-1c1b22939a79).\n"
+    },
+    {
+      "version": "v0.8.0",
+      "name": "v0.8.0",
+      "publishedAt": "2026-12-07T11:32:51Z",
+      "isPrerelease": false,
+      "notes": "The release that completes the plan of #8 to #13, all written by @maifeeulasad after the review of the 0.7.1. It needs Freelens 2.1.0 or a later 2.x (`engines.freelens: ^2.1.0`).\n\n### Added\n\n- **Why a Certificate is stuck**: when a Certificate is not Ready, its Issuance section opens with the blocking step (Failed, Blocked or Waiting at, with a link), what cert-manager reported, the next step, and on a recorded failure the last failure and the next attempt (#25, closes #13).\n- **The issuance chain** in the details of Certificates, CertificateRequests, Orders and Challenges, each object linked to the others of the same issuance (#19, closes #12).\n- **Search, sorting and filters** in the six lists, with the summary tiles of the Certificates page that filter the list (#18, closes #11).\n\n### Changed\n\n- The X.509 details follow a renewal: the panel re-reads the Secret when the Certificate's revision changes (#15, closes #8).\n- Delete (stuck) says what really happens to an Order or a Challenge in each state, and offers Open Certificate when a retry would not start (#16, closes #9).\n- Every failed action is reported with the message of the Kubernetes Status, and the menus hide what the user is not allowed to do (#17, closes #10).\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/cert-manager-extension\n```\n\nRequires Freelens 2.1.0 or a later 2.x and a cluster with cert-manager 1.x, reviewed at 1.21.3. See the [README](https://github.com/freelensapp/freelens-cert-manager-extension#readme) and the [video demo](https://github.com/user-attachments/assets/84c3de7e-81ca-43e1-8ed2-bd6dde19596d).\n"
+    },
+    {
       "version": "v0.7.2-1",
       "name": "v0.7.2-1",
       "publishedAt": "2026-11-23T20:52:08Z",
@@ -320,6 +500,26 @@
     }
   ],
   "tarFiles": [
+    {
+      "filename": "freelensapp-cert-manager-extension-0.8.1.tgz",
+      "releaseTag": "v0.8.1",
+      "releaseName": "v0.8.1",
+      "size": 365403,
+      "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1.tgz",
+      "downloadCount": 3,
+      "type": "tar.gz",
+      "createdAt": "2026-12-07T12:26:49Z"
+    },
+    {
+      "filename": "freelensapp-cert-manager-extension-0.8.0.tgz",
+      "releaseTag": "v0.8.0",
+      "releaseName": "v0.8.0",
+      "size": 365350,
+      "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0.tgz",
+      "downloadCount": 2,
+      "type": "tar.gz",
+      "createdAt": "2026-12-07T11:32:50Z"
+    },
     {
       "filename": "freelensapp-cert-manager-extension-0.7.2-1.tgz",
       "releaseTag": "v0.7.2-1",
@@ -342,82 +542,82 @@
     }
   ],
   "latestRelease": {
-    "id": 455966562,
-    "tagName": "v0.7.1",
-    "name": "v0.7.1",
+    "id": 472263875,
+    "tagName": "v0.8.1",
+    "name": "v0.8.1",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-11-23T20:34:16Z",
-    "publishedAt": "2026-11-23T20:35:18Z",
-    "body": null,
+    "createdAt": "2026-12-07T12:25:49Z",
+    "publishedAt": "2026-12-07T12:26:50Z",
+    "body": "The 0.8.0 with the README of the release: the screenshots and the video demo now show what the 0.8.0 added, the filters of the lists, the chain of an issuance, why a certificate is stuck and the dialog of Delete (stuck). The code is the one of the 0.8.0.\n\n### Changed\n\n- The README's five screenshots and its video demo are taken on the 0.8.0 (#27).\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/cert-manager-extension\n```\n\nRequires Freelens 2.1.0 or a later 2.x and a cluster with cert-manager 1.x, reviewed at 1.21.3. See the [README](https://github.com/freelensapp/freelens-cert-manager-extension#readme) and the [video demo](https://github.com/user-attachments/assets/d937684c-ab23-4f43-b902-1c1b22939a79).\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelensapp-cert-manager-extension-0.7.1-cdx.json",
+        "name": "freelensapp-cert-manager-extension-0.8.1-cdx.json",
         "size": 110211,
         "downloadCount": 1,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1-cdx.json",
-        "createdAt": "2026-11-23T20:35:17Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-cdx.json",
+        "createdAt": "2026-12-07T12:26:49Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-cert-manager-extension-0.7.1-cdx.json.sha256",
+        "name": "freelensapp-cert-manager-extension-0.8.1-cdx.json.sha256",
         "size": 116,
         "downloadCount": 1,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1-cdx.json.sha256",
-        "createdAt": "2026-11-23T20:35:17Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-cdx.json.sha256",
+        "createdAt": "2026-12-07T12:26:49Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-cert-manager-extension-0.7.1-spdx.json",
+        "name": "freelensapp-cert-manager-extension-0.8.1-spdx.json",
         "size": 198494,
         "downloadCount": 1,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1-spdx.json",
-        "createdAt": "2026-11-23T20:35:17Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-spdx.json",
+        "createdAt": "2026-12-07T12:26:49Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-cert-manager-extension-0.7.1-spdx.json.sha256",
+        "name": "freelensapp-cert-manager-extension-0.8.1-spdx.json.sha256",
         "size": 117,
         "downloadCount": 1,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1-spdx.json.sha256",
-        "createdAt": "2026-11-23T20:35:17Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-spdx.json.sha256",
+        "createdAt": "2026-12-07T12:26:49Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-cert-manager-extension-0.7.1.tgz",
-        "size": 337750,
-        "downloadCount": 7,
+        "name": "freelensapp-cert-manager-extension-0.8.1.tgz",
+        "size": 365403,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1.tgz",
-        "createdAt": "2026-11-23T20:35:17Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1.tgz",
+        "createdAt": "2026-12-07T12:26:49Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelensapp-cert-manager-extension-0.7.1.tgz.sha256",
+        "name": "freelensapp-cert-manager-extension-0.8.1.tgz.sha256",
         "size": 111,
-        "downloadCount": 3,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1.tgz.sha256",
-        "createdAt": "2026-11-23T20:35:17Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1.tgz.sha256",
+        "createdAt": "2026-12-07T12:26:49Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 2,
+  "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-07T11:27:58.851Z"
+  "lastScanned": "2026-12-08T00:39:49.279Z"
 }
