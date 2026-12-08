@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-08-08T18:04:42Z",
   "updatedAt": "2026-11-11T06:41:32Z",
-  "pushedAt": "2026-12-07T19:14:47Z",
+  "pushedAt": "2026-12-08T03:53:40Z",
   "defaultBranch": "main",
   "topics": [
     "agentbridge",
@@ -183,7 +183,7 @@
         {
           "name": "freelensapp-agentbridge-extension-2.1.0.tgz",
           "size": 122617,
-          "downloadCount": 8,
+          "downloadCount": 9,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-agentbridge-extension/releases/download/v2.1.0/freelensapp-agentbridge-extension-2.1.0.tgz",
           "createdAt": "2026-11-08T17:03:49Z",
@@ -452,7 +452,7 @@
       "releaseName": "v2.1.0",
       "size": 122617,
       "downloadUrl": "https://github.com/freelensapp/freelens-agentbridge-extension/releases/download/v2.1.0/freelensapp-agentbridge-extension-2.1.0.tgz",
-      "downloadCount": 8,
+      "downloadCount": 9,
       "type": "tar.gz",
       "createdAt": "2026-11-08T17:03:49Z"
     },
@@ -524,7 +524,7 @@
       {
         "name": "freelensapp-agentbridge-extension-2.1.0.tgz",
         "size": 122617,
-        "downloadCount": 8,
+        "downloadCount": 9,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-agentbridge-extension/releases/download/v2.1.0/freelensapp-agentbridge-extension-2.1.0.tgz",
         "createdAt": "2026-11-08T17:03:49Z",
@@ -545,5 +545,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-08T00:39:40.892Z"
+  "lastScanned": "2026-12-08T11:15:44.330Z"
 }

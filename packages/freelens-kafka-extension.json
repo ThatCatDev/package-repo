@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-09-05T18:44:25Z",
   "updatedAt": "2026-11-07T16:33:36Z",
-  "pushedAt": "2026-12-07T19:02:05Z",
+  "pushedAt": "2026-12-08T02:13:01Z",
   "defaultBranch": "main",
   "topics": [
     "apache-kafka",
@@ -838,5 +838,5 @@
   },
   "totalReleases": 11,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-08T00:39:42.733Z"
+  "lastScanned": "2026-12-08T11:15:46.313Z"
 }
