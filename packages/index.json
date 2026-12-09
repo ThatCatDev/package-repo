@@ -462,6 +462,17 @@
     "hasTarFiles": false
   },
   {
+    "name": "@gastivo/freelens-pod-security-extension",
+    "repoName": "freelens-pod-security-extension",
+    "fullName": "gastivo/freelens-pod-security-extension",
+    "description": "Freelens extension that shows whether a Pod meets common security best practices",
+    "stars": 0,
+    "updatedAt": "2026-12-09T15:56:43Z",
+    "latestVersion": "v0.2.1",
+    "hasReleases": true,
+    "hasTarFiles": true
+  },
+  {
     "name": "@mryoda/freelens-product-navigation-extension",
     "repoName": "freelens-product-navigation-extension",
     "fullName": "MrYoda/freelens-product-navigation-extension",
