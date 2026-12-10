@@ -466,9 +466,9 @@
     "repoName": "freelens-pod-security-extension",
     "fullName": "gastivo/freelens-pod-security-extension",
     "description": "Freelens extension that shows whether a Pod meets common security best practices",
-    "stars": 0,
-    "updatedAt": "2026-12-09T15:56:43Z",
-    "latestVersion": "v0.2.1",
+    "stars": 2,
+    "updatedAt": "2026-12-10T08:57:11Z",
+    "latestVersion": "v0.3.0",
     "hasReleases": true,
     "hasTarFiles": true
   },
