@@ -66,6 +66,17 @@
     "hasTarFiles": true
   },
   {
+    "name": "freelens-cilium-extension",
+    "repoName": "freelens-cilium-extension",
+    "fullName": "GeindreauQ/freelens-cilium-extension",
+    "description": "Freelens extension for Cilium: network policies explained and drawn, denied traffic from Hubble with an allow generator, LB IPAM and L2 announcements, runtime state and a policy builder",
+    "stars": 0,
+    "updatedAt": "2026-12-10T18:56:55Z",
+    "latestVersion": "v0.3.0",
+    "hasReleases": true,
+    "hasTarFiles": true
+  },
+  {
     "name": "freelens-claude-extension",
     "repoName": "freelens-claude-extension",
     "fullName": "freelensapp/freelens-claude-extension",
@@ -150,6 +161,17 @@
     "stars": 0,
     "updatedAt": "2026-11-06T15:19:39Z",
     "latestVersion": "v0.1.2",
+    "hasReleases": true,
+    "hasTarFiles": true
+  },
+  {
+    "name": "freelens-envoy-gateway-extension",
+    "repoName": "freelens-envoy-gateway-extension",
+    "fullName": "GeindreauQ/freelens-envoy-gateway-extension",
+    "description": "Freelens extension for Envoy Gateway: policies, attachments and precedence, GitOps awareness and a policy builder",
+    "stars": 0,
+    "updatedAt": "2026-12-10T18:57:08Z",
+    "latestVersion": "v0.3.0",
     "hasReleases": true,
     "hasTarFiles": true
   },
@@ -416,6 +438,17 @@
     "latestVersion": "v0.1.2",
     "hasReleases": true,
     "hasTarFiles": true
+  },
+  {
+    "name": "freelens-kuberay-extension",
+    "repoName": "freelens-kuberay-extension",
+    "fullName": "vassilismourikis/freelens-kuberay-extension",
+    "description": "Read-only Ray job, worker and scheduling diagnostics for Freelens",
+    "stars": 0,
+    "updatedAt": "2026-12-10T17:18:39Z",
+    "latestVersion": "0.1.0",
+    "hasReleases": false,
+    "hasTarFiles": false
   },
   {
     "name": "@freelensapp/kubeswift-extension",

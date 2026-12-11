@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-09-18T13:53:42Z",
   "updatedAt": "2026-11-03T09:02:59Z",
-  "pushedAt": "2026-12-09T20:07:12Z",
+  "pushedAt": "2026-12-10T22:04:35Z",
   "defaultBranch": "main",
   "topics": [
     "cloudnativepg",
@@ -184,7 +184,7 @@
         {
           "name": "freelensapp-cnpg-extension-2.1.0.tgz",
           "size": 893177,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0.tgz",
           "createdAt": "2026-12-06T20:14:48Z",
@@ -194,7 +194,7 @@
         {
           "name": "freelensapp-cnpg-extension-2.1.0.tgz.sha256",
           "size": 103,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0.tgz.sha256",
           "createdAt": "2026-12-06T20:14:48Z",
@@ -240,7 +240,7 @@
         {
           "name": "freelensapp-cnpg-extension-2.0.0.tgz",
           "size": 908250,
-          "downloadCount": 11,
+          "downloadCount": 12,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.0.0/freelensapp-cnpg-extension-2.0.0.tgz",
           "createdAt": "2026-11-03T09:12:03Z",
@@ -250,7 +250,7 @@
         {
           "name": "freelensapp-cnpg-extension-2.0.0.tgz.sha256",
           "size": 103,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.0.0/freelensapp-cnpg-extension-2.0.0.tgz.sha256",
           "createdAt": "2026-11-03T09:12:03Z",
@@ -369,7 +369,7 @@
       "releaseName": "v2.1.0",
       "size": 893177,
       "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0.tgz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "type": "tar.gz",
       "createdAt": "2026-12-06T20:14:48Z"
     },
@@ -379,7 +379,7 @@
       "releaseName": "v2.0.0",
       "size": 908250,
       "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.0.0/freelensapp-cnpg-extension-2.0.0.tgz",
-      "downloadCount": 11,
+      "downloadCount": 12,
       "type": "tar.gz",
       "createdAt": "2026-11-03T09:12:03Z"
     },
@@ -431,7 +431,7 @@
       {
         "name": "freelensapp-cnpg-extension-2.1.0.tgz",
         "size": 893177,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0.tgz",
         "createdAt": "2026-12-06T20:14:48Z",
@@ -441,7 +441,7 @@
       {
         "name": "freelensapp-cnpg-extension-2.1.0.tgz.sha256",
         "size": 103,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-cnpg-extension/releases/download/v2.1.0/freelensapp-cnpg-extension-2.1.0.tgz.sha256",
         "createdAt": "2026-12-06T20:14:48Z",
@@ -452,5 +452,5 @@
   },
   "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-10T10:00:20.403Z"
+  "lastScanned": "2026-12-11T03:07:09.681Z"
 }

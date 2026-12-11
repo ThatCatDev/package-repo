@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-11T21:00:06Z",
   "updatedAt": "2026-11-14T11:36:34Z",
-  "pushedAt": "2026-12-09T20:36:00Z",
+  "pushedAt": "2026-12-10T22:24:04Z",
   "defaultBranch": "main",
   "topics": [
     "external-secrets",
@@ -164,7 +164,7 @@
         {
           "name": "freelensapp-eso-extension-2.3.2.tgz",
           "size": 44138,
-          "downloadCount": 17,
+          "downloadCount": 18,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2.tgz",
           "createdAt": "2026-11-29T12:31:34Z",
@@ -349,7 +349,7 @@
       "releaseName": "v2.3.2",
       "size": 44138,
       "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2.tgz",
-      "downloadCount": 17,
+      "downloadCount": 18,
       "type": "tar.gz",
       "createdAt": "2026-11-29T12:31:34Z"
     },
@@ -411,7 +411,7 @@
       {
         "name": "freelensapp-eso-extension-2.3.2.tgz",
         "size": 44138,
-        "downloadCount": 17,
+        "downloadCount": 18,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2.tgz",
         "createdAt": "2026-11-29T12:31:34Z",
@@ -432,5 +432,5 @@
   },
   "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-10T10:00:51.165Z"
+  "lastScanned": "2026-12-11T03:07:39.169Z"
 }
