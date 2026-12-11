@@ -1,27 +1,27 @@
 {
   "name": "freelens-kuberay-extension",
   "repoName": "freelens-kuberay-extension",
-  "fullName": "vassilismourikis/freelens-kuberay-extension",
+  "fullName": "vmourikis/freelens-kuberay-extension",
   "description": "Read-only Ray job, worker and scheduling diagnostics for Freelens",
-  "homepage": "https://github.com/vassilismourikis/freelens-kuberay-extension",
+  "homepage": "https://github.com/vmourikis/freelens-kuberay-extension",
   "stars": 0,
   "forks": 0,
   "language": "TypeScript",
   "createdAt": "2026-12-10T11:57:23Z",
   "updatedAt": "2026-12-10T17:18:39Z",
-  "pushedAt": "2026-12-10T14:26:25Z",
+  "pushedAt": "2026-12-11T17:01:00Z",
   "defaultBranch": "main",
   "topics": [],
   "license": "MIT",
   "owner": {
-    "login": "vassilismourikis",
+    "login": "vmourikis",
     "avatarUrl": "https://avatars.githubusercontent.com/u/61802563?v=4",
-    "url": "https://github.com/vassilismourikis"
+    "url": "https://github.com/vmourikis"
   },
   "repository": {
-    "url": "https://github.com/vassilismourikis/freelens-kuberay-extension",
-    "cloneUrl": "https://github.com/vassilismourikis/freelens-kuberay-extension.git",
-    "sshUrl": "git@github.com:vassilismourikis/freelens-kuberay-extension.git"
+    "url": "https://github.com/vmourikis/freelens-kuberay-extension",
+    "cloneUrl": "https://github.com/vmourikis/freelens-kuberay-extension.git",
+    "sshUrl": "git@github.com:vmourikis/freelens-kuberay-extension.git"
   },
   "packageJson": {
     "type": "module",
@@ -62,12 +62,111 @@
       "vitest": "5.1.1"
     }
   },
-  "releases": [],
-  "tags": [],
-  "versionHistory": [],
-  "tarFiles": [],
-  "latestRelease": null,
-  "totalReleases": 0,
-  "hasTarFiles": false,
-  "lastScanned": "2026-12-11T03:07:22.078Z"
+  "releases": [
+    {
+      "id": 478404126,
+      "tagName": "v0.1.0",
+      "name": "KubeRay for Freelens v0.1.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-11T14:53:36Z",
+      "publishedAt": "2026-12-11T15:24:33Z",
+      "body": "KubeRay for Freelens is a read-only inspector for Ray clusters and workloads running on Kubernetes.\n\n## What's included\n\n- Browse RayClusters, jobs, workers, nodes, actors, running tasks, and Serve replicas from the Ray sidebar.\n- Inspect job failures, container terminations, driver placement, and GPU scheduling evidence.\n- Read Ray job output and current or previous pod container logs on demand.\n- See dropped task-status events reported by Ray 2.52.1. Pod log requests use a wildcard Accept header for OpenShift compatibility.\n\n## Install in Freelens 2.1\n\n1. Download `freelens-kuberay-extension-0.1.0.tgz` and its matching `.sha256` file into the same folder.\n2. Open **Extensions** with **Ctrl+Shift+E** or **Cmd+Shift+E** on macOS, enter the absolute path to the `.tgz`, and click **Install**.\n3. Open a Kubernetes cluster and expand **Ray** in the sidebar.\n\nSee the [README](https://github.com/vassilismourikis/freelens-kuberay-extension/blob/v0.1.0/README.md) for the namespace-scoped permissions used by each view.\n",
+      "author": {
+        "login": "vmourikis",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/61802563?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelens-kuberay-extension-0.1.0.tgz",
+          "size": 58438,
+          "downloadCount": 4,
+          "contentType": "application/x-gtar",
+          "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.0/freelens-kuberay-extension-0.1.0.tgz",
+          "createdAt": "2026-12-11T15:23:56Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelens-kuberay-extension-0.1.0.tgz.sha256",
+          "size": 103,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.0/freelens-kuberay-extension-0.1.0.tgz.sha256",
+          "createdAt": "2026-12-11T15:23:56Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "name": "v0.1.0",
+      "commitSha": "7f779a04eab483de5c8207bc3f422b0dfc307530",
+      "commitUrl": "https://api.github.com/repos/vmourikis/freelens-kuberay-extension/commits/7f779a04eab483de5c8207bc3f422b0dfc307530",
+      "zipballUrl": "https://api.github.com/repos/vmourikis/freelens-kuberay-extension/zipball/refs/tags/v0.1.0",
+      "tarballUrl": "https://api.github.com/repos/vmourikis/freelens-kuberay-extension/tarball/refs/tags/v0.1.0"
+    }
+  ],
+  "versionHistory": [
+    {
+      "version": "v0.1.0",
+      "name": "KubeRay for Freelens v0.1.0",
+      "publishedAt": "2026-12-11T15:24:33Z",
+      "isPrerelease": false,
+      "notes": "KubeRay for Freelens is a read-only inspector for Ray clusters and workloads running on Kubernetes.\n\n## What's included\n\n- Browse RayClusters, jobs, workers, nodes, actors, running tasks, and Serve replicas from the Ray sidebar.\n- Inspect job failures, container terminations, driver placement, and GPU scheduling evidence.\n- Read Ray job output and current or previous pod container logs on demand.\n- See dropped task-status events reported by Ray 2.52.1. Pod log requests use a wildcard Accept header for OpenShift compatibility.\n\n## Install in Freelens 2.1\n\n1. Download `freelens-kuberay-extension-0.1.0.tgz` and its matching `.sha256` file into the same folder.\n2. Open **Extensions** with **Ctrl+Shift+E** or **Cmd+Shift+E** on macOS, enter the absolute path to the `.tgz`, and click **Install**.\n3. Open a Kubernetes cluster and expand **Ray** in the sidebar.\n\nSee the [README](https://github.com/vassilismourikis/freelens-kuberay-extension/blob/v0.1.0/README.md) for the namespace-scoped permissions used by each view.\n"
+    }
+  ],
+  "tarFiles": [
+    {
+      "filename": "freelens-kuberay-extension-0.1.0.tgz",
+      "releaseTag": "v0.1.0",
+      "releaseName": "KubeRay for Freelens v0.1.0",
+      "size": 58438,
+      "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.0/freelens-kuberay-extension-0.1.0.tgz",
+      "downloadCount": 4,
+      "type": "tar.gz",
+      "createdAt": "2026-12-11T15:23:56Z"
+    }
+  ],
+  "latestRelease": {
+    "id": 478404126,
+    "tagName": "v0.1.0",
+    "name": "KubeRay for Freelens v0.1.0",
+    "draft": false,
+    "prerelease": false,
+    "createdAt": "2026-12-11T14:53:36Z",
+    "publishedAt": "2026-12-11T15:24:33Z",
+    "body": "KubeRay for Freelens is a read-only inspector for Ray clusters and workloads running on Kubernetes.\n\n## What's included\n\n- Browse RayClusters, jobs, workers, nodes, actors, running tasks, and Serve replicas from the Ray sidebar.\n- Inspect job failures, container terminations, driver placement, and GPU scheduling evidence.\n- Read Ray job output and current or previous pod container logs on demand.\n- See dropped task-status events reported by Ray 2.52.1. Pod log requests use a wildcard Accept header for OpenShift compatibility.\n\n## Install in Freelens 2.1\n\n1. Download `freelens-kuberay-extension-0.1.0.tgz` and its matching `.sha256` file into the same folder.\n2. Open **Extensions** with **Ctrl+Shift+E** or **Cmd+Shift+E** on macOS, enter the absolute path to the `.tgz`, and click **Install**.\n3. Open a Kubernetes cluster and expand **Ray** in the sidebar.\n\nSee the [README](https://github.com/vassilismourikis/freelens-kuberay-extension/blob/v0.1.0/README.md) for the namespace-scoped permissions used by each view.\n",
+    "author": {
+      "login": "vmourikis",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61802563?v=4"
+    },
+    "assets": [
+      {
+        "name": "freelens-kuberay-extension-0.1.0.tgz",
+        "size": 58438,
+        "downloadCount": 4,
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.0/freelens-kuberay-extension-0.1.0.tgz",
+        "createdAt": "2026-12-11T15:23:56Z",
+        "isTarGz": true,
+        "isTar": false
+      },
+      {
+        "name": "freelens-kuberay-extension-0.1.0.tgz.sha256",
+        "size": 103,
+        "downloadCount": 2,
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.0/freelens-kuberay-extension-0.1.0.tgz.sha256",
+        "createdAt": "2026-12-11T15:23:56Z",
+        "isTarGz": false,
+        "isTar": false
+      }
+    ]
+  },
+  "totalReleases": 1,
+  "hasTarFiles": true,
+  "lastScanned": "2026-12-11T19:21:01.953Z"
 }

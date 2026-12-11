@@ -442,13 +442,13 @@
   {
     "name": "freelens-kuberay-extension",
     "repoName": "freelens-kuberay-extension",
-    "fullName": "vassilismourikis/freelens-kuberay-extension",
+    "fullName": "vmourikis/freelens-kuberay-extension",
     "description": "Read-only Ray job, worker and scheduling diagnostics for Freelens",
     "stars": 0,
     "updatedAt": "2026-12-10T17:18:39Z",
-    "latestVersion": "0.1.0",
-    "hasReleases": false,
-    "hasTarFiles": false
+    "latestVersion": "v0.1.0",
+    "hasReleases": true,
+    "hasTarFiles": true
   },
   {
     "name": "@freelensapp/kubeswift-extension",
@@ -499,8 +499,8 @@
     "repoName": "freelens-pod-security-extension",
     "fullName": "gastivo/freelens-pod-security-extension",
     "description": "Freelens extension that shows whether a Pod meets common security best practices",
-    "stars": 2,
-    "updatedAt": "2026-12-10T08:57:11Z",
+    "stars": 3,
+    "updatedAt": "2026-12-11T07:37:29Z",
     "latestVersion": "v0.3.0",
     "hasReleases": true,
     "hasTarFiles": true
