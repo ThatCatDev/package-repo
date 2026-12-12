@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-08-08T18:04:42Z",
   "updatedAt": "2026-11-11T06:41:32Z",
-  "pushedAt": "2026-12-11T04:40:17Z",
+  "pushedAt": "2026-12-11T22:50:02Z",
   "defaultBranch": "main",
   "topics": [
     "agentbridge",
@@ -545,5 +545,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-11T19:20:44.469Z"
+  "lastScanned": "2026-12-12T10:10:33.323Z"
 }

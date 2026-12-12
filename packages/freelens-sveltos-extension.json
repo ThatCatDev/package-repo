@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-09-21T15:51:23Z",
   "updatedAt": "2026-11-04T14:13:56Z",
-  "pushedAt": "2026-12-11T05:07:47Z",
+  "pushedAt": "2026-12-11T23:10:57Z",
   "defaultBranch": "main",
   "topics": [
     "freelens",
@@ -148,7 +148,7 @@
         {
           "name": "freelensapp-sveltos-extension-2.1.0-spdx.json",
           "size": 196868,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.1.0/freelensapp-sveltos-extension-2.1.0-spdx.json",
           "createdAt": "2026-11-04T14:14:43Z",
@@ -158,7 +158,7 @@
         {
           "name": "freelensapp-sveltos-extension-2.1.0-spdx.json.sha256",
           "size": 112,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.1.0/freelensapp-sveltos-extension-2.1.0-spdx.json.sha256",
           "createdAt": "2026-11-04T14:14:43Z",
@@ -168,7 +168,7 @@
         {
           "name": "freelensapp-sveltos-extension-2.1.0.tgz",
           "size": 313452,
-          "downloadCount": 24,
+          "downloadCount": 25,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.1.0/freelensapp-sveltos-extension-2.1.0.tgz",
           "createdAt": "2026-11-04T14:14:43Z",
@@ -178,7 +178,7 @@
         {
           "name": "freelensapp-sveltos-extension-2.1.0.tgz.sha256",
           "size": 106,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.1.0/freelensapp-sveltos-extension-2.1.0.tgz.sha256",
           "createdAt": "2026-11-04T14:14:43Z",
@@ -204,7 +204,7 @@
         {
           "name": "freelensapp-sveltos-extension-2.0.0-spdx.json",
           "size": 196868,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.0.0/freelensapp-sveltos-extension-2.0.0-spdx.json",
           "createdAt": "2026-10-31T14:32:28Z",
@@ -214,7 +214,7 @@
         {
           "name": "freelensapp-sveltos-extension-2.0.0-spdx.json.sha256",
           "size": 112,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.0.0/freelensapp-sveltos-extension-2.0.0-spdx.json.sha256",
           "createdAt": "2026-10-31T14:32:28Z",
@@ -224,7 +224,7 @@
         {
           "name": "freelensapp-sveltos-extension-2.0.0.tgz",
           "size": 305639,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.0.0/freelensapp-sveltos-extension-2.0.0.tgz",
           "createdAt": "2026-10-31T14:32:28Z",
@@ -234,7 +234,7 @@
         {
           "name": "freelensapp-sveltos-extension-2.0.0.tgz.sha256",
           "size": 106,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.0.0/freelensapp-sveltos-extension-2.0.0.tgz.sha256",
           "createdAt": "2026-10-31T14:32:28Z",
@@ -260,7 +260,7 @@
         {
           "name": "freelensapp-sveltos-extension-1.0.0.tgz",
           "size": 46604,
-          "downloadCount": 13,
+          "downloadCount": 14,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v1.0.0/freelensapp-sveltos-extension-1.0.0.tgz",
           "createdAt": "2026-05-14T17:46:01Z",
@@ -323,7 +323,7 @@
       "releaseName": "v2.1.0",
       "size": 313452,
       "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.1.0/freelensapp-sveltos-extension-2.1.0.tgz",
-      "downloadCount": 24,
+      "downloadCount": 25,
       "type": "tar.gz",
       "createdAt": "2026-11-04T14:14:43Z"
     },
@@ -333,7 +333,7 @@
       "releaseName": "v2.0.0",
       "size": 305639,
       "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.0.0/freelensapp-sveltos-extension-2.0.0.tgz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "type": "tar.gz",
       "createdAt": "2026-10-31T14:32:28Z"
     },
@@ -343,7 +343,7 @@
       "releaseName": "v1.0.0",
       "size": 46604,
       "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v1.0.0/freelensapp-sveltos-extension-1.0.0.tgz",
-      "downloadCount": 13,
+      "downloadCount": 14,
       "type": "tar.gz",
       "createdAt": "2026-05-14T17:46:01Z"
     }
@@ -365,7 +365,7 @@
       {
         "name": "freelensapp-sveltos-extension-2.1.0-spdx.json",
         "size": 196868,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/json",
         "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.1.0/freelensapp-sveltos-extension-2.1.0-spdx.json",
         "createdAt": "2026-11-04T14:14:43Z",
@@ -375,7 +375,7 @@
       {
         "name": "freelensapp-sveltos-extension-2.1.0-spdx.json.sha256",
         "size": 112,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.1.0/freelensapp-sveltos-extension-2.1.0-spdx.json.sha256",
         "createdAt": "2026-11-04T14:14:43Z",
@@ -385,7 +385,7 @@
       {
         "name": "freelensapp-sveltos-extension-2.1.0.tgz",
         "size": 313452,
-        "downloadCount": 24,
+        "downloadCount": 25,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.1.0/freelensapp-sveltos-extension-2.1.0.tgz",
         "createdAt": "2026-11-04T14:14:43Z",
@@ -395,7 +395,7 @@
       {
         "name": "freelensapp-sveltos-extension-2.1.0.tgz.sha256",
         "size": 106,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-sveltos-extension/releases/download/v2.1.0/freelensapp-sveltos-extension-2.1.0.tgz.sha256",
         "createdAt": "2026-11-04T14:14:43Z",
@@ -406,5 +406,5 @@
   },
   "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-11T19:20:43.303Z"
+  "lastScanned": "2026-12-12T10:10:32.227Z"
 }

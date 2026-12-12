@@ -4,11 +4,11 @@
   "fullName": "vmourikis/freelens-kuberay-extension",
   "description": "Read-only Ray job, worker and scheduling diagnostics for Freelens",
   "homepage": "https://github.com/vmourikis/freelens-kuberay-extension",
-  "stars": 0,
+  "stars": 1,
   "forks": 0,
   "language": "TypeScript",
   "createdAt": "2026-12-10T11:57:23Z",
-  "updatedAt": "2026-12-10T17:18:39Z",
+  "updatedAt": "2026-12-12T04:35:45Z",
   "pushedAt": "2026-12-11T17:01:00Z",
   "defaultBranch": "main",
   "topics": [],
@@ -168,5 +168,5 @@
   },
   "totalReleases": 1,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-11T19:21:01.953Z"
+  "lastScanned": "2026-12-12T10:10:49.988Z"
 }

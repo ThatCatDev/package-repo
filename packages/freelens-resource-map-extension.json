@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-04-23T16:59:51Z",
   "updatedAt": "2026-12-07T10:28:16Z",
-  "pushedAt": "2026-12-11T03:13:55Z",
+  "pushedAt": "2026-12-11T23:14:53Z",
   "defaultBranch": "main",
   "topics": [
     "force-graph",
@@ -161,7 +161,7 @@
         {
           "name": "freelensapp-resource-map-extension-2.0.0-spdx.json",
           "size": 196868,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0-spdx.json",
           "createdAt": "2026-11-01T13:30:12Z",
@@ -171,7 +171,7 @@
         {
           "name": "freelensapp-resource-map-extension-2.0.0-spdx.json.sha256",
           "size": 117,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0-spdx.json.sha256",
           "createdAt": "2026-11-01T13:30:12Z",
@@ -181,7 +181,7 @@
         {
           "name": "freelensapp-resource-map-extension-2.0.0.tgz",
           "size": 324111,
-          "downloadCount": 45,
+          "downloadCount": 46,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0.tgz",
           "createdAt": "2026-11-01T13:30:12Z",
@@ -191,7 +191,7 @@
         {
           "name": "freelensapp-resource-map-extension-2.0.0.tgz.sha256",
           "size": 111,
-          "downloadCount": 15,
+          "downloadCount": 16,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0.tgz.sha256",
           "createdAt": "2026-11-01T13:30:12Z",
@@ -217,7 +217,7 @@
         {
           "name": "freelensapp-resource-map-extension-1.0.2.tgz",
           "size": 1063257,
-          "downloadCount": 118,
+          "downloadCount": 119,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v1.0.2/freelensapp-resource-map-extension-1.0.2.tgz",
           "createdAt": "2026-05-21T11:03:02Z",
@@ -243,7 +243,7 @@
         {
           "name": "freelensapp-resource-map-extension-1.0.1.tgz",
           "size": 1063257,
-          "downloadCount": 12,
+          "downloadCount": 13,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v1.0.1/freelensapp-resource-map-extension-1.0.1.tgz",
           "createdAt": "2026-05-09T17:19:51Z",
@@ -269,7 +269,7 @@
         {
           "name": "freelensapp-resource-map-extension-1.0.0.tgz",
           "size": 1063259,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v1.0.0/freelensapp-resource-map-extension-1.0.0.tgz",
           "createdAt": "2026-05-09T16:32:50Z",
@@ -346,7 +346,7 @@
       "releaseName": "v2.0.0",
       "size": 324111,
       "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0.tgz",
-      "downloadCount": 45,
+      "downloadCount": 46,
       "type": "tar.gz",
       "createdAt": "2026-11-01T13:30:12Z"
     },
@@ -356,7 +356,7 @@
       "releaseName": "v1.0.2",
       "size": 1063257,
       "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v1.0.2/freelensapp-resource-map-extension-1.0.2.tgz",
-      "downloadCount": 118,
+      "downloadCount": 119,
       "type": "tar.gz",
       "createdAt": "2026-05-21T11:03:02Z"
     },
@@ -366,7 +366,7 @@
       "releaseName": "v1.0.1",
       "size": 1063257,
       "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v1.0.1/freelensapp-resource-map-extension-1.0.1.tgz",
-      "downloadCount": 12,
+      "downloadCount": 13,
       "type": "tar.gz",
       "createdAt": "2026-05-09T17:19:51Z"
     },
@@ -376,7 +376,7 @@
       "releaseName": "v1.0.0",
       "size": 1063259,
       "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v1.0.0/freelensapp-resource-map-extension-1.0.0.tgz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "type": "tar.gz",
       "createdAt": "2026-05-09T16:32:50Z"
     }
@@ -398,7 +398,7 @@
       {
         "name": "freelensapp-resource-map-extension-2.0.0-spdx.json",
         "size": 196868,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/json",
         "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0-spdx.json",
         "createdAt": "2026-11-01T13:30:12Z",
@@ -408,7 +408,7 @@
       {
         "name": "freelensapp-resource-map-extension-2.0.0-spdx.json.sha256",
         "size": 117,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0-spdx.json.sha256",
         "createdAt": "2026-11-01T13:30:12Z",
@@ -418,7 +418,7 @@
       {
         "name": "freelensapp-resource-map-extension-2.0.0.tgz",
         "size": 324111,
-        "downloadCount": 45,
+        "downloadCount": 46,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0.tgz",
         "createdAt": "2026-11-01T13:30:12Z",
@@ -428,7 +428,7 @@
       {
         "name": "freelensapp-resource-map-extension-2.0.0.tgz.sha256",
         "size": 111,
-        "downloadCount": 15,
+        "downloadCount": 16,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0.tgz.sha256",
         "createdAt": "2026-11-01T13:30:12Z",
@@ -439,5 +439,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-11T19:20:38.885Z"
+  "lastScanned": "2026-12-12T10:10:27.908Z"
 }

@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-19T14:49:55Z",
   "updatedAt": "2026-11-30T05:44:22Z",
-  "pushedAt": "2026-12-10T21:50:33Z",
+  "pushedAt": "2026-12-11T22:45:44Z",
   "defaultBranch": "main",
   "topics": [
     "cert-manager",
@@ -151,7 +151,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.1-cdx.json",
           "size": 110211,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-cdx.json",
           "createdAt": "2026-12-07T12:26:49Z",
@@ -161,7 +161,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.1-cdx.json.sha256",
           "size": 116,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-cdx.json.sha256",
           "createdAt": "2026-12-07T12:26:49Z",
@@ -171,7 +171,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.1-spdx.json",
           "size": 198494,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-spdx.json",
           "createdAt": "2026-12-07T12:26:49Z",
@@ -181,7 +181,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.1-spdx.json.sha256",
           "size": 117,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-spdx.json.sha256",
           "createdAt": "2026-12-07T12:26:49Z",
@@ -191,7 +191,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.1.tgz",
           "size": 365403,
-          "downloadCount": 4,
+          "downloadCount": 5,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1.tgz",
           "createdAt": "2026-12-07T12:26:49Z",
@@ -201,7 +201,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.1.tgz.sha256",
           "size": 111,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1.tgz.sha256",
           "createdAt": "2026-12-07T12:26:49Z",
@@ -227,7 +227,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.0-cdx.json",
           "size": 110211,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0-cdx.json",
           "createdAt": "2026-12-07T11:32:49Z",
@@ -237,7 +237,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.0-cdx.json.sha256",
           "size": 116,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0-cdx.json.sha256",
           "createdAt": "2026-12-07T11:32:49Z",
@@ -247,7 +247,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.0-spdx.json",
           "size": 198494,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0-spdx.json",
           "createdAt": "2026-12-07T11:32:49Z",
@@ -257,7 +257,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.0-spdx.json.sha256",
           "size": 117,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0-spdx.json.sha256",
           "createdAt": "2026-12-07T11:32:50Z",
@@ -267,7 +267,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.0.tgz",
           "size": 365350,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0.tgz",
           "createdAt": "2026-12-07T11:32:50Z",
@@ -277,7 +277,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.8.0.tgz.sha256",
           "size": 111,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0.tgz.sha256",
           "createdAt": "2026-12-07T11:32:49Z",
@@ -379,7 +379,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.7.1-cdx.json",
           "size": 110211,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1-cdx.json",
           "createdAt": "2026-11-23T20:35:17Z",
@@ -389,7 +389,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.7.1-cdx.json.sha256",
           "size": 116,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1-cdx.json.sha256",
           "createdAt": "2026-11-23T20:35:17Z",
@@ -399,7 +399,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.7.1-spdx.json",
           "size": 198494,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1-spdx.json",
           "createdAt": "2026-11-23T20:35:17Z",
@@ -409,7 +409,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.7.1-spdx.json.sha256",
           "size": 117,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1-spdx.json.sha256",
           "createdAt": "2026-11-23T20:35:17Z",
@@ -419,7 +419,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.7.1.tgz",
           "size": 337750,
-          "downloadCount": 7,
+          "downloadCount": 8,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1.tgz",
           "createdAt": "2026-11-23T20:35:17Z",
@@ -429,7 +429,7 @@
         {
           "name": "freelensapp-cert-manager-extension-0.7.1.tgz.sha256",
           "size": 111,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1.tgz.sha256",
           "createdAt": "2026-11-23T20:35:17Z",
@@ -506,7 +506,7 @@
       "releaseName": "v0.8.1",
       "size": 365403,
       "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1.tgz",
-      "downloadCount": 4,
+      "downloadCount": 5,
       "type": "tar.gz",
       "createdAt": "2026-12-07T12:26:49Z"
     },
@@ -516,7 +516,7 @@
       "releaseName": "v0.8.0",
       "size": 365350,
       "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.0/freelensapp-cert-manager-extension-0.8.0.tgz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "type": "tar.gz",
       "createdAt": "2026-12-07T11:32:50Z"
     },
@@ -536,7 +536,7 @@
       "releaseName": "v0.7.1",
       "size": 337750,
       "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.7.1/freelensapp-cert-manager-extension-0.7.1.tgz",
-      "downloadCount": 7,
+      "downloadCount": 8,
       "type": "tar.gz",
       "createdAt": "2026-11-23T20:35:17Z"
     }
@@ -558,7 +558,7 @@
       {
         "name": "freelensapp-cert-manager-extension-0.8.1-cdx.json",
         "size": 110211,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/json",
         "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-cdx.json",
         "createdAt": "2026-12-07T12:26:49Z",
@@ -568,7 +568,7 @@
       {
         "name": "freelensapp-cert-manager-extension-0.8.1-cdx.json.sha256",
         "size": 116,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-cdx.json.sha256",
         "createdAt": "2026-12-07T12:26:49Z",
@@ -578,7 +578,7 @@
       {
         "name": "freelensapp-cert-manager-extension-0.8.1-spdx.json",
         "size": 198494,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/json",
         "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-spdx.json",
         "createdAt": "2026-12-07T12:26:49Z",
@@ -588,7 +588,7 @@
       {
         "name": "freelensapp-cert-manager-extension-0.8.1-spdx.json.sha256",
         "size": 117,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1-spdx.json.sha256",
         "createdAt": "2026-12-07T12:26:49Z",
@@ -598,7 +598,7 @@
       {
         "name": "freelensapp-cert-manager-extension-0.8.1.tgz",
         "size": 365403,
-        "downloadCount": 4,
+        "downloadCount": 5,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1.tgz",
         "createdAt": "2026-12-07T12:26:49Z",
@@ -608,7 +608,7 @@
       {
         "name": "freelensapp-cert-manager-extension-0.8.1.tgz.sha256",
         "size": 111,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-cert-manager-extension/releases/download/v0.8.1/freelensapp-cert-manager-extension-0.8.1.tgz.sha256",
         "createdAt": "2026-12-07T12:26:49Z",
@@ -619,5 +619,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-11T19:20:56.833Z"
+  "lastScanned": "2026-12-12T10:10:45.084Z"
 }

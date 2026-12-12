@@ -33,6 +33,17 @@
     "hasTarFiles": true
   },
   {
+    "name": "freelens-aks-extension",
+    "repoName": "freelens-aks-extension",
+    "fullName": "eyescreamxd/freelens-aks-extension",
+    "description": "Azure AKS cluster connector for Freelens: signs in with Entra ID and lists AKS clusters in the catalog",
+    "stars": 0,
+    "updatedAt": "2026-12-12T09:19:38Z",
+    "latestVersion": "v0.1.3",
+    "hasReleases": true,
+    "hasTarFiles": true
+  },
+  {
     "name": "@freelensapp/argocd-extension",
     "repoName": "freelens-argocd-extension",
     "fullName": "jhajali/freelens-argocd-extension",
@@ -444,8 +455,8 @@
     "repoName": "freelens-kuberay-extension",
     "fullName": "vmourikis/freelens-kuberay-extension",
     "description": "Read-only Ray job, worker and scheduling diagnostics for Freelens",
-    "stars": 0,
-    "updatedAt": "2026-12-10T17:18:39Z",
+    "stars": 1,
+    "updatedAt": "2026-12-12T04:35:45Z",
     "latestVersion": "v0.1.0",
     "hasReleases": true,
     "hasTarFiles": true
