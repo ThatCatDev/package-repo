@@ -4,12 +4,12 @@
   "fullName": "freelensapp/freelens-ai-extension",
   "description": "AI capabilities for Freelens",
   "homepage": "https://freelens.app/",
-  "stars": 37,
+  "stars": 38,
   "forks": 9,
   "language": "TypeScript",
   "createdAt": "2025-05-06T08:04:54Z",
-  "updatedAt": "2026-11-01T15:03:48Z",
-  "pushedAt": "2026-12-13T01:08:58Z",
+  "updatedAt": "2026-12-13T02:56:51Z",
+  "pushedAt": "2026-12-13T10:11:24Z",
   "defaultBranch": "main",
   "topics": [
     "ai",
@@ -750,5 +750,5 @@
   },
   "totalReleases": 9,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-13T01:58:42.964Z"
+  "lastScanned": "2026-12-13T15:35:35.721Z"
 }

@@ -26,8 +26,8 @@
     "repoName": "freelens-ai-extension",
     "fullName": "freelensapp/freelens-ai-extension",
     "description": "AI capabilities for Freelens",
-    "stars": 37,
-    "updatedAt": "2026-11-01T15:03:48Z",
+    "stars": 38,
+    "updatedAt": "2026-12-13T02:56:51Z",
     "latestVersion": "v1.0.0",
     "hasReleases": true,
     "hasTarFiles": true
@@ -456,7 +456,7 @@
     "fullName": "vmourikis/freelens-kuberay-extension",
     "description": "Read-only Ray job, worker and scheduling diagnostics for Freelens",
     "stars": 1,
-    "updatedAt": "2026-12-12T04:35:45Z",
+    "updatedAt": "2026-12-13T13:22:43Z",
     "latestVersion": "v0.1.0",
     "hasReleases": true,
     "hasTarFiles": true
