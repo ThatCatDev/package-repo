@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-06-07T17:06:04Z",
   "updatedAt": "2026-11-11T16:00:16Z",
-  "pushedAt": "2026-12-11T22:59:39Z",
+  "pushedAt": "2026-12-12T21:45:23Z",
   "defaultBranch": "main",
   "topics": [
     "aws",
@@ -418,5 +418,5 @@
   },
   "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-12T10:10:31.172Z"
+  "lastScanned": "2026-12-13T01:58:52.752Z"
 }
