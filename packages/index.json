@@ -473,6 +473,17 @@
     "hasTarFiles": true
   },
   {
+    "name": "@mubarak-j/freelens-kyverno-extension",
+    "repoName": "freelens-kyverno-extension",
+    "fullName": "mubarak-j/freelens-kyverno-extension",
+    "description": "Freelens extension for Kyverno",
+    "stars": 0,
+    "updatedAt": "2026-12-14T05:32:56Z",
+    "latestVersion": "0.1.0",
+    "hasReleases": false,
+    "hasTarFiles": false
+  },
+  {
     "name": "freelens-service-map-extension",
     "repoName": "freelens-map-extension",
     "fullName": "jhajali/freelens-map-extension",
