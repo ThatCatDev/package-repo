@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-12-14T05:00:07Z",
   "updatedAt": "2026-12-14T05:32:56Z",
-  "pushedAt": "2026-12-14T23:08:02Z",
+  "pushedAt": "2026-12-16T06:39:09Z",
   "defaultBranch": "main",
   "topics": [],
   "license": "MIT",
@@ -64,6 +64,8 @@
       "lint": "pnpm lint:check",
       "lint:check": "pnpm biome:check",
       "lint:fix": "pnpm biome:fix",
+      "e2e:cluster:up": "scripts/e2e/cluster-up.sh",
+      "e2e:cluster:down": "scripts/e2e/cluster-down.sh",
       "knip": "pnpm dlx knip@6.45.1 --dependencies --files --no-gitignore --no-config-hints",
       "knip:check": "pnpm \"/^knip:(development|production)\\$/\"",
       "knip:development": "pnpm knip",
@@ -128,5 +130,5 @@
   "latestRelease": null,
   "totalReleases": 0,
   "hasTarFiles": false,
-  "lastScanned": "2026-12-15T16:59:42.214Z"
+  "lastScanned": "2026-12-16T07:53:08.605Z"
 }
