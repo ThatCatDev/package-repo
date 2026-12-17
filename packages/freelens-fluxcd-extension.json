@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-05-13T15:46:23Z",
   "updatedAt": "2026-11-12T16:42:17Z",
-  "pushedAt": "2026-12-17T00:26:40Z",
+  "pushedAt": "2026-12-17T00:29:34Z",
   "defaultBranch": "main",
   "topics": [
     "fluxcd",
@@ -1238,5 +1238,5 @@
   },
   "totalReleases": 17,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-17T00:28:27.193Z"
+  "lastScanned": "2026-12-17T06:21:47.296Z"
 }
