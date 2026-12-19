@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-09-27T08:54:54Z",
   "updatedAt": "2026-11-12T12:38:19Z",
-  "pushedAt": "2026-12-18T23:40:01Z",
+  "pushedAt": "2026-12-19T11:44:44Z",
   "defaultBranch": "main",
   "topics": [
     "backup",
@@ -184,7 +184,7 @@
         {
           "name": "freelensapp-velero-extension-1.0.1.tgz",
           "size": 991902,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-velero-extension/releases/download/v1.0.1/freelensapp-velero-extension-1.0.1.tgz",
           "createdAt": "2026-11-29T18:42:12Z",
@@ -194,7 +194,7 @@
         {
           "name": "freelensapp-velero-extension-1.0.1.tgz.sha256",
           "size": 105,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-velero-extension/releases/download/v1.0.1/freelensapp-velero-extension-1.0.1.tgz.sha256",
           "createdAt": "2026-11-29T18:42:12Z",
@@ -369,7 +369,7 @@
       "releaseName": "v1.0.1",
       "size": 991902,
       "downloadUrl": "https://github.com/freelensapp/freelens-velero-extension/releases/download/v1.0.1/freelensapp-velero-extension-1.0.1.tgz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "type": "tar.gz",
       "createdAt": "2026-11-29T18:42:12Z"
     },
@@ -431,7 +431,7 @@
       {
         "name": "freelensapp-velero-extension-1.0.1.tgz",
         "size": 991902,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-velero-extension/releases/download/v1.0.1/freelensapp-velero-extension-1.0.1.tgz",
         "createdAt": "2026-11-29T18:42:12Z",
@@ -441,7 +441,7 @@
       {
         "name": "freelensapp-velero-extension-1.0.1.tgz.sha256",
         "size": 105,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-velero-extension/releases/download/v1.0.1/freelensapp-velero-extension-1.0.1.tgz.sha256",
         "createdAt": "2026-11-29T18:42:12Z",
@@ -452,5 +452,5 @@
   },
   "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-19T06:27:12.531Z"
+  "lastScanned": "2026-12-19T12:37:54.827Z"
 }
