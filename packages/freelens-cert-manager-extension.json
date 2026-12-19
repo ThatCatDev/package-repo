@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-19T14:49:55Z",
   "updatedAt": "2026-11-30T05:44:22Z",
-  "pushedAt": "2026-12-19T11:22:55Z",
+  "pushedAt": "2026-12-19T21:48:13Z",
   "defaultBranch": "main",
   "topics": [
     "cert-manager",
@@ -72,7 +72,7 @@
       "lint:check": "pnpm biome:check",
       "lint:fix": "pnpm biome:fix",
       "knip": "pnpm dlx knip@6.45.1 --dependencies --files --no-gitignore --no-config-hints",
-      "knip:check": "pnpm \"/^knip:(development|production)\\$/\"",
+      "knip:check": "pnpm \"/^knip:(?!check\\$)/\"",
       "knip:development": "pnpm knip",
       "knip:production": "pnpm knip --production --strict",
       "test": "pnpm test:unit",
@@ -85,7 +85,7 @@
       "type:check:integration": "tsc -p integration",
       "type:check:environments": "tsc -p environment-tests/tsconfig.main.json && tsc -p environment-tests/tsconfig.renderer.json && tsc -p environment-tests",
       "build": "vite build && vite build --mode main",
-      "dev": "pnpm \"/^dev:(renderer|main)\\$/\"",
+      "dev": "pnpm \"/^dev:/\"",
       "dev:main": "vite build --watch --mode main",
       "dev:renderer": "vite build --watch --no-emptyOutDir",
       "bump-version": "pnpm version --no-commit-hooks --no-git-checks --no-git-tag-version",
@@ -95,7 +95,7 @@
       "clean:dts": "pnpm dlx shx@0.4.0 rm -f \"src/**/*.d.css.ts\" \"src/**/*.d.scss.ts\"",
       "clean:node_modules": "pnpm dlx shx@0.4.0 rm -rf node_modules",
       "clean:tgz": "pnpm dlx shx@0.4.0 rm -f \"*.tgz\"",
-      "clean:all": "pnpm \"/^clean:(dist|dts|node_modules|tgz)\\$/\""
+      "clean:all": "pnpm \"/^clean:(?!all\\$)/\""
     },
     "dependencies": {
       "js-yaml": "5.5.0"
@@ -619,5 +619,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-19T20:17:03.143Z"
+  "lastScanned": "2026-12-19T23:06:39.385Z"
 }

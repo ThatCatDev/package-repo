@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-04-14T15:33:57Z",
   "updatedAt": "2026-11-12T16:32:57Z",
-  "pushedAt": "2026-12-19T13:50:34Z",
+  "pushedAt": "2026-12-19T22:31:23Z",
   "defaultBranch": "main",
   "topics": [],
   "license": "MIT",
@@ -53,7 +53,7 @@
       "registry": "https://registry.npmjs.org/"
     },
     "scripts": {
-      "biome": "pnpm dlx @biomejs/biome@2.6.8",
+      "biome": "pnpm dlx @biomejs/biome@2.6.11",
       "biome:check": "pnpm biome check",
       "biome:fix": "pnpm biome check --fix",
       "biome:migrate": "pnpm biome migrate --write",
@@ -65,8 +65,8 @@
       "lint": "pnpm lint:check",
       "lint:check": "pnpm biome:check",
       "lint:fix": "pnpm biome:fix",
-      "knip": "pnpm dlx knip@6.45.1 --dependencies --files --no-gitignore --no-config-hints",
-      "knip:check": "pnpm \"/^knip:(development|production)\\$/\"",
+      "knip": "pnpm dlx knip@6.56.2 --dependencies --files --no-gitignore --no-config-hints",
+      "knip:check": "pnpm \"/^knip:(?!check\\$)/\"",
       "knip:development": "pnpm knip",
       "knip:production": "pnpm knip --production --strict",
       "test": "pnpm test:unit",
@@ -79,7 +79,7 @@
       "type:check:integration": "tsc -p integration",
       "type:check:environments": "tsc -p environment-tests/tsconfig.main.json && tsc -p environment-tests/tsconfig.renderer.json && tsc -p environment-tests",
       "build": "vite build && vite build --mode main",
-      "dev": "pnpm \"/^dev:(renderer|main)\\$/\"",
+      "dev": "pnpm \"/^dev:/\"",
       "dev:main": "vite build --watch --mode main",
       "dev:renderer": "vite build --watch --no-emptyOutDir",
       "bump-version": "pnpm version --no-commit-hooks --no-git-checks --no-git-tag-version",
@@ -89,28 +89,28 @@
       "clean:dts": "pnpm dlx shx@0.4.0 rm -f \"src/**/*.d.css.ts\" \"src/**/*.d.scss.ts\"",
       "clean:node_modules": "pnpm dlx shx@0.4.0 rm -rf node_modules",
       "clean:tgz": "pnpm dlx shx@0.4.0 rm -f \"*.tgz\"",
-      "clean:all": "pnpm \"/^clean:(dist|dts|node_modules|tgz)\\$/\""
+      "clean:all": "pnpm \"/^clean:(?!all\\$)/\""
     },
     "devDependencies": {
       "@freelensapp/extensions": "2.1.0",
       "@testing-library/dom": "10.4.2",
       "@testing-library/react": "16.3.3",
-      "@types/node": "24.19.2",
-      "@types/react": "19.3.0",
+      "@types/node": "24.19.5",
+      "@types/react": "19.3.4",
       "@types/react-dom": "19.3.0",
-      "@vitejs/plugin-react": "6.3.0",
-      "electron": "44.11.5",
+      "@vitejs/plugin-react": "6.3.1",
+      "electron": "44.13.3",
       "esbuild": "0.28.2",
-      "jsdom": "31.0.1",
-      "mobx": "7.1.7",
+      "jsdom": "31.3.0",
+      "mobx": "7.1.8",
       "mobx-react": "10.0.4",
-      "playwright": "1.65.1",
+      "playwright": "1.66.0",
       "react": "19.3.1",
       "react-dom": "19.3.1",
-      "sass-embedded": "1.108.2",
+      "sass-embedded": "1.109.0",
       "typescript": "7.0.2",
-      "vite": "8.3.8",
-      "vitest": "5.1.1"
+      "vite": "8.4.4",
+      "vitest": "5.1.2"
     },
     "keywords": [
       "extension",
@@ -119,7 +119,7 @@
       "openlens",
       "freelens"
     ],
-    "packageManager": "pnpm@12.23.0"
+    "packageManager": "pnpm@12.30.1"
   },
   "releases": [
     {
@@ -1677,5 +1677,5 @@
   },
   "totalReleases": 25,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-19T20:16:43.827Z"
+  "lastScanned": "2026-12-19T23:06:20.673Z"
 }
