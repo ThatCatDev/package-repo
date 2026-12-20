@@ -136,7 +136,7 @@
         {
           "name": "freelens-stats-extension-0.1.1.tgz",
           "size": 751708,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/YoranSys/freelens-sre-stats-extension/releases/download/v0.1.1/freelens-stats-extension-0.1.1.tgz",
           "createdAt": "2026-02-04T19:35:49Z",
@@ -162,7 +162,7 @@
         {
           "name": "freelens-stats-extension-0.1.0.tgz",
           "size": 722027,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/YoranSys/freelens-sre-stats-extension/releases/download/v0.1.0/freelens-stats-extension-0.1.0.tgz",
           "createdAt": "2026-02-04T16:01:40Z",
@@ -211,7 +211,7 @@
       "releaseName": "v0.1.1",
       "size": 751708,
       "downloadUrl": "https://github.com/YoranSys/freelens-sre-stats-extension/releases/download/v0.1.1/freelens-stats-extension-0.1.1.tgz",
-      "downloadCount": 3,
+      "downloadCount": 4,
       "type": "tar.gz",
       "createdAt": "2026-02-04T19:35:49Z"
     },
@@ -221,7 +221,7 @@
       "releaseName": "v0.1.0",
       "size": 722027,
       "downloadUrl": "https://github.com/YoranSys/freelens-sre-stats-extension/releases/download/v0.1.0/freelens-stats-extension-0.1.0.tgz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "type": "tar.gz",
       "createdAt": "2026-02-04T16:01:40Z"
     }
@@ -243,7 +243,7 @@
       {
         "name": "freelens-stats-extension-0.1.1.tgz",
         "size": 751708,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/YoranSys/freelens-sre-stats-extension/releases/download/v0.1.1/freelens-stats-extension-0.1.1.tgz",
         "createdAt": "2026-02-04T19:35:49Z",
@@ -254,5 +254,5 @@
   },
   "totalReleases": 2,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-20T01:50:46.475Z"
+  "lastScanned": "2026-12-20T07:09:38.927Z"
 }
