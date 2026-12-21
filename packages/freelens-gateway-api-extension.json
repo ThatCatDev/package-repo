@@ -8,8 +8,8 @@
   "forks": 5,
   "language": "TypeScript",
   "createdAt": "2026-05-10T21:47:03Z",
-  "updatedAt": "2026-12-07T10:26:37Z",
-  "pushedAt": "2026-12-19T21:46:55Z",
+  "updatedAt": "2026-12-21T19:17:00Z",
+  "pushedAt": "2026-12-21T19:51:43Z",
   "defaultBranch": "main",
   "topics": [
     "freelens",
@@ -29,7 +29,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/gateway-api-extension",
-    "version": "1.0.0",
+    "version": "1.1.0-0",
     "description": "Freelens extension for Gateway API",
     "repository": {
       "type": "git",
@@ -57,7 +57,7 @@
       "registry": "https://registry.npmjs.org/"
     },
     "scripts": {
-      "biome": "pnpm dlx @biomejs/biome@2.6.3",
+      "biome": "pnpm dlx @biomejs/biome@2.6.11",
       "biome:check": "pnpm biome check",
       "biome:fix": "pnpm biome check --fix",
       "biome:migrate": "pnpm biome migrate --write",
@@ -69,7 +69,7 @@
       "lint": "pnpm lint:check",
       "lint:check": "pnpm biome:check",
       "lint:fix": "pnpm biome:fix",
-      "knip": "pnpm dlx knip@6.41.0 --dependencies --files --no-gitignore --no-config-hints",
+      "knip": "pnpm dlx knip@6.56.2 --dependencies --files --no-gitignore --no-config-hints",
       "knip:check": "pnpm \"/^knip:(?!check\\$)/\"",
       "knip:development": "pnpm knip",
       "knip:production": "pnpm knip --production --strict",
@@ -95,25 +95,25 @@
       "clean:all": "pnpm \"/^clean:(?!all\\$)/\""
     },
     "devDependencies": {
-      "@freelensapp/extensions": "2.0.0",
+      "@freelensapp/extensions": "2.2.0",
       "@testing-library/dom": "10.4.2",
       "@testing-library/react": "16.3.3",
-      "@types/node": "24.19.2",
-      "@types/react": "19.3.0",
+      "@types/node": "24.19.5",
+      "@types/react": "19.3.4",
       "@types/react-dom": "19.3.0",
-      "@vitejs/plugin-react": "6.1.2",
-      "electron": "44.10.0",
+      "@vitejs/plugin-react": "6.3.1",
+      "electron": "44.13.3",
       "esbuild": "0.28.2",
-      "jsdom": "30.1.3",
-      "mobx": "7.0.6",
-      "mobx-react": "10.0.2",
-      "playwright": "1.64.1",
+      "jsdom": "31.3.0",
+      "mobx": "7.1.8",
+      "mobx-react": "10.0.4",
+      "playwright": "1.66.0",
       "react": "19.3.1",
       "react-dom": "19.3.1",
-      "sass-embedded": "1.105.2",
+      "sass-embedded": "1.109.0",
       "typescript": "7.0.2",
-      "vite": "8.3.5",
-      "vitest": "5.0.5"
+      "vite": "8.4.4",
+      "vitest": "5.1.2"
     },
     "keywords": [
       "extension",
@@ -123,7 +123,7 @@
       "freelens",
       "gateway"
     ],
-    "packageManager": "pnpm@12.11.2"
+    "packageManager": "pnpm@12.30.1"
   },
   "releases": [
     {
@@ -163,7 +163,7 @@
         {
           "name": "freelensapp-gateway-api-extension-1.0.0.tgz",
           "size": 70700,
-          "downloadCount": 80,
+          "downloadCount": 83,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.0.0/freelensapp-gateway-api-extension-1.0.0.tgz",
           "createdAt": "2026-10-28T21:09:54Z",
@@ -173,7 +173,7 @@
         {
           "name": "freelensapp-gateway-api-extension-1.0.0.tgz.sha256",
           "size": 110,
-          "downloadCount": 22,
+          "downloadCount": 23,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.0.0/freelensapp-gateway-api-extension-1.0.0.tgz.sha256",
           "createdAt": "2026-10-28T21:09:54Z",
@@ -219,7 +219,7 @@
         {
           "name": "freelensapp-gateway-api-extension-0.2.2.tgz",
           "size": 58460,
-          "downloadCount": 97,
+          "downloadCount": 98,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v0.2.2/freelensapp-gateway-api-extension-0.2.2.tgz",
           "createdAt": "2026-07-10T10:21:45Z",
@@ -428,7 +428,7 @@
       "releaseName": "v1.0.0",
       "size": 70700,
       "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.0.0/freelensapp-gateway-api-extension-1.0.0.tgz",
-      "downloadCount": 80,
+      "downloadCount": 83,
       "type": "tar.gz",
       "createdAt": "2026-10-28T21:09:54Z"
     },
@@ -438,7 +438,7 @@
       "releaseName": "v0.2.2",
       "size": 58460,
       "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v0.2.2/freelensapp-gateway-api-extension-0.2.2.tgz",
-      "downloadCount": 97,
+      "downloadCount": 98,
       "type": "tar.gz",
       "createdAt": "2026-07-10T10:21:45Z"
     },
@@ -510,7 +510,7 @@
       {
         "name": "freelensapp-gateway-api-extension-1.0.0.tgz",
         "size": 70700,
-        "downloadCount": 80,
+        "downloadCount": 83,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.0.0/freelensapp-gateway-api-extension-1.0.0.tgz",
         "createdAt": "2026-10-28T21:09:54Z",
@@ -520,7 +520,7 @@
       {
         "name": "freelensapp-gateway-api-extension-1.0.0.tgz.sha256",
         "size": 110,
-        "downloadCount": 22,
+        "downloadCount": 23,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.0.0/freelensapp-gateway-api-extension-1.0.0.tgz.sha256",
         "createdAt": "2026-10-28T21:09:54Z",
@@ -531,5 +531,5 @@
   },
   "totalReleases": 5,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-21T10:42:48.796Z"
+  "lastScanned": "2026-12-21T19:57:20.259Z"
 }

@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-04-14T15:33:57Z",
   "updatedAt": "2026-11-12T16:32:57Z",
-  "pushedAt": "2026-12-19T22:31:23Z",
+  "pushedAt": "2026-12-21T18:29:08Z",
   "defaultBranch": "main",
   "topics": [],
   "license": "MIT",
@@ -25,7 +25,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/example-extension",
-    "version": "2.1.1-0",
+    "version": "2.2.1-0",
     "description": "Example of a Freelens extension",
     "repository": {
       "type": "git",
@@ -39,7 +39,7 @@
     ],
     "engines": {
       "node": ">= 24.0.0",
-      "freelens": "^2.0.0"
+      "freelens": "^2.2.0"
     },
     "copyright": "© 2025-2026 Freelens Authors",
     "license": "MIT",
@@ -92,7 +92,7 @@
       "clean:all": "pnpm \"/^clean:(?!all\\$)/\""
     },
     "devDependencies": {
-      "@freelensapp/extensions": "2.1.0",
+      "@freelensapp/extensions": "2.2.0",
       "@testing-library/dom": "10.4.2",
       "@testing-library/react": "16.3.3",
       "@types/node": "24.19.5",
@@ -122,6 +122,82 @@
     "packageManager": "pnpm@12.30.1"
   },
   "releases": [
+    {
+      "id": 491544558,
+      "tagName": "v2.2.0",
+      "name": "v2.2.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-21T16:57:20Z",
+      "publishedAt": "2026-12-21T16:58:16Z",
+      "body": "The example extension follows Freelens 2.2.0 and requires it now (`engines.freelens: ^2.2.0`): Freelens 2.2 puts an error boundary of its own around every component an extension registers, so the template drops its own. The integration tests run against 2.2.0 only. Use v2.1.0 with Freelens 2.0 and 2.1.\n\nThe release assets now come with a CycloneDX SBOM next to the SPDX one, and with attested build provenance, which the extension marketplace of Freelens 2.2 shows apart from a checksum alone.\n\n## For extensions made from the template\n\n* **Error boundaries are the host's.** `src/renderer/components/error-boundary.tsx`, `error-page.tsx` with its SCSS module, and their tests are removed, and so are the `with*ErrorBoundary` wrappers in `src/renderer/index.tsx`; the registration fields are back to their plain form. An error a component throws replaces that component alone, and the host logs it with the extension's name. \"Renderer Components\" in `AGENTS.md` describes what the host's boundary covers. An extension that drops its boundaries needs `engines.freelens: ^2.2.0`, since on an older Freelens the error replaces the whole window or cluster view.\n* **Integration tests** find the extension on the Extensions page in the card layout of Freelens 2.2, and look for the host's error view (`.ErrorBoundary`) in the details check.\n* **pnpm comes from mise, not from Corepack**, which Node no longer bundles from version 26: `mise.toml` and `mise.lock` pin it next to the other tools, the workflows install it with `jdx/mise-action`, and `packageManager` carries no Corepack hash. Renovate moves both to the pnpm of Freelens.\n* **The release** publishes a CycloneDX SBOM (`*-cdx.json`) with its checksum and attests the build provenance of the assets (`attestations: write` in `release.yaml`).\n* **Renovate** keeps a major update in the `Freelens dependencies` group PR (`separateMajorMinor: false`), and pnpm's `minimumReleaseAge` exempts every Electron version, as in Freelens.\n* **knip 6.46** splits a script at every `|`: the `knip:check`, `dev` and `clean:all` scripts select their sub-scripts with a lookahead instead of an alternation.\n* **CI**: a test report of the unit and integration tests is commented on the pull request, and the Claude workflows read only the comments of collaborators, log one line per tool call and report the token and plan usage of the agent.\n\n| Library                   | v2.1.0  | v2.2.0  |\n| ------------------------- | ------- | ------- |\n| `@freelensapp/extensions` | 2.1.0   | 2.2.0   |\n| mobx                      | 7.1.7   | 7.1.8   |\n| mobx-react                | 10.0.4  | 10.0.4  |\n| electron                  | 44.11.5 | 44.13.3 |\n| vite                      | 8.3.8   | 8.4.4   |\n| vitest                    | 5.1.1   | 5.1.2   |\n| playwright                | 1.65.1  | 1.66.0  |\n| node                      | 24.22.3 | 24.24.0 |\n| pnpm                      | 12.21.0 | 12.30.1 |\n\n## What's Changed\n\n### Extension\n\n* Require Freelens 2.2 and drop the error boundaries of the extension by @claude[bot] in https://github.com/freelensapp/freelens-example-extension/pull/443\n\n### Integration tests\n\n* Find the extension on the Extensions page of Freelens 2.2 too by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/441\n\n### CI and release\n\n* Publish a CycloneDX SBOM with the release, as Freelens does by @dex4er in de71139\n* Attest the build provenance of the release assets by @dex4er in 5c75d60\n* Install pnpm with mise instead of Corepack, which Node 26 drops by @dex4er in 44638f2\n* Report the tests on the pull request and log one line per tool call of the Claude agent by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/438\n* Bring the Claude workflows, the test report and the kind cluster up to Freelens by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/439\n* Let only collaborators' comments reach the Claude agent by @dex4er in 5468a11\n* Keep major updates in the Freelens dependencies group PR by @dex4er in 1ab7bd8\n* Exempt every Electron version from pnpm's minimumReleaseAge by @dex4er in 885bdbe\n* Select the scripts of knip:check, dev and clean:all without alternation by @dex4er in 9dc2115\n* Turn off the shellcheck run of actionlint in Trunk by @dex4er in 4df33cc\n\n## Updates\n\n* Update Freelens dependencies by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/437\n* Update pnpm to v12.23.0 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/433\n* Update dependency jdx/mise to v2026.11.14 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/432\n* Update dependency jdx/mise to v2026.12.13 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/434\n* Automated trunk upgrade: cli 1.29.0 → 1.31.0, shfmt 3.14.1 → 3.15.0, trunk-io/plugins v1.11.0 → v1.12.0 by @freelensbot in https://github.com/freelensapp/freelens-example-extension/pull/435\n\n**Full Changelog**: https://github.com/freelensapp/freelens-example-extension/compare/v2.1.0...v2.2.0\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-example-extension-2.2.0-cdx.json",
+          "size": 123084,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0-cdx.json",
+          "createdAt": "2026-12-21T16:58:15Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-example-extension-2.2.0-cdx.json.sha256",
+          "size": 111,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0-cdx.json.sha256",
+          "createdAt": "2026-12-21T16:58:15Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-example-extension-2.2.0-spdx.json",
+          "size": 224038,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0-spdx.json",
+          "createdAt": "2026-12-21T16:58:15Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-example-extension-2.2.0-spdx.json.sha256",
+          "size": 112,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0-spdx.json.sha256",
+          "createdAt": "2026-12-21T16:58:15Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-example-extension-2.2.0.tgz",
+          "size": 17655,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0.tgz",
+          "createdAt": "2026-12-21T16:58:15Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-example-extension-2.2.0.tgz.sha256",
+          "size": 106,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0.tgz.sha256",
+          "createdAt": "2026-12-21T16:58:15Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
     {
       "id": 453730862,
       "tagName": "v2.1.0",
@@ -951,7 +1027,7 @@
         {
           "name": "freelensapp-extension-example-1.2.0.tgz",
           "size": 6121,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v1.2.0/freelensapp-extension-example-1.2.0.tgz",
           "createdAt": "2025-05-15T14:35:32Z",
@@ -977,7 +1053,7 @@
         {
           "name": "freelensapp-extension-example-1.0.1.tgz",
           "size": 7635,
-          "downloadCount": 8,
+          "downloadCount": 9,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v1.0.1/freelensapp-extension-example-1.0.1.tgz",
           "createdAt": "2025-05-09T16:42:07Z",
@@ -1003,7 +1079,7 @@
         {
           "name": "freelensapp-extension-example-1.0.0.tgz",
           "size": 7634,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v1.0.0/freelensapp-extension-example-1.0.0.tgz",
           "createdAt": "2025-05-06T19:33:04Z",
@@ -1014,6 +1090,13 @@
     }
   ],
   "tags": [
+    {
+      "name": "v2.2.0",
+      "commitSha": "5e304b54e1ecc3ca67139818e5bc94e3feac35c8",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-example-extension/commits/5e304b54e1ecc3ca67139818e5bc94e3feac35c8",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-example-extension/zipball/refs/tags/v2.2.0",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-example-extension/tarball/refs/tags/v2.2.0"
+    },
     {
       "name": "v2.1.0",
       "commitSha": "89fe34a73df8315010a861b10ba0c3ecba280fe7",
@@ -1192,6 +1275,13 @@
   ],
   "versionHistory": [
     {
+      "version": "v2.2.0",
+      "name": "v2.2.0",
+      "publishedAt": "2026-12-21T16:58:16Z",
+      "isPrerelease": false,
+      "notes": "The example extension follows Freelens 2.2.0 and requires it now (`engines.freelens: ^2.2.0`): Freelens 2.2 puts an error boundary of its own around every component an extension registers, so the template drops its own. The integration tests run against 2.2.0 only. Use v2.1.0 with Freelens 2.0 and 2.1.\n\nThe release assets now come with a CycloneDX SBOM next to the SPDX one, and with attested build provenance, which the extension marketplace of Freelens 2.2 shows apart from a checksum alone.\n\n## For extensions made from the template\n\n* **Error boundaries are the host's.** `src/renderer/components/error-boundary.tsx`, `error-page.tsx` with its SCSS module, and their tests are removed, and so are the `with*ErrorBoundary` wrappers in `src/renderer/index.tsx`; the registration fields are back to their plain form. An error a component throws replaces that component alone, and the host logs it with the extension's name. \"Renderer Components\" in `AGENTS.md` describes what the host's boundary covers. An extension that drops its boundaries needs `engines.freelens: ^2.2.0`, since on an older Freelens the error replaces the whole window or cluster view.\n* **Integration tests** find the extension on the Extensions page in the card layout of Freelens 2.2, and look for the host's error view (`.ErrorBoundary`) in the details check.\n* **pnpm comes from mise, not from Corepack**, which Node no longer bundles from version 26: `mise.toml` and `mise.lock` pin it next to the other tools, the workflows install it with `jdx/mise-action`, and `packageManager` carries no Corepack hash. Renovate moves both to the pnpm of Freelens.\n* **The release** publishes a CycloneDX SBOM (`*-cdx.json`) with its checksum and attests the build provenance of the assets (`attestations: write` in `release.yaml`).\n* **Renovate** keeps a major update in the `Freelens dependencies` group PR (`separateMajorMinor: false`), and pnpm's `minimumReleaseAge` exempts every Electron version, as in Freelens.\n* **knip 6.46** splits a script at every `|`: the `knip:check`, `dev` and `clean:all` scripts select their sub-scripts with a lookahead instead of an alternation.\n* **CI**: a test report of the unit and integration tests is commented on the pull request, and the Claude workflows read only the comments of collaborators, log one line per tool call and report the token and plan usage of the agent.\n\n| Library                   | v2.1.0  | v2.2.0  |\n| ------------------------- | ------- | ------- |\n| `@freelensapp/extensions` | 2.1.0   | 2.2.0   |\n| mobx                      | 7.1.7   | 7.1.8   |\n| mobx-react                | 10.0.4  | 10.0.4  |\n| electron                  | 44.11.5 | 44.13.3 |\n| vite                      | 8.3.8   | 8.4.4   |\n| vitest                    | 5.1.1   | 5.1.2   |\n| playwright                | 1.65.1  | 1.66.0  |\n| node                      | 24.22.3 | 24.24.0 |\n| pnpm                      | 12.21.0 | 12.30.1 |\n\n## What's Changed\n\n### Extension\n\n* Require Freelens 2.2 and drop the error boundaries of the extension by @claude[bot] in https://github.com/freelensapp/freelens-example-extension/pull/443\n\n### Integration tests\n\n* Find the extension on the Extensions page of Freelens 2.2 too by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/441\n\n### CI and release\n\n* Publish a CycloneDX SBOM with the release, as Freelens does by @dex4er in de71139\n* Attest the build provenance of the release assets by @dex4er in 5c75d60\n* Install pnpm with mise instead of Corepack, which Node 26 drops by @dex4er in 44638f2\n* Report the tests on the pull request and log one line per tool call of the Claude agent by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/438\n* Bring the Claude workflows, the test report and the kind cluster up to Freelens by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/439\n* Let only collaborators' comments reach the Claude agent by @dex4er in 5468a11\n* Keep major updates in the Freelens dependencies group PR by @dex4er in 1ab7bd8\n* Exempt every Electron version from pnpm's minimumReleaseAge by @dex4er in 885bdbe\n* Select the scripts of knip:check, dev and clean:all without alternation by @dex4er in 9dc2115\n* Turn off the shellcheck run of actionlint in Trunk by @dex4er in 4df33cc\n\n## Updates\n\n* Update Freelens dependencies by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/437\n* Update pnpm to v12.23.0 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/433\n* Update dependency jdx/mise to v2026.11.14 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/432\n* Update dependency jdx/mise to v2026.12.13 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/434\n* Automated trunk upgrade: cli 1.29.0 → 1.31.0, shfmt 3.14.1 → 3.15.0, trunk-io/plugins v1.11.0 → v1.12.0 by @freelensbot in https://github.com/freelensapp/freelens-example-extension/pull/435\n\n**Full Changelog**: https://github.com/freelensapp/freelens-example-extension/compare/v2.1.0...v2.2.0\n"
+    },
+    {
       "version": "v2.1.0",
       "name": "v2.1.0",
       "publishedAt": "2026-11-21T13:59:18Z",
@@ -1368,6 +1458,16 @@
     }
   ],
   "tarFiles": [
+    {
+      "filename": "freelensapp-example-extension-2.2.0.tgz",
+      "releaseTag": "v2.2.0",
+      "releaseName": "v2.2.0",
+      "size": 17655,
+      "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0.tgz",
+      "downloadCount": 2,
+      "type": "tar.gz",
+      "createdAt": "2026-12-21T16:58:15Z"
+    },
     {
       "filename": "freelensapp-example-extension-2.1.0.tgz",
       "releaseTag": "v2.1.0",
@@ -1594,7 +1694,7 @@
       "releaseName": "v1.2.0",
       "size": 6121,
       "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v1.2.0/freelensapp-extension-example-1.2.0.tgz",
-      "downloadCount": 6,
+      "downloadCount": 7,
       "type": "tar.gz",
       "createdAt": "2025-05-15T14:35:32Z"
     },
@@ -1604,7 +1704,7 @@
       "releaseName": "v1.0.1",
       "size": 7635,
       "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v1.0.1/freelensapp-extension-example-1.0.1.tgz",
-      "downloadCount": 8,
+      "downloadCount": 9,
       "type": "tar.gz",
       "createdAt": "2025-05-09T16:42:07Z"
     },
@@ -1614,68 +1714,88 @@
       "releaseName": "v1.0.0",
       "size": 7634,
       "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v1.0.0/freelensapp-extension-example-1.0.0.tgz",
-      "downloadCount": 6,
+      "downloadCount": 7,
       "type": "tar.gz",
       "createdAt": "2025-05-06T19:33:04Z"
     }
   ],
   "latestRelease": {
-    "id": 453730862,
-    "tagName": "v2.1.0",
-    "name": "v2.1.0",
+    "id": 491544558,
+    "tagName": "v2.2.0",
+    "name": "v2.2.0",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-11-21T13:58:24Z",
-    "publishedAt": "2026-11-21T13:59:18Z",
-    "body": "The example extension follows Freelens 2.1.0. It still needs Freelens 2.0.0 or newer (`engines.freelens: ^2.0.0`), and the integration tests now run against both 2.0.0 and 2.1.0.\n\n## For extensions made from the template\n\n* **`LICENSE`** lacked the last word of the MIT text, \"SOFTWARE.\". An extension that copied it should add the word.\n* **Error boundaries** now cover `appPreferences` (`withPreferenceErrorBoundary`) and `kubeWorkloadsOverviewItems` (`withWorkloadsOverviewErrorBoundary`) as well. In \"Renderer Components\", `AGENTS.md` now has a table of every registration field that takes components: what the host replaces when the component throws, and which wrapper or `fallback` covers it.\n* **Plain CSS modules** (`.module.css`) work next to SCSS modules: knip, `clean:dts` and `AGENTS.md` cover both.\n* **`svgo.config.mjs` is removed.** Nothing ran it, because Biome formats the SVG files.\n* **The agent skills** `create-extension` and `port-extension-to-v2` moved to the `freelens` plugin of Claude Code in freelensapp/freelens.\n\n| Library                   | v2.0.0  | v2.1.0  |\n| ------------------------- | ------- | ------- |\n| `@freelensapp/extensions` | 2.0.0   | 2.1.0   |\n| mobx                      | 7.0.6   | 7.1.7   |\n| mobx-react                | 10.0.2  | 10.0.4  |\n| electron                  | 44.10.0 | 44.11.5 |\n| vite                      | 8.3.5   | 8.3.8   |\n| vitest                    | 5.0.5   | 5.1.1   |\n| node                      | 24.22.1 | 24.22.3 |\n| pnpm                      | 12.15.0 | 12.21.0 |\n\n## What's Changed\n\n### Extension\n\n* Complete the LICENSE text and remove the unused SVGO config by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/425\n* Wrap preferences and Workloads Overview items in an error boundary by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/426\n* Support plain CSS modules next to SCSS modules by @claude[bot] in https://github.com/freelensapp/freelens-example-extension/pull/427\n\n### Integration tests\n\n* Describe a renderer error whose text says nothing in the integration tests by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/406\n* Take over the findings of the gateway extension's CDP integration tests by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/408\n* Keep an in-place installation of the checkout in the integration tests by @claude[bot] in https://github.com/freelensapp/freelens-example-extension/pull/412\n* Reload the cluster frame when the dev file route of Freelens dev failed a module by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/416\n* Require one integration tests job that collects the matrix by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/418\n* Count Electron's IPC send errors in the main log of the integration tests, and check that a store's `toJSON()` returns plain data, by @claude[bot] in https://github.com/freelensapp/freelens-example-extension/pull/424\n* Scope dismissNotifications to the notifications and call it before Install by @claude[bot] in https://github.com/freelensapp/freelens-example-extension/pull/428\n* Run the integration tests against Freelens v2.1.0 too by @dex4er in 0cf0848\n\n### Agent skills and documentation\n\n* Move the agent skills to the freelens plugin in freelensapp/freelens by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/422\n* Remove testing with unpublished Freelens from README.md by @dex4er in e599f13\n\n### CI and release\n\n* Delete the caches of a pull request when it is closed by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/413\n* Run the workflows on Ubuntu 26.04 by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/414\n* Run the CI workflows on pull requests to any branch, and on automated trunk upgrade commits and pull requests\n* Run Biome under Trunk without `--config-path`, and reformat with the new Biome version in the biome migrate workflow\n* Remove the npm audit workflow, and skip the npm dedupe commit when the branch already has the result\n* Let the CI agent write to discussions, and run pnpm and node on the pull requests it opened\n* Choose the bump of Automated npm version from a list, and do not tag the X.Y.Z-0 prerelease\n\n## Updates\n\n* Update Freelens dependencies by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/417\n* Update pnpm to v12.21.0 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/407\n* Update dependency jdx/mise to v2026.11.12 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/403\n* Update dependency jsdom to v31 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/423\n* Automated trunk upgrade: cli 1.25.0 → 1.29.0, actionlint 1.17.0 → 1.17.1 by @freelensbot in https://github.com/freelensapp/freelens-example-extension/pull/421\n\n**Full Changelog**: https://github.com/freelensapp/freelens-example-extension/compare/v2.0.0...v2.1.0\n",
+    "createdAt": "2026-12-21T16:57:20Z",
+    "publishedAt": "2026-12-21T16:58:16Z",
+    "body": "The example extension follows Freelens 2.2.0 and requires it now (`engines.freelens: ^2.2.0`): Freelens 2.2 puts an error boundary of its own around every component an extension registers, so the template drops its own. The integration tests run against 2.2.0 only. Use v2.1.0 with Freelens 2.0 and 2.1.\n\nThe release assets now come with a CycloneDX SBOM next to the SPDX one, and with attested build provenance, which the extension marketplace of Freelens 2.2 shows apart from a checksum alone.\n\n## For extensions made from the template\n\n* **Error boundaries are the host's.** `src/renderer/components/error-boundary.tsx`, `error-page.tsx` with its SCSS module, and their tests are removed, and so are the `with*ErrorBoundary` wrappers in `src/renderer/index.tsx`; the registration fields are back to their plain form. An error a component throws replaces that component alone, and the host logs it with the extension's name. \"Renderer Components\" in `AGENTS.md` describes what the host's boundary covers. An extension that drops its boundaries needs `engines.freelens: ^2.2.0`, since on an older Freelens the error replaces the whole window or cluster view.\n* **Integration tests** find the extension on the Extensions page in the card layout of Freelens 2.2, and look for the host's error view (`.ErrorBoundary`) in the details check.\n* **pnpm comes from mise, not from Corepack**, which Node no longer bundles from version 26: `mise.toml` and `mise.lock` pin it next to the other tools, the workflows install it with `jdx/mise-action`, and `packageManager` carries no Corepack hash. Renovate moves both to the pnpm of Freelens.\n* **The release** publishes a CycloneDX SBOM (`*-cdx.json`) with its checksum and attests the build provenance of the assets (`attestations: write` in `release.yaml`).\n* **Renovate** keeps a major update in the `Freelens dependencies` group PR (`separateMajorMinor: false`), and pnpm's `minimumReleaseAge` exempts every Electron version, as in Freelens.\n* **knip 6.46** splits a script at every `|`: the `knip:check`, `dev` and `clean:all` scripts select their sub-scripts with a lookahead instead of an alternation.\n* **CI**: a test report of the unit and integration tests is commented on the pull request, and the Claude workflows read only the comments of collaborators, log one line per tool call and report the token and plan usage of the agent.\n\n| Library                   | v2.1.0  | v2.2.0  |\n| ------------------------- | ------- | ------- |\n| `@freelensapp/extensions` | 2.1.0   | 2.2.0   |\n| mobx                      | 7.1.7   | 7.1.8   |\n| mobx-react                | 10.0.4  | 10.0.4  |\n| electron                  | 44.11.5 | 44.13.3 |\n| vite                      | 8.3.8   | 8.4.4   |\n| vitest                    | 5.1.1   | 5.1.2   |\n| playwright                | 1.65.1  | 1.66.0  |\n| node                      | 24.22.3 | 24.24.0 |\n| pnpm                      | 12.21.0 | 12.30.1 |\n\n## What's Changed\n\n### Extension\n\n* Require Freelens 2.2 and drop the error boundaries of the extension by @claude[bot] in https://github.com/freelensapp/freelens-example-extension/pull/443\n\n### Integration tests\n\n* Find the extension on the Extensions page of Freelens 2.2 too by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/441\n\n### CI and release\n\n* Publish a CycloneDX SBOM with the release, as Freelens does by @dex4er in de71139\n* Attest the build provenance of the release assets by @dex4er in 5c75d60\n* Install pnpm with mise instead of Corepack, which Node 26 drops by @dex4er in 44638f2\n* Report the tests on the pull request and log one line per tool call of the Claude agent by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/438\n* Bring the Claude workflows, the test report and the kind cluster up to Freelens by @dex4er in https://github.com/freelensapp/freelens-example-extension/pull/439\n* Let only collaborators' comments reach the Claude agent by @dex4er in 5468a11\n* Keep major updates in the Freelens dependencies group PR by @dex4er in 1ab7bd8\n* Exempt every Electron version from pnpm's minimumReleaseAge by @dex4er in 885bdbe\n* Select the scripts of knip:check, dev and clean:all without alternation by @dex4er in 9dc2115\n* Turn off the shellcheck run of actionlint in Trunk by @dex4er in 4df33cc\n\n## Updates\n\n* Update Freelens dependencies by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/437\n* Update pnpm to v12.23.0 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/433\n* Update dependency jdx/mise to v2026.11.14 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/432\n* Update dependency jdx/mise to v2026.12.13 by @renovate[bot] in https://github.com/freelensapp/freelens-example-extension/pull/434\n* Automated trunk upgrade: cli 1.29.0 → 1.31.0, shfmt 3.14.1 → 3.15.0, trunk-io/plugins v1.11.0 → v1.12.0 by @freelensbot in https://github.com/freelensapp/freelens-example-extension/pull/435\n\n**Full Changelog**: https://github.com/freelensapp/freelens-example-extension/compare/v2.1.0...v2.2.0\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelensapp-example-extension-2.1.0-spdx.json",
-        "size": 192103,
+        "name": "freelensapp-example-extension-2.2.0-cdx.json",
+        "size": 123084,
         "downloadCount": 1,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0-spdx.json",
-        "createdAt": "2026-11-21T13:59:18Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0-cdx.json",
+        "createdAt": "2026-12-21T16:58:15Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-example-extension-2.1.0-spdx.json.sha256",
+        "name": "freelensapp-example-extension-2.2.0-cdx.json.sha256",
+        "size": 111,
+        "downloadCount": 1,
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0-cdx.json.sha256",
+        "createdAt": "2026-12-21T16:58:15Z",
+        "isTarGz": false,
+        "isTar": false
+      },
+      {
+        "name": "freelensapp-example-extension-2.2.0-spdx.json",
+        "size": 224038,
+        "downloadCount": 1,
+        "contentType": "application/json",
+        "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0-spdx.json",
+        "createdAt": "2026-12-21T16:58:15Z",
+        "isTarGz": false,
+        "isTar": false
+      },
+      {
+        "name": "freelensapp-example-extension-2.2.0-spdx.json.sha256",
         "size": 112,
         "downloadCount": 1,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0-spdx.json.sha256",
-        "createdAt": "2026-11-21T13:59:18Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0-spdx.json.sha256",
+        "createdAt": "2026-12-21T16:58:15Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-example-extension-2.1.0.tgz",
-        "size": 21759,
-        "downloadCount": 10,
+        "name": "freelensapp-example-extension-2.2.0.tgz",
+        "size": 17655,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0.tgz",
-        "createdAt": "2026-11-21T13:59:18Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0.tgz",
+        "createdAt": "2026-12-21T16:58:15Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelensapp-example-extension-2.1.0.tgz.sha256",
+        "name": "freelensapp-example-extension-2.2.0.tgz.sha256",
         "size": 106,
-        "downloadCount": 9,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.1.0/freelensapp-example-extension-2.1.0.tgz.sha256",
-        "createdAt": "2026-11-21T13:59:18Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-example-extension/releases/download/v2.2.0/freelensapp-example-extension-2.2.0.tgz.sha256",
+        "createdAt": "2026-12-21T16:58:15Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 25,
+  "totalReleases": 26,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-21T10:42:47.772Z"
+  "lastScanned": "2026-12-21T19:57:19.382Z"
 }
