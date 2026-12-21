@@ -131,7 +131,7 @@
         {
           "name": "freelensapp-kubeblocks-extension-0.1.2.tgz",
           "size": 238562,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/jhajali/freelens-kubeblocks-extension/releases/download/v0.1.2/freelensapp-kubeblocks-extension-0.1.2.tgz",
           "createdAt": "2026-04-01T11:01:52Z",
@@ -166,7 +166,7 @@
       "releaseName": "v0.1.2",
       "size": 238562,
       "downloadUrl": "https://github.com/jhajali/freelens-kubeblocks-extension/releases/download/v0.1.2/freelensapp-kubeblocks-extension-0.1.2.tgz",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "type": "tar.gz",
       "createdAt": "2026-04-01T11:01:52Z"
     }
@@ -188,7 +188,7 @@
       {
         "name": "freelensapp-kubeblocks-extension-0.1.2.tgz",
         "size": 238562,
-        "downloadCount": 0,
+        "downloadCount": 1,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/jhajali/freelens-kubeblocks-extension/releases/download/v0.1.2/freelensapp-kubeblocks-extension-0.1.2.tgz",
         "createdAt": "2026-04-01T11:01:52Z",
@@ -199,5 +199,5 @@
   },
   "totalReleases": 1,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-20T23:56:25.520Z"
+  "lastScanned": "2026-12-21T03:17:02.527Z"
 }
