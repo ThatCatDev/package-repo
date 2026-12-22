@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-05-10T21:47:03Z",
   "updatedAt": "2026-12-21T19:17:00Z",
-  "pushedAt": "2026-12-22T00:39:29Z",
+  "pushedAt": "2026-12-22T07:26:09Z",
   "defaultBranch": "main",
   "topics": [
     "freelens",
@@ -29,7 +29,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/gateway-api-extension",
-    "version": "1.1.0-0",
+    "version": "1.1.1-0",
     "description": "Freelens extension for Gateway API",
     "repository": {
       "type": "git",
@@ -126,6 +126,82 @@
     "packageManager": "pnpm@12.30.1"
   },
   "releases": [
+    {
+      "id": 492401822,
+      "tagName": "v1.1.0",
+      "name": "v1.1.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-22T07:16:51Z",
+      "publishedAt": "2026-12-22T07:17:50Z",
+      "body": "Support for Gateway API v1.7 and complete details panels for the routes. This release requires **Freelens >= 2.2.0**. On Freelens 2.0 and 2.1, keep using [v1.0.0](https://github.com/freelensapp/freelens-gateway-api-extension/releases/tag/v1.0.0).\n\n## Highlights\n\n- **Gateway API v1.7.** The extension follows the resources and fields of Gateway API v1.7.1. The experimental kinds whose fields changed under the same API version, such as `XBackend`, are read in the shapes of both v1.6 and v1.7.\n- **XTelemetryPolicy.** The new experimental kind has a \"Telemetry Policies\" list page, a details panel and a place on the Overview.\n- **Filters of the routes.** The HTTPRoute and GRPCRoute details show every filter in full, for the rules and for each backend: header changes, redirects, rewrites, mirrors, CORS, external authorization and extensions. The value of a header that a filter sets or adds stays hidden until you press \"Show\", as it can be a credential.\n- **Status per parent.** Every route shows what each controller reports for each parent, with all its conditions, and not only one \"Accepted\" badge.\n- **Load errors on the Overview.** A kind that could not be read, for example for lack of permissions, is shown with a warning and its errors instead of being left out. The Overview loads only the selected namespaces, so it works for users who may read only some of them.\n- **Charts or cards.** The Overview follows the overview style of the Freelens preferences.\n\n## More in the details\n\n- **Routes**: rule timeouts and session persistence, the group of a backend, the port of a parent reference and `useDefaultGateways`. The hostnames of an HTTPRoute are links.\n- **Gateway and ListenerSet**: the assigned addresses and their routability, the \"Addresses Assigned\" condition, the request filters of a listener, and the namespace selector of a ListenerSet listener.\n- **GatewayClass**: the description.\n- **BackendTLSPolicy**: the options.\n- **XBackend**: the endpoint selector and the session persistence.\n\n## Fixes\n\n- A condition that no controller has reported yet is shown as \"Unknown\", not as \"False\".\n- Values that a panel shows already are no longer repeated above it as raw columns of the CRD.\n- The header of the events list no longer says \"Limited to undefined\".\n- The Gateway details no longer show an empty \"Addresses\" item or an empty \"Status\" section.\n\n## Release assets\n\n- The SBOM is published as CycloneDX too, next to SPDX.\n- The assets have a build provenance attestation. Check a downloaded file with `gh attestation verify <file> --repo freelensapp/freelens-gateway-api-extension`.\n\n## What's Changed\n\n- Carry over the Freelens 2.2 changes of the template by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/140\n- Show the kinds of the overview whose load failed, with their errors by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/141\n- Use the printer columns, StatusChart and StatusCard of the Freelens 2.2 extension API by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/142\n- Support XBackend and SessionPersistence of Gateway API v1.7 next to v1.6 by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/143\n- Show unknown conditions as Unknown, and the hostnames in the HTTPRoute details as links by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/145\n- Add XTelemetryPolicy of Gateway API v1.7 by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/146\n- Show the v1.7 fields of Gateway and ListenerSet, and the options of BackendTLSPolicy by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/147\n- Show the filters, the backends, the timeouts and the parent status of the routes by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/148\n- Reload the cluster frame on a failed dev file request, and require one integration tests job by @dex4er in https://github.com/freelensapp/freelens-gateway-api-extension/pull/131\n- Dependency updates by @renovate[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/129, https://github.com/freelensapp/freelens-gateway-api-extension/pull/130\n\n**Full Changelog**: https://github.com/freelensapp/freelens-gateway-api-extension/compare/v1.0.0...v1.1.0\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-gateway-api-extension-1.1.0-cdx.json",
+          "size": 120148,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0-cdx.json",
+          "createdAt": "2026-12-22T07:17:49Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-gateway-api-extension-1.1.0-cdx.json.sha256",
+          "size": 115,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0-cdx.json.sha256",
+          "createdAt": "2026-12-22T07:17:49Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-gateway-api-extension-1.1.0-spdx.json",
+          "size": 218471,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0-spdx.json",
+          "createdAt": "2026-12-22T07:17:49Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-gateway-api-extension-1.1.0-spdx.json.sha256",
+          "size": 116,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0-spdx.json.sha256",
+          "createdAt": "2026-12-22T07:17:49Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-gateway-api-extension-1.1.0.tgz",
+          "size": 90243,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0.tgz",
+          "createdAt": "2026-12-22T07:17:49Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-gateway-api-extension-1.1.0.tgz.sha256",
+          "size": 110,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0.tgz.sha256",
+          "createdAt": "2026-12-22T07:17:49Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
     {
       "id": 427194731,
       "tagName": "v1.0.0",
@@ -349,6 +425,13 @@
   ],
   "tags": [
     {
+      "name": "v1.1.0",
+      "commitSha": "f911a1ade79d0df6ea28f93624a85a91c2616ff9",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-gateway-api-extension/commits/f911a1ade79d0df6ea28f93624a85a91c2616ff9",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-gateway-api-extension/zipball/refs/tags/v1.1.0",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-gateway-api-extension/tarball/refs/tags/v1.1.0"
+    },
+    {
       "name": "v1.0.0",
       "commitSha": "a4dd5f87fdc150f01bf70d3de60cbc63c943d339",
       "commitUrl": "https://api.github.com/repos/freelensapp/freelens-gateway-api-extension/commits/a4dd5f87fdc150f01bf70d3de60cbc63c943d339",
@@ -386,6 +469,13 @@
   ],
   "versionHistory": [
     {
+      "version": "v1.1.0",
+      "name": "v1.1.0",
+      "publishedAt": "2026-12-22T07:17:50Z",
+      "isPrerelease": false,
+      "notes": "Support for Gateway API v1.7 and complete details panels for the routes. This release requires **Freelens >= 2.2.0**. On Freelens 2.0 and 2.1, keep using [v1.0.0](https://github.com/freelensapp/freelens-gateway-api-extension/releases/tag/v1.0.0).\n\n## Highlights\n\n- **Gateway API v1.7.** The extension follows the resources and fields of Gateway API v1.7.1. The experimental kinds whose fields changed under the same API version, such as `XBackend`, are read in the shapes of both v1.6 and v1.7.\n- **XTelemetryPolicy.** The new experimental kind has a \"Telemetry Policies\" list page, a details panel and a place on the Overview.\n- **Filters of the routes.** The HTTPRoute and GRPCRoute details show every filter in full, for the rules and for each backend: header changes, redirects, rewrites, mirrors, CORS, external authorization and extensions. The value of a header that a filter sets or adds stays hidden until you press \"Show\", as it can be a credential.\n- **Status per parent.** Every route shows what each controller reports for each parent, with all its conditions, and not only one \"Accepted\" badge.\n- **Load errors on the Overview.** A kind that could not be read, for example for lack of permissions, is shown with a warning and its errors instead of being left out. The Overview loads only the selected namespaces, so it works for users who may read only some of them.\n- **Charts or cards.** The Overview follows the overview style of the Freelens preferences.\n\n## More in the details\n\n- **Routes**: rule timeouts and session persistence, the group of a backend, the port of a parent reference and `useDefaultGateways`. The hostnames of an HTTPRoute are links.\n- **Gateway and ListenerSet**: the assigned addresses and their routability, the \"Addresses Assigned\" condition, the request filters of a listener, and the namespace selector of a ListenerSet listener.\n- **GatewayClass**: the description.\n- **BackendTLSPolicy**: the options.\n- **XBackend**: the endpoint selector and the session persistence.\n\n## Fixes\n\n- A condition that no controller has reported yet is shown as \"Unknown\", not as \"False\".\n- Values that a panel shows already are no longer repeated above it as raw columns of the CRD.\n- The header of the events list no longer says \"Limited to undefined\".\n- The Gateway details no longer show an empty \"Addresses\" item or an empty \"Status\" section.\n\n## Release assets\n\n- The SBOM is published as CycloneDX too, next to SPDX.\n- The assets have a build provenance attestation. Check a downloaded file with `gh attestation verify <file> --repo freelensapp/freelens-gateway-api-extension`.\n\n## What's Changed\n\n- Carry over the Freelens 2.2 changes of the template by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/140\n- Show the kinds of the overview whose load failed, with their errors by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/141\n- Use the printer columns, StatusChart and StatusCard of the Freelens 2.2 extension API by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/142\n- Support XBackend and SessionPersistence of Gateway API v1.7 next to v1.6 by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/143\n- Show unknown conditions as Unknown, and the hostnames in the HTTPRoute details as links by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/145\n- Add XTelemetryPolicy of Gateway API v1.7 by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/146\n- Show the v1.7 fields of Gateway and ListenerSet, and the options of BackendTLSPolicy by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/147\n- Show the filters, the backends, the timeouts and the parent status of the routes by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/148\n- Reload the cluster frame on a failed dev file request, and require one integration tests job by @dex4er in https://github.com/freelensapp/freelens-gateway-api-extension/pull/131\n- Dependency updates by @renovate[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/129, https://github.com/freelensapp/freelens-gateway-api-extension/pull/130\n\n**Full Changelog**: https://github.com/freelensapp/freelens-gateway-api-extension/compare/v1.0.0...v1.1.0\n"
+    },
+    {
       "version": "v1.0.0",
       "name": "v1.0.0",
       "publishedAt": "2026-10-28T21:09:55Z",
@@ -422,6 +512,16 @@
     }
   ],
   "tarFiles": [
+    {
+      "filename": "freelensapp-gateway-api-extension-1.1.0.tgz",
+      "releaseTag": "v1.1.0",
+      "releaseName": "v1.1.0",
+      "size": 90243,
+      "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0.tgz",
+      "downloadCount": 2,
+      "type": "tar.gz",
+      "createdAt": "2026-12-22T07:17:49Z"
+    },
     {
       "filename": "freelensapp-gateway-api-extension-1.0.0.tgz",
       "releaseTag": "v1.0.0",
@@ -474,62 +574,82 @@
     }
   ],
   "latestRelease": {
-    "id": 427194731,
-    "tagName": "v1.0.0",
-    "name": "v1.0.0",
+    "id": 492401822,
+    "tagName": "v1.1.0",
+    "name": "v1.1.0",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-10-28T21:08:52Z",
-    "publishedAt": "2026-10-28T21:09:55Z",
-    "body": "The first release for Freelens 2. The extension is ported to the Freelens v2 extension API and requires **Freelens >= 2.0.0**. On Freelens 1.x, keep using [v0.2.2](https://github.com/freelensapp/freelens-gateway-api-extension/releases/tag/v0.2.2).\n\n## Highlights\n\n- **Freelens 2 support.** The Overview page, the list pages and the details panels of every kind are adapted to the v2 extension API. A page opened before the cluster has loaded the CRDs now shows its objects once they are loaded, instead of staying on \"not installed\".\n- **XBackend.** The experimental `gateway.networking.x-k8s.io/v1alpha1` `XBackend` kind has a \"Backends\" list page, a details panel and a chart on the Overview.\n- **Clickable HTTPRoute hostnames.** The HTTPRoute list has a \"Routes\" column that links each hostname and path, with the scheme taken from the matching HTTP or HTTPS listeners of the parent Gateways.\n- **Reference links by group and kind.** Backend, parent and target references, CA certificate references, parameters references and secret references link to the object of their own group and kind, in the version the cluster serves, and show only the name when the cluster serves no such kind. The core group is shown as `-`.\n- **One sidebar entry per kind.** While the extension is enabled, the Gateway API kinds are left out of the Custom Resources tree of the cluster sidebar, so each is listed once, under \"Gateway API\".\n\n## Fixes\n\n- BackendTLSPolicy and XBackendTrafficPolicy read their status from `status.ancestors`: an accepted policy is now shown as Accepted, and the Overview no longer counts every policy as Unknown. Both details panels show their ancestors with their conditions.\n- The HTTPRoute details show a rule's retry (`attempts`, `codes`, `backoff`), and header and query parameter matches as `name=value (type)`, as the GRPCRoute details do.\n- The Gateway details show the frontend CA certificate links instead of `[object Object]`, and the certificate badges of Gateway and ListenerSet listeners are spaced apart.\n- The BackendTLSPolicy details show the hostname, the well-known CA certificates and the subject alt names in a \"Validation\" section.\n- No more React key warnings in the HTTPRoute and Gateway details.\n- The model types take their optional fields from the kubebuilder markers of Gateway API v1.6.3.\n\n## What's Changed\n\n- Migrate to the Freelens v2 extension API by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/89\n- Adapt the features to the Freelens v2 extension API and document the port by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/95\n- Make HTTPRoute hostnames clickable by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/97, based on https://github.com/freelensapp/freelens-gateway-api-extension/pull/81 by @drybalka-s\n- Fix duplicate and missing React keys in the HTTPRoute and Gateway details by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/98\n- Space the certificate badges and re-render pages opened before the CRDs load by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/100\n- Register the Gateway API models in customResources by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/108\n- Add XBackend and link backend references by their group by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/111\n- Register details panels with the typed helper of the extension API by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/113\n- Take the optional fields of the model types from the kubebuilder markers by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/114\n- Fix mismodeled fields, reference links and policy status found in #111 and #114 by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/116\n- Link the remaining references through ReferenceLink and show the core group as - by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/118\n- Adopt the template changes of 2026-10-15 by @dex4er in https://github.com/freelensapp/freelens-gateway-api-extension/pull/119\n- Run the integration tests against Freelens dev over CDP by @dex4er in https://github.com/freelensapp/freelens-gateway-api-extension/pull/127\n- Update Biome to 2.5.15 and run biome migrate on the Renovate branch by @dex4er in https://github.com/freelensapp/freelens-gateway-api-extension/pull/102\n- Dependency and toolchain updates by @renovate[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/73, https://github.com/freelensapp/freelens-gateway-api-extension/pull/80, https://github.com/freelensapp/freelens-gateway-api-extension/pull/91, https://github.com/freelensapp/freelens-gateway-api-extension/pull/92, https://github.com/freelensapp/freelens-gateway-api-extension/pull/93, https://github.com/freelensapp/freelens-gateway-api-extension/pull/94, https://github.com/freelensapp/freelens-gateway-api-extension/pull/103, https://github.com/freelensapp/freelens-gateway-api-extension/pull/105, https://github.com/freelensapp/freelens-gateway-api-extension/pull/106, https://github.com/freelensapp/freelens-gateway-api-extension/pull/109, https://github.com/freelensapp/freelens-gateway-api-extension/pull/124, https://github.com/freelensapp/freelens-gateway-api-extension/pull/126\n\n**Full Changelog**: https://github.com/freelensapp/freelens-gateway-api-extension/compare/v0.2.2...v1.0.0\n",
+    "createdAt": "2026-12-22T07:16:51Z",
+    "publishedAt": "2026-12-22T07:17:50Z",
+    "body": "Support for Gateway API v1.7 and complete details panels for the routes. This release requires **Freelens >= 2.2.0**. On Freelens 2.0 and 2.1, keep using [v1.0.0](https://github.com/freelensapp/freelens-gateway-api-extension/releases/tag/v1.0.0).\n\n## Highlights\n\n- **Gateway API v1.7.** The extension follows the resources and fields of Gateway API v1.7.1. The experimental kinds whose fields changed under the same API version, such as `XBackend`, are read in the shapes of both v1.6 and v1.7.\n- **XTelemetryPolicy.** The new experimental kind has a \"Telemetry Policies\" list page, a details panel and a place on the Overview.\n- **Filters of the routes.** The HTTPRoute and GRPCRoute details show every filter in full, for the rules and for each backend: header changes, redirects, rewrites, mirrors, CORS, external authorization and extensions. The value of a header that a filter sets or adds stays hidden until you press \"Show\", as it can be a credential.\n- **Status per parent.** Every route shows what each controller reports for each parent, with all its conditions, and not only one \"Accepted\" badge.\n- **Load errors on the Overview.** A kind that could not be read, for example for lack of permissions, is shown with a warning and its errors instead of being left out. The Overview loads only the selected namespaces, so it works for users who may read only some of them.\n- **Charts or cards.** The Overview follows the overview style of the Freelens preferences.\n\n## More in the details\n\n- **Routes**: rule timeouts and session persistence, the group of a backend, the port of a parent reference and `useDefaultGateways`. The hostnames of an HTTPRoute are links.\n- **Gateway and ListenerSet**: the assigned addresses and their routability, the \"Addresses Assigned\" condition, the request filters of a listener, and the namespace selector of a ListenerSet listener.\n- **GatewayClass**: the description.\n- **BackendTLSPolicy**: the options.\n- **XBackend**: the endpoint selector and the session persistence.\n\n## Fixes\n\n- A condition that no controller has reported yet is shown as \"Unknown\", not as \"False\".\n- Values that a panel shows already are no longer repeated above it as raw columns of the CRD.\n- The header of the events list no longer says \"Limited to undefined\".\n- The Gateway details no longer show an empty \"Addresses\" item or an empty \"Status\" section.\n\n## Release assets\n\n- The SBOM is published as CycloneDX too, next to SPDX.\n- The assets have a build provenance attestation. Check a downloaded file with `gh attestation verify <file> --repo freelensapp/freelens-gateway-api-extension`.\n\n## What's Changed\n\n- Carry over the Freelens 2.2 changes of the template by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/140\n- Show the kinds of the overview whose load failed, with their errors by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/141\n- Use the printer columns, StatusChart and StatusCard of the Freelens 2.2 extension API by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/142\n- Support XBackend and SessionPersistence of Gateway API v1.7 next to v1.6 by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/143\n- Show unknown conditions as Unknown, and the hostnames in the HTTPRoute details as links by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/145\n- Add XTelemetryPolicy of Gateway API v1.7 by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/146\n- Show the v1.7 fields of Gateway and ListenerSet, and the options of BackendTLSPolicy by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/147\n- Show the filters, the backends, the timeouts and the parent status of the routes by @claude[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/148\n- Reload the cluster frame on a failed dev file request, and require one integration tests job by @dex4er in https://github.com/freelensapp/freelens-gateway-api-extension/pull/131\n- Dependency updates by @renovate[bot] in https://github.com/freelensapp/freelens-gateway-api-extension/pull/129, https://github.com/freelensapp/freelens-gateway-api-extension/pull/130\n\n**Full Changelog**: https://github.com/freelensapp/freelens-gateway-api-extension/compare/v1.0.0...v1.1.0\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelensapp-gateway-api-extension-1.0.0-spdx.json",
-        "size": 198160,
-        "downloadCount": 5,
+        "name": "freelensapp-gateway-api-extension-1.1.0-cdx.json",
+        "size": 120148,
+        "downloadCount": 1,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.0.0/freelensapp-gateway-api-extension-1.0.0-spdx.json",
-        "createdAt": "2026-10-28T21:09:54Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0-cdx.json",
+        "createdAt": "2026-12-22T07:17:49Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-gateway-api-extension-1.0.0-spdx.json.sha256",
+        "name": "freelensapp-gateway-api-extension-1.1.0-cdx.json.sha256",
+        "size": 115,
+        "downloadCount": 1,
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0-cdx.json.sha256",
+        "createdAt": "2026-12-22T07:17:49Z",
+        "isTarGz": false,
+        "isTar": false
+      },
+      {
+        "name": "freelensapp-gateway-api-extension-1.1.0-spdx.json",
+        "size": 218471,
+        "downloadCount": 1,
+        "contentType": "application/json",
+        "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0-spdx.json",
+        "createdAt": "2026-12-22T07:17:49Z",
+        "isTarGz": false,
+        "isTar": false
+      },
+      {
+        "name": "freelensapp-gateway-api-extension-1.1.0-spdx.json.sha256",
         "size": 116,
-        "downloadCount": 3,
+        "downloadCount": 1,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.0.0/freelensapp-gateway-api-extension-1.0.0-spdx.json.sha256",
-        "createdAt": "2026-10-28T21:09:54Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0-spdx.json.sha256",
+        "createdAt": "2026-12-22T07:17:49Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-gateway-api-extension-1.0.0.tgz",
-        "size": 70700,
-        "downloadCount": 84,
+        "name": "freelensapp-gateway-api-extension-1.1.0.tgz",
+        "size": 90243,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.0.0/freelensapp-gateway-api-extension-1.0.0.tgz",
-        "createdAt": "2026-10-28T21:09:54Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0.tgz",
+        "createdAt": "2026-12-22T07:17:49Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelensapp-gateway-api-extension-1.0.0.tgz.sha256",
+        "name": "freelensapp-gateway-api-extension-1.1.0.tgz.sha256",
         "size": 110,
-        "downloadCount": 24,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.0.0/freelensapp-gateway-api-extension-1.0.0.tgz.sha256",
-        "createdAt": "2026-10-28T21:09:54Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0.tgz.sha256",
+        "createdAt": "2026-12-22T07:17:49Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 5,
+  "totalReleases": 6,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-22T01:56:58.621Z"
+  "lastScanned": "2026-12-22T08:21:52.794Z"
 }
