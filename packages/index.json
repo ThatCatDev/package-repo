@@ -389,9 +389,9 @@
     "repoName": "freelens-k8sfoams-extension",
     "fullName": "adrianhaj/freelens-k8sfoams-extension",
     "description": "Kubernetes resource requests per node and pod, with scheduling simulators, for Freelens",
-    "stars": 0,
-    "updatedAt": "2026-12-22T08:03:05Z",
-    "latestVersion": "v0.1.0",
+    "stars": 4,
+    "updatedAt": "2026-12-22T09:40:49Z",
+    "latestVersion": "v0.1.1",
     "hasReleases": true,
     "hasTarFiles": true
   },

@@ -4,14 +4,21 @@
   "fullName": "adrianhaj/freelens-k8sfoams-extension",
   "description": "Kubernetes resource requests per node and pod, with scheduling simulators, for Freelens",
   "homepage": "https://adrianhaj.github.io/freelens-k8sfoams-extension/",
-  "stars": 0,
+  "stars": 4,
   "forks": 0,
   "language": "JavaScript",
   "createdAt": "2026-12-22T06:59:11Z",
-  "updatedAt": "2026-12-22T08:03:05Z",
-  "pushedAt": "2026-12-22T08:18:14Z",
+  "updatedAt": "2026-12-22T09:40:49Z",
+  "pushedAt": "2026-12-22T10:42:33Z",
   "defaultBranch": "main",
-  "topics": [],
+  "topics": [
+    "capacity-planning",
+    "finops",
+    "freelens",
+    "freelens-extension",
+    "kubernetes",
+    "treemap"
+  ],
   "license": "Apache-2.0",
   "owner": {
     "login": "adrianhaj",
@@ -25,7 +32,7 @@
   },
   "packageJson": {
     "name": "freelens-k8sfoams-extension",
-    "version": "0.1.0",
+    "version": "0.0.0",
     "description": "Kubernetes resource requests per node and pod, with scheduling simulators, for Freelens",
     "repository": {
       "type": "git",
@@ -119,6 +126,42 @@
   },
   "releases": [
     {
+      "id": 492637566,
+      "tagName": "v0.1.1",
+      "name": "v0.1.1",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-22T10:33:06Z",
+      "publishedAt": "2026-12-22T10:35:11Z",
+      "body": "## What's Changed\n* Add a one-minute demo video by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/6\n* Close the node details on Escape, and make code text readable in light mode by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/7\n* Release 0.1.1 by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/8\n\n\n**Full Changelog**: https://github.com/adrianhaj/freelens-k8sfoams-extension/compare/v0.1.0...v0.1.1",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelens-k8sfoams-extension-0.1.1.tgz",
+          "size": 3153261,
+          "downloadCount": 3,
+          "contentType": "application/x-gtar",
+          "downloadUrl": "https://github.com/adrianhaj/freelens-k8sfoams-extension/releases/download/v0.1.1/freelens-k8sfoams-extension-0.1.1.tgz",
+          "createdAt": "2026-12-22T10:35:09Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelens-k8sfoams-extension-0.1.1.tgz.sha256",
+          "size": 104,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/adrianhaj/freelens-k8sfoams-extension/releases/download/v0.1.1/freelens-k8sfoams-extension-0.1.1.tgz.sha256",
+          "createdAt": "2026-12-22T10:35:09Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
+    {
       "id": 492465834,
       "tagName": "v0.1.0",
       "name": "v0.1.0",
@@ -135,7 +178,7 @@
         {
           "name": "freelens-k8sfoams-extension-0.1.0.tgz",
           "size": 3153134,
-          "downloadCount": 0,
+          "downloadCount": 4,
           "contentType": "application/x-gtar",
           "downloadUrl": "https://github.com/adrianhaj/freelens-k8sfoams-extension/releases/download/v0.1.0/freelens-k8sfoams-extension-0.1.0.tgz",
           "createdAt": "2026-12-22T08:18:12Z",
@@ -145,7 +188,7 @@
         {
           "name": "freelens-k8sfoams-extension-0.1.0.tgz.sha256",
           "size": 104,
-          "downloadCount": 0,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/adrianhaj/freelens-k8sfoams-extension/releases/download/v0.1.0/freelens-k8sfoams-extension-0.1.0.tgz.sha256",
           "createdAt": "2026-12-22T08:18:12Z",
@@ -157,6 +200,13 @@
   ],
   "tags": [
     {
+      "name": "v0.1.1",
+      "commitSha": "17f51519d9a47bc0b8504f4a982b361e84e97468",
+      "commitUrl": "https://api.github.com/repos/adrianhaj/freelens-k8sfoams-extension/commits/17f51519d9a47bc0b8504f4a982b361e84e97468",
+      "zipballUrl": "https://api.github.com/repos/adrianhaj/freelens-k8sfoams-extension/zipball/refs/tags/v0.1.1",
+      "tarballUrl": "https://api.github.com/repos/adrianhaj/freelens-k8sfoams-extension/tarball/refs/tags/v0.1.1"
+    },
+    {
       "name": "v0.1.0",
       "commitSha": "c15633b827caa7fb74dd632822984621b73f7566",
       "commitUrl": "https://api.github.com/repos/adrianhaj/freelens-k8sfoams-extension/commits/c15633b827caa7fb74dd632822984621b73f7566",
@@ -165,6 +215,13 @@
     }
   ],
   "versionHistory": [
+    {
+      "version": "v0.1.1",
+      "name": "v0.1.1",
+      "publishedAt": "2026-12-22T10:35:11Z",
+      "isPrerelease": false,
+      "notes": "## What's Changed\n* Add a one-minute demo video by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/6\n* Close the node details on Escape, and make code text readable in light mode by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/7\n* Release 0.1.1 by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/8\n\n\n**Full Changelog**: https://github.com/adrianhaj/freelens-k8sfoams-extension/compare/v0.1.0...v0.1.1"
+    },
     {
       "version": "v0.1.0",
       "name": "v0.1.0",
@@ -175,53 +232,63 @@
   ],
   "tarFiles": [
     {
+      "filename": "freelens-k8sfoams-extension-0.1.1.tgz",
+      "releaseTag": "v0.1.1",
+      "releaseName": "v0.1.1",
+      "size": 3153261,
+      "downloadUrl": "https://github.com/adrianhaj/freelens-k8sfoams-extension/releases/download/v0.1.1/freelens-k8sfoams-extension-0.1.1.tgz",
+      "downloadCount": 3,
+      "type": "tar.gz",
+      "createdAt": "2026-12-22T10:35:09Z"
+    },
+    {
       "filename": "freelens-k8sfoams-extension-0.1.0.tgz",
       "releaseTag": "v0.1.0",
       "releaseName": "v0.1.0",
       "size": 3153134,
       "downloadUrl": "https://github.com/adrianhaj/freelens-k8sfoams-extension/releases/download/v0.1.0/freelens-k8sfoams-extension-0.1.0.tgz",
-      "downloadCount": 0,
+      "downloadCount": 4,
       "type": "tar.gz",
       "createdAt": "2026-12-22T08:18:12Z"
     }
   ],
   "latestRelease": {
-    "id": 492465834,
-    "tagName": "v0.1.0",
-    "name": "v0.1.0",
+    "id": 492637566,
+    "tagName": "v0.1.1",
+    "name": "v0.1.1",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-12-22T08:16:39Z",
-    "publishedAt": "2026-12-22T08:18:14Z",
-    "body": "## What's Changed\n* Port k8sfoams 1.17.0 to a Freelens extension by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/1\n* Add a release workflow and the licenses of the bundled libraries by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/2\n* Add the demo link and screenshots to the README by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/4\n* Add a light theme by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/5\n\n## New Contributors\n* @adrianhaj made their first contribution in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/1\n\n**Full Changelog**: https://github.com/adrianhaj/freelens-k8sfoams-extension/commits/v0.1.0",
+    "createdAt": "2026-12-22T10:33:06Z",
+    "publishedAt": "2026-12-22T10:35:11Z",
+    "body": "## What's Changed\n* Add a one-minute demo video by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/6\n* Close the node details on Escape, and make code text readable in light mode by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/7\n* Release 0.1.1 by @adrianhaj in https://github.com/adrianhaj/freelens-k8sfoams-extension/pull/8\n\n\n**Full Changelog**: https://github.com/adrianhaj/freelens-k8sfoams-extension/compare/v0.1.0...v0.1.1",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelens-k8sfoams-extension-0.1.0.tgz",
-        "size": 3153134,
-        "downloadCount": 0,
+        "name": "freelens-k8sfoams-extension-0.1.1.tgz",
+        "size": 3153261,
+        "downloadCount": 3,
         "contentType": "application/x-gtar",
-        "downloadUrl": "https://github.com/adrianhaj/freelens-k8sfoams-extension/releases/download/v0.1.0/freelens-k8sfoams-extension-0.1.0.tgz",
-        "createdAt": "2026-12-22T08:18:12Z",
+        "downloadUrl": "https://github.com/adrianhaj/freelens-k8sfoams-extension/releases/download/v0.1.1/freelens-k8sfoams-extension-0.1.1.tgz",
+        "createdAt": "2026-12-22T10:35:09Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelens-k8sfoams-extension-0.1.0.tgz.sha256",
+        "name": "freelens-k8sfoams-extension-0.1.1.tgz.sha256",
         "size": 104,
-        "downloadCount": 0,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/adrianhaj/freelens-k8sfoams-extension/releases/download/v0.1.0/freelens-k8sfoams-extension-0.1.0.tgz.sha256",
-        "createdAt": "2026-12-22T08:18:12Z",
+        "downloadUrl": "https://github.com/adrianhaj/freelens-k8sfoams-extension/releases/download/v0.1.1/freelens-k8sfoams-extension-0.1.1.tgz.sha256",
+        "createdAt": "2026-12-22T10:35:09Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 1,
+  "totalReleases": 2,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-22T08:22:55.865Z"
+  "lastScanned": "2026-12-22T15:58:23.463Z"
 }
