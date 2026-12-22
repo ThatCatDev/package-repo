@@ -183,7 +183,7 @@
         {
           "name": "freelensapp-gateway-api-extension-1.1.0.tgz",
           "size": 90243,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0.tgz",
           "createdAt": "2026-12-22T07:17:49Z",
@@ -518,7 +518,7 @@
       "releaseName": "v1.1.0",
       "size": 90243,
       "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0.tgz",
-      "downloadCount": 3,
+      "downloadCount": 4,
       "type": "tar.gz",
       "createdAt": "2026-12-22T07:17:49Z"
     },
@@ -630,7 +630,7 @@
       {
         "name": "freelensapp-gateway-api-extension-1.1.0.tgz",
         "size": 90243,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-gateway-api-extension/releases/download/v1.1.0/freelensapp-gateway-api-extension-1.1.0.tgz",
         "createdAt": "2026-12-22T07:17:49Z",
@@ -651,5 +651,5 @@
   },
   "totalReleases": 6,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-22T15:58:08.096Z"
+  "lastScanned": "2026-12-22T21:14:10.228Z"
 }

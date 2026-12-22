@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-07-02T19:58:37Z",
   "updatedAt": "2026-11-12T16:42:27Z",
-  "pushedAt": "2026-12-22T15:50:15Z",
+  "pushedAt": "2026-12-22T20:36:07Z",
   "defaultBranch": "main",
   "topics": [],
   "license": "MIT",
@@ -25,7 +25,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/for-claude-extension",
-    "version": "1.0.1-0",
+    "version": "1.1.1-0",
     "description": "Claude-powered chat for Freelens that drives the user's own Claude Code installation with permission-gated Kubernetes tools",
     "homepage": "https://github.com/freelensapp/freelens-for-claude-extension",
     "repository": {
@@ -137,6 +137,82 @@
   },
   "releases": [
     {
+      "id": 493490808,
+      "tagName": "v1.1.0",
+      "name": "v1.1.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-22T20:29:12Z",
+      "publishedAt": "2026-12-22T20:30:33Z",
+      "body": "Control a chat from your phone, ask Claude about nearly any object in Freelens, and see your plan's limits while you work.\n\n## Before you update\n\n- **Requires Freelens 2.2.0 or newer.** Stay on [v1.0.0](https://github.com/freelensapp/freelens-for-claude-extension/releases/tag/v1.0.0) for Freelens 2.0 and 2.1. (#126)\n- **Requires Claude Code 2.1.327 or newer.** With an older one the chat page tells you to update it; run `claude update`. (#132)\n- **Shared computer? Replace the tokens in your Claude Code settings.** In v1.0.0, the `env` block of `~/.claude/settings.json` was visible to every user of the computer in the process list while a chat was running. If it holds a token or a key, replace it. (#132)\n- **The permission modes have changed.** Read-only, Approve and Accept all are gone, and existing chats start in Manual. See below. (#128, #141)\n\n## Highlights\n\n- **Remote Control.** Follow a chat, write to it, stop it and answer its approvals from the Claude app or claude.ai. Turn it on with `/rc` or in the **[/]** menu, for every chat in the preferences, or for one cluster in its settings. It is off by default and needs a Claude subscription. While it is on, the conversation is stored on the servers of Anthropic, with the manifests and logs that Claude reads. (#141, #144, #145)\n- **\"Ask Claude\" for nearly every object.** It is now in the menu of the built-in kinds, except Secrets, and of over 600 kinds of custom resources, among them those of Argo CD, Flux, Istio, Cilium, GKE, EKS and AKS. It opens a dialog where you choose the question, what Claude should read, and the time range, and see the prompt before it is sent. (#130, #131)\n- **New permission modes**, the same as in the Claude app (#128, #141):\n\n  | Mode | Pod logs, `kubectl` and `helm` reads | Changes | External MCP tools |\n  | --- | --- | --- | --- |\n  | **Manual** (default) | ask | ask | ask |\n  | **Accept edits** | run | create, update and patch run, the rest asks | ask |\n  | **Plan** | run | refused until you approve the plan | refused |\n  | **Auto** | run | run, destructive ones ask | run |\n  | **YOLO** (off in the preferences) | run | run | run |\n\n- **The limits of your plan next to the message box.** A second donut shows the 7-day and the 5-hour limit of a Claude subscription. (#139)\n- **Claude knows which namespaces you are looking at.** The namespace filter of Freelens is in the chat too, and a question that names no namespace is about the selected ones. (#143)\n\n## Improvements\n\n- Badges show the model and the effort of the chat and open their dialogs. The effort shown is the one Claude Code really uses. (#129, #146)\n- A chat with no effort selected uses the level from your Claude Code settings. If that is higher than the default of the model, it uses more of your plan's limits than before. (#146)\n- **Rules for one cluster**, such as \"this is production, do not scale anything\", in the settings of the cluster. (#138)\n- On a Claude subscription, a long conversation left idle for almost an hour is compacted before its prompt cache expires, so that the next message does not pay for the whole history again. The compaction itself uses some tokens. It is on by default; the preferences turn it off. (#133)\n- New preferences: the size at which a chat is compacted (#134), your own base prompt (#137), and whether the built-in questions stay above the message box during a chat (#140).\n- A click on a suggested question or on your own shortcut now puts the prompt into the message box, where you can change it, instead of sending it. The built-in questions are new too. (#140)\n- Claude can describe your Freelens, with its version, the enabled extensions and the cluster, which helps with a bug report. (#142)\n- Tool calls and decided approvals take less room in the chat. (#127)\n- The longer texts of the preferences are edited in the editor of Freelens, with syntax highlighting for JSON. (#135)\n\n## Fixes\n\n- `freelens_resources` accepts JSONPath filters, such as `status.conditions[?(@.type=='Ready')]`, which failed before. (#119)\n- The chat stays at its end while an answer or an approval card appears, instead of stopping above it. (#150)\n\n## Dependencies\n\n- Built against `@freelensapp/extensions` 2.2.0.\n- `@anthropic-ai/claude-agent-sdk` ^0.3.355.\n\n## Assets\n\nBesides the `.tgz` for install from the Extensions page, the release carries an SBOM as SPDX and as CycloneDX, and a SHA-256 checksum for each file. The files have a build provenance attestation.\n\n**Full Changelog**: https://github.com/freelensapp/freelens-for-claude-extension/compare/v1.0.0...v1.1.0",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-for-claude-extension-1.1.0-cdx.json",
+          "size": 123547,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0-cdx.json",
+          "createdAt": "2026-12-22T20:30:32Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-for-claude-extension-1.1.0-cdx.json.sha256",
+          "size": 114,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0-cdx.json.sha256",
+          "createdAt": "2026-12-22T20:30:32Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-for-claude-extension-1.1.0-spdx.json",
+          "size": 224980,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0-spdx.json",
+          "createdAt": "2026-12-22T20:30:32Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-for-claude-extension-1.1.0-spdx.json.sha256",
+          "size": 115,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0-spdx.json.sha256",
+          "createdAt": "2026-12-22T20:30:32Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-for-claude-extension-1.1.0.tgz",
+          "size": 2079572,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0.tgz",
+          "createdAt": "2026-12-22T20:30:32Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-for-claude-extension-1.1.0.tgz.sha256",
+          "size": 109,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0.tgz.sha256",
+          "createdAt": "2026-12-22T20:30:32Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
+    {
       "id": 427935759,
       "tagName": "v1.0.0",
       "name": "v1.0.0",
@@ -153,7 +229,7 @@
         {
           "name": "freelensapp-for-claude-extension-1.0.0-prod-packages.json",
           "size": 9260,
-          "downloadCount": 18,
+          "downloadCount": 19,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.0.0/freelensapp-for-claude-extension-1.0.0-prod-packages.json",
           "createdAt": "2026-10-29T13:58:43Z",
@@ -173,7 +249,7 @@
         {
           "name": "freelensapp-for-claude-extension-1.0.0-spdx.json",
           "size": 228575,
-          "downloadCount": 18,
+          "downloadCount": 19,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.0.0/freelensapp-for-claude-extension-1.0.0-spdx.json",
           "createdAt": "2026-10-29T13:58:43Z",
@@ -193,7 +269,7 @@
         {
           "name": "freelensapp-for-claude-extension-1.0.0.tgz",
           "size": 1849598,
-          "downloadCount": 17,
+          "downloadCount": 18,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.0.0/freelensapp-for-claude-extension-1.0.0.tgz",
           "createdAt": "2026-10-29T13:58:43Z",
@@ -229,7 +305,7 @@
         {
           "name": "freelensapp-for-claude-extension-0.2.0-prod-packages.json",
           "size": 11728,
-          "downloadCount": 70,
+          "downloadCount": 71,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v0.2.0/freelensapp-for-claude-extension-0.2.0-prod-packages.json",
           "createdAt": "2026-08-28T10:19:00Z",
@@ -249,7 +325,7 @@
         {
           "name": "freelensapp-for-claude-extension-0.2.0-spdx.json",
           "size": 2426996,
-          "downloadCount": 67,
+          "downloadCount": 68,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v0.2.0/freelensapp-for-claude-extension-0.2.0-spdx.json",
           "createdAt": "2026-08-28T10:19:00Z",
@@ -269,7 +345,7 @@
         {
           "name": "freelensapp-for-claude-extension-0.2.0.tgz",
           "size": 2649048,
-          "downloadCount": 8,
+          "downloadCount": 9,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v0.2.0/freelensapp-for-claude-extension-0.2.0.tgz",
           "createdAt": "2026-08-28T10:19:00Z",
@@ -291,6 +367,13 @@
   ],
   "tags": [
     {
+      "name": "v1.1.0",
+      "commitSha": "cc5e97cbfc822664c567ee2d04bfd4f50bca9122",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-for-claude-extension/commits/cc5e97cbfc822664c567ee2d04bfd4f50bca9122",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-for-claude-extension/zipball/refs/tags/v1.1.0",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-for-claude-extension/tarball/refs/tags/v1.1.0"
+    },
+    {
       "name": "v1.0.0",
       "commitSha": "8a9e59deaacb11d8974799727e622bb0291ce0b2",
       "commitUrl": "https://api.github.com/repos/freelensapp/freelens-for-claude-extension/commits/8a9e59deaacb11d8974799727e622bb0291ce0b2",
@@ -306,6 +389,13 @@
     }
   ],
   "versionHistory": [
+    {
+      "version": "v1.1.0",
+      "name": "v1.1.0",
+      "publishedAt": "2026-12-22T20:30:33Z",
+      "isPrerelease": false,
+      "notes": "Control a chat from your phone, ask Claude about nearly any object in Freelens, and see your plan's limits while you work.\n\n## Before you update\n\n- **Requires Freelens 2.2.0 or newer.** Stay on [v1.0.0](https://github.com/freelensapp/freelens-for-claude-extension/releases/tag/v1.0.0) for Freelens 2.0 and 2.1. (#126)\n- **Requires Claude Code 2.1.327 or newer.** With an older one the chat page tells you to update it; run `claude update`. (#132)\n- **Shared computer? Replace the tokens in your Claude Code settings.** In v1.0.0, the `env` block of `~/.claude/settings.json` was visible to every user of the computer in the process list while a chat was running. If it holds a token or a key, replace it. (#132)\n- **The permission modes have changed.** Read-only, Approve and Accept all are gone, and existing chats start in Manual. See below. (#128, #141)\n\n## Highlights\n\n- **Remote Control.** Follow a chat, write to it, stop it and answer its approvals from the Claude app or claude.ai. Turn it on with `/rc` or in the **[/]** menu, for every chat in the preferences, or for one cluster in its settings. It is off by default and needs a Claude subscription. While it is on, the conversation is stored on the servers of Anthropic, with the manifests and logs that Claude reads. (#141, #144, #145)\n- **\"Ask Claude\" for nearly every object.** It is now in the menu of the built-in kinds, except Secrets, and of over 600 kinds of custom resources, among them those of Argo CD, Flux, Istio, Cilium, GKE, EKS and AKS. It opens a dialog where you choose the question, what Claude should read, and the time range, and see the prompt before it is sent. (#130, #131)\n- **New permission modes**, the same as in the Claude app (#128, #141):\n\n  | Mode | Pod logs, `kubectl` and `helm` reads | Changes | External MCP tools |\n  | --- | --- | --- | --- |\n  | **Manual** (default) | ask | ask | ask |\n  | **Accept edits** | run | create, update and patch run, the rest asks | ask |\n  | **Plan** | run | refused until you approve the plan | refused |\n  | **Auto** | run | run, destructive ones ask | run |\n  | **YOLO** (off in the preferences) | run | run | run |\n\n- **The limits of your plan next to the message box.** A second donut shows the 7-day and the 5-hour limit of a Claude subscription. (#139)\n- **Claude knows which namespaces you are looking at.** The namespace filter of Freelens is in the chat too, and a question that names no namespace is about the selected ones. (#143)\n\n## Improvements\n\n- Badges show the model and the effort of the chat and open their dialogs. The effort shown is the one Claude Code really uses. (#129, #146)\n- A chat with no effort selected uses the level from your Claude Code settings. If that is higher than the default of the model, it uses more of your plan's limits than before. (#146)\n- **Rules for one cluster**, such as \"this is production, do not scale anything\", in the settings of the cluster. (#138)\n- On a Claude subscription, a long conversation left idle for almost an hour is compacted before its prompt cache expires, so that the next message does not pay for the whole history again. The compaction itself uses some tokens. It is on by default; the preferences turn it off. (#133)\n- New preferences: the size at which a chat is compacted (#134), your own base prompt (#137), and whether the built-in questions stay above the message box during a chat (#140).\n- A click on a suggested question or on your own shortcut now puts the prompt into the message box, where you can change it, instead of sending it. The built-in questions are new too. (#140)\n- Claude can describe your Freelens, with its version, the enabled extensions and the cluster, which helps with a bug report. (#142)\n- Tool calls and decided approvals take less room in the chat. (#127)\n- The longer texts of the preferences are edited in the editor of Freelens, with syntax highlighting for JSON. (#135)\n\n## Fixes\n\n- `freelens_resources` accepts JSONPath filters, such as `status.conditions[?(@.type=='Ready')]`, which failed before. (#119)\n- The chat stays at its end while an answer or an approval card appears, instead of stopping above it. (#150)\n\n## Dependencies\n\n- Built against `@freelensapp/extensions` 2.2.0.\n- `@anthropic-ai/claude-agent-sdk` ^0.3.355.\n\n## Assets\n\nBesides the `.tgz` for install from the Extensions page, the release carries an SBOM as SPDX and as CycloneDX, and a SHA-256 checksum for each file. The files have a build provenance attestation.\n\n**Full Changelog**: https://github.com/freelensapp/freelens-for-claude-extension/compare/v1.0.0...v1.1.0"
+    },
     {
       "version": "v1.0.0",
       "name": "v1.0.0",
@@ -323,12 +413,22 @@
   ],
   "tarFiles": [
     {
+      "filename": "freelensapp-for-claude-extension-1.1.0.tgz",
+      "releaseTag": "v1.1.0",
+      "releaseName": "v1.1.0",
+      "size": 2079572,
+      "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0.tgz",
+      "downloadCount": 1,
+      "type": "tar.gz",
+      "createdAt": "2026-12-22T20:30:32Z"
+    },
+    {
       "filename": "freelensapp-for-claude-extension-1.0.0.tgz",
       "releaseTag": "v1.0.0",
       "releaseName": "v1.0.0",
       "size": 1849598,
       "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.0.0/freelensapp-for-claude-extension-1.0.0.tgz",
-      "downloadCount": 17,
+      "downloadCount": 18,
       "type": "tar.gz",
       "createdAt": "2026-10-29T13:58:43Z"
     },
@@ -338,88 +438,88 @@
       "releaseName": "v0.2.0",
       "size": 2649048,
       "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v0.2.0/freelensapp-for-claude-extension-0.2.0.tgz",
-      "downloadCount": 8,
+      "downloadCount": 9,
       "type": "tar.gz",
       "createdAt": "2026-08-28T10:19:00Z"
     }
   ],
   "latestRelease": {
-    "id": 427935759,
-    "tagName": "v1.0.0",
-    "name": "v1.0.0",
+    "id": 493490808,
+    "tagName": "v1.1.0",
+    "name": "v1.1.0",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-10-29T13:51:57Z",
-    "publishedAt": "2026-10-29T13:58:44Z",
-    "body": "The first stable release of Freelens for Claude, and the first one for Freelens 2.\n\n## Breaking changes\n\n- **Requires Freelens 2.0.0 or newer.** The extension moves to the Freelens v2 extension API (`engines.freelens: ^2.0.0`) and no longer loads in Freelens 1.x. Stay on [v0.2.0](https://github.com/freelensapp/freelens-for-claude-extension/releases/tag/v0.2.0) for Freelens 1.x. (#74)\n\n## Highlights\n\n- **Kubernetes requests go through the Freelens proxy.** The built-in tools send their requests through the Freelens Kubernetes API of the cluster, with the kubeconfig's authentication and the cluster's proxy setting, as the rest of Freelens does. A cluster that is not connected in Freelens is refused. The bundled `@kubernetes/client-node` is gone. (#84)\n- **`freelens_kubectl` and `freelens_helm` run the cluster terminal's kubectl and helm**, in its environment, so they reach the cluster through the Freelens proxy too and pass no `--kubeconfig` or `--context`. A \"Path to helm binary\" preference is honored. (#87)\n- **kubectl download progress in the tool card.** When the kubectl for the cluster's version is still being downloaded, the card of a kubectl or helm call shows the phase, a progress bar with the size, any problem the host reports (such as a fallback to the bundled kubectl), a failure or a stop. (#90)\n- **Third-party providers work.** Sessions now pick up the provider and authentication settings of your Claude Code `settings.json` (`$CLAUDE_CONFIG_DIR` or `~/.claude`): `env`, `modelOverrides` and the credential helpers (`apiKeyHelper`, `awsAuthRefresh`, `awsCredentialExport`, `gcpAuthRefresh`, `proxyAuthHelper`). Users on Bedrock, Vertex, Claude Platform on AWS, Foundry or a gateway no longer get \"Not logged in\". The file's `model` is the default for a chat with no model selected. Permissions, hooks, plugins and MCP servers of that file still stay out of the chat. (#93)\n\n## Improvements and fixes\n\n- Tool cards show the real outcome of a call: a red card for an error, a neutral state for a denied or stopped call, a check for success. A non-zero exit of kubectl or helm is not an error. Old transcripts keep a text-based fallback. (#92)\n- The **Switch model** dialog shows the live model catalog of your Claude Code instead of only the fallback aliases. Concurrent requests share one session start, so the model list, context and usage no longer fail when the chat page opens, and a missing catalog is fetched again when the dialog opens or the chat reconnects. (#97)\n- Reinstalling or reloading the extension with a chat open no longer leaves the chat without a bridge until Freelens restarts. (#111)\n- `delete_with_finalizers` now sends a valid merge patch. (#84)\n\n## Security\n\n- The local bridge between the chat and the main process is hardened (#106):\n  - the bearer token is compared in constant time;\n  - CORS is allowed only for Freelens cluster frames, and a request with any other `Origin`, or with a `Host` other than `127.0.0.1:<port>` (DNS rebinding), is refused;\n  - the token is handed to cluster frames over IPC and is no longer saved to `bridge-store.json`; the token an older version saved there is overwritten on activation.\n\n## Dependencies\n\n- Built against `@freelensapp/extensions` 2.0.0 and the Freelens 2.0.0 stack.\n- `@anthropic-ai/claude-agent-sdk` ^0.3.312, `diff` ^9.0.0, `yaml` ^2.9.1.\n- `@kubernetes/client-node` removed.\n\n## Assets\n\nBesides the `.tgz` for install from the Extensions page, the release carries an SPDX SBOM, `prod-packages.json` (the npm packages bundled into `dist/`) and a SHA-256 checksum for each; every asset has a build provenance attestation.\n\n**Full Changelog**: https://github.com/freelensapp/freelens-for-claude-extension/compare/v0.2.0...v1.0.0\n",
+    "createdAt": "2026-12-22T20:29:12Z",
+    "publishedAt": "2026-12-22T20:30:33Z",
+    "body": "Control a chat from your phone, ask Claude about nearly any object in Freelens, and see your plan's limits while you work.\n\n## Before you update\n\n- **Requires Freelens 2.2.0 or newer.** Stay on [v1.0.0](https://github.com/freelensapp/freelens-for-claude-extension/releases/tag/v1.0.0) for Freelens 2.0 and 2.1. (#126)\n- **Requires Claude Code 2.1.327 or newer.** With an older one the chat page tells you to update it; run `claude update`. (#132)\n- **Shared computer? Replace the tokens in your Claude Code settings.** In v1.0.0, the `env` block of `~/.claude/settings.json` was visible to every user of the computer in the process list while a chat was running. If it holds a token or a key, replace it. (#132)\n- **The permission modes have changed.** Read-only, Approve and Accept all are gone, and existing chats start in Manual. See below. (#128, #141)\n\n## Highlights\n\n- **Remote Control.** Follow a chat, write to it, stop it and answer its approvals from the Claude app or claude.ai. Turn it on with `/rc` or in the **[/]** menu, for every chat in the preferences, or for one cluster in its settings. It is off by default and needs a Claude subscription. While it is on, the conversation is stored on the servers of Anthropic, with the manifests and logs that Claude reads. (#141, #144, #145)\n- **\"Ask Claude\" for nearly every object.** It is now in the menu of the built-in kinds, except Secrets, and of over 600 kinds of custom resources, among them those of Argo CD, Flux, Istio, Cilium, GKE, EKS and AKS. It opens a dialog where you choose the question, what Claude should read, and the time range, and see the prompt before it is sent. (#130, #131)\n- **New permission modes**, the same as in the Claude app (#128, #141):\n\n  | Mode | Pod logs, `kubectl` and `helm` reads | Changes | External MCP tools |\n  | --- | --- | --- | --- |\n  | **Manual** (default) | ask | ask | ask |\n  | **Accept edits** | run | create, update and patch run, the rest asks | ask |\n  | **Plan** | run | refused until you approve the plan | refused |\n  | **Auto** | run | run, destructive ones ask | run |\n  | **YOLO** (off in the preferences) | run | run | run |\n\n- **The limits of your plan next to the message box.** A second donut shows the 7-day and the 5-hour limit of a Claude subscription. (#139)\n- **Claude knows which namespaces you are looking at.** The namespace filter of Freelens is in the chat too, and a question that names no namespace is about the selected ones. (#143)\n\n## Improvements\n\n- Badges show the model and the effort of the chat and open their dialogs. The effort shown is the one Claude Code really uses. (#129, #146)\n- A chat with no effort selected uses the level from your Claude Code settings. If that is higher than the default of the model, it uses more of your plan's limits than before. (#146)\n- **Rules for one cluster**, such as \"this is production, do not scale anything\", in the settings of the cluster. (#138)\n- On a Claude subscription, a long conversation left idle for almost an hour is compacted before its prompt cache expires, so that the next message does not pay for the whole history again. The compaction itself uses some tokens. It is on by default; the preferences turn it off. (#133)\n- New preferences: the size at which a chat is compacted (#134), your own base prompt (#137), and whether the built-in questions stay above the message box during a chat (#140).\n- A click on a suggested question or on your own shortcut now puts the prompt into the message box, where you can change it, instead of sending it. The built-in questions are new too. (#140)\n- Claude can describe your Freelens, with its version, the enabled extensions and the cluster, which helps with a bug report. (#142)\n- Tool calls and decided approvals take less room in the chat. (#127)\n- The longer texts of the preferences are edited in the editor of Freelens, with syntax highlighting for JSON. (#135)\n\n## Fixes\n\n- `freelens_resources` accepts JSONPath filters, such as `status.conditions[?(@.type=='Ready')]`, which failed before. (#119)\n- The chat stays at its end while an answer or an approval card appears, instead of stopping above it. (#150)\n\n## Dependencies\n\n- Built against `@freelensapp/extensions` 2.2.0.\n- `@anthropic-ai/claude-agent-sdk` ^0.3.355.\n\n## Assets\n\nBesides the `.tgz` for install from the Extensions page, the release carries an SBOM as SPDX and as CycloneDX, and a SHA-256 checksum for each file. The files have a build provenance attestation.\n\n**Full Changelog**: https://github.com/freelensapp/freelens-for-claude-extension/compare/v1.0.0...v1.1.0",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelensapp-for-claude-extension-1.0.0-prod-packages.json",
-        "size": 9260,
-        "downloadCount": 18,
+        "name": "freelensapp-for-claude-extension-1.1.0-cdx.json",
+        "size": 123547,
+        "downloadCount": 1,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.0.0/freelensapp-for-claude-extension-1.0.0-prod-packages.json",
-        "createdAt": "2026-10-29T13:58:43Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0-cdx.json",
+        "createdAt": "2026-12-22T20:30:32Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-for-claude-extension-1.0.0-prod-packages.json.sha256",
-        "size": 124,
-        "downloadCount": 4,
+        "name": "freelensapp-for-claude-extension-1.1.0-cdx.json.sha256",
+        "size": 114,
+        "downloadCount": 1,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.0.0/freelensapp-for-claude-extension-1.0.0-prod-packages.json.sha256",
-        "createdAt": "2026-10-29T13:58:43Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0-cdx.json.sha256",
+        "createdAt": "2026-12-22T20:30:32Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-for-claude-extension-1.0.0-spdx.json",
-        "size": 228575,
-        "downloadCount": 18,
+        "name": "freelensapp-for-claude-extension-1.1.0-spdx.json",
+        "size": 224980,
+        "downloadCount": 1,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.0.0/freelensapp-for-claude-extension-1.0.0-spdx.json",
-        "createdAt": "2026-10-29T13:58:43Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0-spdx.json",
+        "createdAt": "2026-12-22T20:30:32Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-for-claude-extension-1.0.0-spdx.json.sha256",
+        "name": "freelensapp-for-claude-extension-1.1.0-spdx.json.sha256",
         "size": 115,
-        "downloadCount": 2,
+        "downloadCount": 1,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.0.0/freelensapp-for-claude-extension-1.0.0-spdx.json.sha256",
-        "createdAt": "2026-10-29T13:58:43Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0-spdx.json.sha256",
+        "createdAt": "2026-12-22T20:30:32Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-for-claude-extension-1.0.0.tgz",
-        "size": 1849598,
-        "downloadCount": 17,
+        "name": "freelensapp-for-claude-extension-1.1.0.tgz",
+        "size": 2079572,
+        "downloadCount": 1,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.0.0/freelensapp-for-claude-extension-1.0.0.tgz",
-        "createdAt": "2026-10-29T13:58:43Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0.tgz",
+        "createdAt": "2026-12-22T20:30:32Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelensapp-for-claude-extension-1.0.0.tgz.sha256",
+        "name": "freelensapp-for-claude-extension-1.1.0.tgz.sha256",
         "size": 109,
-        "downloadCount": 4,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.0.0/freelensapp-for-claude-extension-1.0.0.tgz.sha256",
-        "createdAt": "2026-10-29T13:58:43Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-for-claude-extension/releases/download/v1.1.0/freelensapp-for-claude-extension-1.1.0.tgz.sha256",
+        "createdAt": "2026-12-22T20:30:32Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 2,
+  "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-22T15:58:27.775Z"
+  "lastScanned": "2026-12-22T21:14:29.076Z"
 }
