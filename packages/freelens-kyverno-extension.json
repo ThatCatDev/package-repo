@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-12-14T05:00:07Z",
   "updatedAt": "2026-12-23T00:27:04Z",
-  "pushedAt": "2026-12-23T14:24:49Z",
+  "pushedAt": "2026-12-23T20:24:05Z",
   "defaultBranch": "main",
   "topics": [
     "freelens",
@@ -33,7 +33,7 @@
   },
   "packageJson": {
     "name": "@mubarak-j/freelens-kyverno-extension",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Freelens extension for Kyverno",
     "repository": {
       "type": "git",
@@ -133,6 +133,82 @@
     "packageManager": "pnpm@12.30.1"
   },
   "releases": [
+    {
+      "id": 494871579,
+      "tagName": "v0.1.2",
+      "name": "v0.1.2",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-23T16:17:09Z",
+      "publishedAt": "2026-12-23T16:18:21Z",
+      "body": "- The details of a ClusterPolicy or Policy show the same Action as the list. Before, a policy whose rules set `failureAction: Enforce` showed `Audit` at the top of its details.\n- The license keeps the notice of the Freelens Authors, for the files that come from the extension template.\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "mubarak-j-freelens-kyverno-extension-0.1.2-cdx.json",
+          "size": 106309,
+          "downloadCount": 2,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2-cdx.json",
+          "createdAt": "2026-12-23T16:18:20Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "mubarak-j-freelens-kyverno-extension-0.1.2-cdx.json.sha256",
+          "size": 118,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2-cdx.json.sha256",
+          "createdAt": "2026-12-23T16:18:20Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "mubarak-j-freelens-kyverno-extension-0.1.2-spdx.json",
+          "size": 193342,
+          "downloadCount": 2,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2-spdx.json",
+          "createdAt": "2026-12-23T16:18:20Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "mubarak-j-freelens-kyverno-extension-0.1.2-spdx.json.sha256",
+          "size": 119,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2-spdx.json.sha256",
+          "createdAt": "2026-12-23T16:18:20Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "mubarak-j-freelens-kyverno-extension-0.1.2.tgz",
+          "size": 25638,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2.tgz",
+          "createdAt": "2026-12-23T16:18:20Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "mubarak-j-freelens-kyverno-extension-0.1.2.tgz.sha256",
+          "size": 113,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2.tgz.sha256",
+          "createdAt": "2026-12-23T16:18:20Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
     {
       "id": 493776120,
       "tagName": "v0.1.1",
@@ -288,6 +364,13 @@
   ],
   "tags": [
     {
+      "name": "v0.1.2",
+      "commitSha": "c97bcfb1b0ab63038f2c6b209bac50ff537e1514",
+      "commitUrl": "https://api.github.com/repos/mubarak-j/freelens-kyverno-extension/commits/c97bcfb1b0ab63038f2c6b209bac50ff537e1514",
+      "zipballUrl": "https://api.github.com/repos/mubarak-j/freelens-kyverno-extension/zipball/refs/tags/v0.1.2",
+      "tarballUrl": "https://api.github.com/repos/mubarak-j/freelens-kyverno-extension/tarball/refs/tags/v0.1.2"
+    },
+    {
       "name": "v0.1.1",
       "commitSha": "8e6027a3a70f3e07d3a77cf47c492d8ba2e1f61e",
       "commitUrl": "https://api.github.com/repos/mubarak-j/freelens-kyverno-extension/commits/8e6027a3a70f3e07d3a77cf47c492d8ba2e1f61e",
@@ -304,6 +387,13 @@
   ],
   "versionHistory": [
     {
+      "version": "v0.1.2",
+      "name": "v0.1.2",
+      "publishedAt": "2026-12-23T16:18:21Z",
+      "isPrerelease": false,
+      "notes": "- The details of a ClusterPolicy or Policy show the same Action as the list. Before, a policy whose rules set `failureAction: Enforce` showed `Audit` at the top of its details.\n- The license keeps the notice of the Freelens Authors, for the files that come from the extension template.\n"
+    },
+    {
       "version": "v0.1.1",
       "name": "v0.1.1",
       "publishedAt": "2026-12-23T00:13:43Z",
@@ -319,6 +409,16 @@
     }
   ],
   "tarFiles": [
+    {
+      "filename": "mubarak-j-freelens-kyverno-extension-0.1.2.tgz",
+      "releaseTag": "v0.1.2",
+      "releaseName": "v0.1.2",
+      "size": 25638,
+      "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2.tgz",
+      "downloadCount": 2,
+      "type": "tar.gz",
+      "createdAt": "2026-12-23T16:18:20Z"
+    },
     {
       "filename": "mubarak-j-freelens-kyverno-extension-0.1.1.tgz",
       "releaseTag": "v0.1.1",
@@ -341,82 +441,82 @@
     }
   ],
   "latestRelease": {
-    "id": 493776120,
-    "tagName": "v0.1.1",
-    "name": "v0.1.1",
+    "id": 494871579,
+    "tagName": "v0.1.2",
+    "name": "v0.1.2",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-12-23T00:12:45Z",
-    "publishedAt": "2026-12-23T00:13:43Z",
-    "body": "- The headers of the Cluster Policies and Policies lists show their titles whole in a window of 1280 pixels or wider. Before, \"Background\", \"Namespace\" and \"Rules\" could be cut.\n- This is the first version published through npm trusted publishing, with its provenance.\n",
+    "createdAt": "2026-12-23T16:17:09Z",
+    "publishedAt": "2026-12-23T16:18:21Z",
+    "body": "- The details of a ClusterPolicy or Policy show the same Action as the list. Before, a policy whose rules set `failureAction: Enforce` showed `Audit` at the top of its details.\n- The license keeps the notice of the Freelens Authors, for the files that come from the extension template.\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "mubarak-j-freelens-kyverno-extension-0.1.1-cdx.json",
+        "name": "mubarak-j-freelens-kyverno-extension-0.1.2-cdx.json",
         "size": 106309,
         "downloadCount": 2,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.1/mubarak-j-freelens-kyverno-extension-0.1.1-cdx.json",
-        "createdAt": "2026-12-23T00:13:42Z",
+        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2-cdx.json",
+        "createdAt": "2026-12-23T16:18:20Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "mubarak-j-freelens-kyverno-extension-0.1.1-cdx.json.sha256",
+        "name": "mubarak-j-freelens-kyverno-extension-0.1.2-cdx.json.sha256",
         "size": 118,
         "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.1/mubarak-j-freelens-kyverno-extension-0.1.1-cdx.json.sha256",
-        "createdAt": "2026-12-23T00:13:42Z",
+        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2-cdx.json.sha256",
+        "createdAt": "2026-12-23T16:18:20Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "mubarak-j-freelens-kyverno-extension-0.1.1-spdx.json",
+        "name": "mubarak-j-freelens-kyverno-extension-0.1.2-spdx.json",
         "size": 193342,
         "downloadCount": 2,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.1/mubarak-j-freelens-kyverno-extension-0.1.1-spdx.json",
-        "createdAt": "2026-12-23T00:13:42Z",
+        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2-spdx.json",
+        "createdAt": "2026-12-23T16:18:20Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "mubarak-j-freelens-kyverno-extension-0.1.1-spdx.json.sha256",
+        "name": "mubarak-j-freelens-kyverno-extension-0.1.2-spdx.json.sha256",
         "size": 119,
         "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.1/mubarak-j-freelens-kyverno-extension-0.1.1-spdx.json.sha256",
-        "createdAt": "2026-12-23T00:13:42Z",
+        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2-spdx.json.sha256",
+        "createdAt": "2026-12-23T16:18:20Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "mubarak-j-freelens-kyverno-extension-0.1.1.tgz",
-        "size": 25625,
+        "name": "mubarak-j-freelens-kyverno-extension-0.1.2.tgz",
+        "size": 25638,
         "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.1/mubarak-j-freelens-kyverno-extension-0.1.1.tgz",
-        "createdAt": "2026-12-23T00:13:42Z",
+        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2.tgz",
+        "createdAt": "2026-12-23T16:18:20Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "mubarak-j-freelens-kyverno-extension-0.1.1.tgz.sha256",
+        "name": "mubarak-j-freelens-kyverno-extension-0.1.2.tgz.sha256",
         "size": 113,
         "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.1/mubarak-j-freelens-kyverno-extension-0.1.1.tgz.sha256",
-        "createdAt": "2026-12-23T00:13:42Z",
+        "downloadUrl": "https://github.com/mubarak-j/freelens-kyverno-extension/releases/download/v0.1.2/mubarak-j-freelens-kyverno-extension-0.1.2.tgz.sha256",
+        "createdAt": "2026-12-23T16:18:20Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 2,
+  "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-23T15:01:47.353Z"
+  "lastScanned": "2026-12-23T20:30:51.699Z"
 }
