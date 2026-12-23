@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-05-13T15:46:23Z",
   "updatedAt": "2026-12-21T17:18:10Z",
-  "pushedAt": "2026-12-23T00:33:01Z",
+  "pushedAt": "2026-12-23T14:54:36Z",
   "defaultBranch": "main",
   "topics": [
     "fluxcd",
@@ -31,7 +31,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/fluxcd-extension",
-    "version": "6.3.0-0",
+    "version": "6.3.1-0",
     "description": "Freelens extension for FluxCD",
     "repository": {
       "type": "git",
@@ -134,6 +134,82 @@
   },
   "releases": [
     {
+      "id": 494703873,
+      "tagName": "v6.3.0",
+      "name": "v6.3.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-23T14:19:36Z",
+      "publishedAt": "2026-12-23T14:20:36Z",
+      "body": "For Freelens 2.2: an Overview that works for users with limited rights, the certificates of `certSecretRef` in the details, and copy icons for revisions, digests and images.\n\n## Requirements\n\n- Freelens >= 2.2.0. Freelens 2.0 and 2.1 do not load this release; use [6.2.0](https://github.com/freelensapp/freelens-fluxcd-extension/releases/tag/v6.2.0) there.\n- Flux >= v2.0.0, <= 2.10.x\n- flux-operator >= v0.6.0, for `FluxInstance` and `FluxReport`, and >= v0.14.0, for `ResourceSet` and `ResourceSetInputProvider` (optional)\n- source-watcher >= v2.0.0, for `ArtifactGenerator` (optional)\n\n## Install or upgrade\n\nIn Freelens, open Extensions, enter `@freelensapp/fluxcd-extension` and press Install. You can also install the `.tgz` of this release by its URL: Freelens checks it against the `.tgz.sha256` next to it.\n\n## New\n\n- **Certificates in the details**: a kind with a `certSecretRef` shows the certificates of the Secret, with their issuer and expiry, and not only a link to it. This covers Bucket, HelmRepository, OCIRepository, ImageRepository, Provider, ResourceSetInputProvider and the OCIRepository template of a HelmRelease.\n- **Copy icons**: revisions, digests, checksums, the last push commit, the source verification fingerprint and the webhook path of a Receiver can be copied with a click, and so can the text of every editor. The images of an ImagePolicy show as `name:tag`, and their icon copies the full reference with the digest.\n- **Warning on the Overview**: what could not be loaded is named above the charts, with the reason in the tooltip. Before, a kind was left out without a word when one of its lists was refused.\n- **HelmRepository and ImageRepository `v1beta2`**: the details show `provider` and `insecure`, and those of HelmRepository also `certSecretRef`.\n\n## Changed\n\n- **The Overview loads the selected namespaces only**, as the list pages do, and loads again when the selection changes.\n- **Charts of the Overview**: they are drawn by Freelens, in the colors of the theme. The legend lists only the states that a kind has, and the title of a chart can be reached with the keyboard.\n- **Header of the Overview**: the namespace selector is on the right, in one row with the title, as in the rest of Freelens.\n- **Ready in the details**: the column that Freelens shows above the panel is the same badge as `Condition` on the list pages, so it also tells In Progress, Stalled and Suspended. Columns that the panel shows anyway are hidden there.\n- **Insecure**: `True` shows in the color of an error and `False` in that of success. It was the other way round.\n\n## Fixed\n\n- **Overview with limited rights**: it stayed empty, or never got past \"Loading Flux components...\", for these users, and now shows the objects they may read:\n  - a user who may list the namespaces, but read Flux objects in some of them only: select those namespaces;\n  - a user who may not list the namespaces, with a kubeconfig context that names one;\n  - a user who may not list the custom resource definitions.\n- **Resume of an ArtifactGenerator**: it now starts a reconciliation. Before, a change made while the object was suspended was not applied until one of its sources changed.\n- **Patches and templates in the details**: a patch, a readiness expression or a resources template is shown as its text, without the `|` and the indentation of a YAML block, so that a copied one can be used as it is.\n\n## Known limit\n\nWith all namespaces selected and no Accessible Namespaces set for the cluster, Freelens sends one list for the whole cluster. A user who may not list a kind cluster-wide then sees the warning and no objects, until they select the namespaces they may read.\n\n## What's Changed\n\n- Require Freelens 2.2 and drop the error boundaries of the extension in #398\n- Show on the Overview what could not be loaded in #399\n- Show the printer columns in the details as the extension does in #401\n- Draw the charts of the Overview with the host's StatusChart in #402\n- Copy revisions, digests, images and editors from the details in #403\n- Show the certificates of certSecretRef in the details in #404\n- Load only the selected namespaces on the Overview in #405\n- Update Flux Operator to v0.65.0 and reconcile on Resume in #408\n- Show the Overview to a user who may not list the custom resource definitions in #409\n\nThe models are checked against Flux 2.10.2 and the Flux Operator v0.65.0, which change no API that the extension uses. The rest are dependency updates and changes to the tests and the workflows (#388, #389, #390, #391, #407).\n\n**Full Changelog**: https://github.com/freelensapp/freelens-fluxcd-extension/compare/v6.2.0...v6.3.0\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-fluxcd-extension-6.3.0-cdx.json",
+          "size": 121993,
+          "downloadCount": 2,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-cdx.json",
+          "createdAt": "2026-12-23T14:20:35Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-fluxcd-extension-6.3.0-cdx.json.sha256",
+          "size": 110,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-cdx.json.sha256",
+          "createdAt": "2026-12-23T14:20:35Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-fluxcd-extension-6.3.0-spdx.json",
+          "size": 221670,
+          "downloadCount": 2,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-spdx.json",
+          "createdAt": "2026-12-23T14:20:35Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-fluxcd-extension-6.3.0-spdx.json.sha256",
+          "size": 111,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-spdx.json.sha256",
+          "createdAt": "2026-12-23T14:20:35Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-fluxcd-extension-6.3.0.tgz",
+          "size": 238007,
+          "downloadCount": 3,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0.tgz",
+          "createdAt": "2026-12-23T14:20:35Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-fluxcd-extension-6.3.0.tgz.sha256",
+          "size": 105,
+          "downloadCount": 3,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0.tgz.sha256",
+          "createdAt": "2026-12-23T14:20:35Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
+    {
       "id": 460704331,
       "tagName": "v6.2.0",
       "name": "v6.2.0",
@@ -190,7 +266,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.2.0.tgz",
           "size": 229454,
-          "downloadCount": 52,
+          "downloadCount": 53,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz",
           "createdAt": "2026-11-27T14:29:21Z",
@@ -200,7 +276,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.2.0.tgz.sha256",
           "size": 105,
-          "downloadCount": 18,
+          "downloadCount": 19,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz.sha256",
           "createdAt": "2026-11-27T14:29:21Z",
@@ -502,7 +578,7 @@
         {
           "name": "freelensapp-fluxcd-extension-5.2.1.tgz",
           "size": 288649,
-          "downloadCount": 129,
+          "downloadCount": 130,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v5.2.1/freelensapp-fluxcd-extension-5.2.1.tgz",
           "createdAt": "2025-11-26T23:21:41Z",
@@ -684,7 +760,7 @@
         {
           "name": "freelensapp-extension-fluxcd-3.1.1-0.tgz",
           "size": 225760,
-          "downloadCount": 20,
+          "downloadCount": 21,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v3.1.1-0/freelensapp-extension-fluxcd-3.1.1-0.tgz",
           "createdAt": "2025-05-28T20:44:28Z",
@@ -710,7 +786,7 @@
         {
           "name": "freelensapp-extension-fluxcd-3.1.0.tgz",
           "size": 225750,
-          "downloadCount": 27,
+          "downloadCount": 28,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v3.1.0/freelensapp-extension-fluxcd-3.1.0.tgz",
           "createdAt": "2025-05-22T13:28:04Z",
@@ -736,7 +812,7 @@
         {
           "name": "freelensapp-extension-fluxcd-3.0.0.tgz",
           "size": 145415,
-          "downloadCount": 22,
+          "downloadCount": 23,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v3.0.0/freelensapp-extension-fluxcd-3.0.0.tgz",
           "createdAt": "2025-05-15T18:51:11Z",
@@ -747,6 +823,13 @@
     }
   ],
   "tags": [
+    {
+      "name": "v6.3.0",
+      "commitSha": "80ddb2415134587317772d6d24f0451836d2bb7d",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-fluxcd-extension/commits/80ddb2415134587317772d6d24f0451836d2bb7d",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-fluxcd-extension/zipball/refs/tags/v6.3.0",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-fluxcd-extension/tarball/refs/tags/v6.3.0"
+    },
     {
       "name": "v6.2.0",
       "commitSha": "d2332df7baf3a59b6f358cbc40adf44b1bd288a6",
@@ -869,6 +952,13 @@
   ],
   "versionHistory": [
     {
+      "version": "v6.3.0",
+      "name": "v6.3.0",
+      "publishedAt": "2026-12-23T14:20:36Z",
+      "isPrerelease": false,
+      "notes": "For Freelens 2.2: an Overview that works for users with limited rights, the certificates of `certSecretRef` in the details, and copy icons for revisions, digests and images.\n\n## Requirements\n\n- Freelens >= 2.2.0. Freelens 2.0 and 2.1 do not load this release; use [6.2.0](https://github.com/freelensapp/freelens-fluxcd-extension/releases/tag/v6.2.0) there.\n- Flux >= v2.0.0, <= 2.10.x\n- flux-operator >= v0.6.0, for `FluxInstance` and `FluxReport`, and >= v0.14.0, for `ResourceSet` and `ResourceSetInputProvider` (optional)\n- source-watcher >= v2.0.0, for `ArtifactGenerator` (optional)\n\n## Install or upgrade\n\nIn Freelens, open Extensions, enter `@freelensapp/fluxcd-extension` and press Install. You can also install the `.tgz` of this release by its URL: Freelens checks it against the `.tgz.sha256` next to it.\n\n## New\n\n- **Certificates in the details**: a kind with a `certSecretRef` shows the certificates of the Secret, with their issuer and expiry, and not only a link to it. This covers Bucket, HelmRepository, OCIRepository, ImageRepository, Provider, ResourceSetInputProvider and the OCIRepository template of a HelmRelease.\n- **Copy icons**: revisions, digests, checksums, the last push commit, the source verification fingerprint and the webhook path of a Receiver can be copied with a click, and so can the text of every editor. The images of an ImagePolicy show as `name:tag`, and their icon copies the full reference with the digest.\n- **Warning on the Overview**: what could not be loaded is named above the charts, with the reason in the tooltip. Before, a kind was left out without a word when one of its lists was refused.\n- **HelmRepository and ImageRepository `v1beta2`**: the details show `provider` and `insecure`, and those of HelmRepository also `certSecretRef`.\n\n## Changed\n\n- **The Overview loads the selected namespaces only**, as the list pages do, and loads again when the selection changes.\n- **Charts of the Overview**: they are drawn by Freelens, in the colors of the theme. The legend lists only the states that a kind has, and the title of a chart can be reached with the keyboard.\n- **Header of the Overview**: the namespace selector is on the right, in one row with the title, as in the rest of Freelens.\n- **Ready in the details**: the column that Freelens shows above the panel is the same badge as `Condition` on the list pages, so it also tells In Progress, Stalled and Suspended. Columns that the panel shows anyway are hidden there.\n- **Insecure**: `True` shows in the color of an error and `False` in that of success. It was the other way round.\n\n## Fixed\n\n- **Overview with limited rights**: it stayed empty, or never got past \"Loading Flux components...\", for these users, and now shows the objects they may read:\n  - a user who may list the namespaces, but read Flux objects in some of them only: select those namespaces;\n  - a user who may not list the namespaces, with a kubeconfig context that names one;\n  - a user who may not list the custom resource definitions.\n- **Resume of an ArtifactGenerator**: it now starts a reconciliation. Before, a change made while the object was suspended was not applied until one of its sources changed.\n- **Patches and templates in the details**: a patch, a readiness expression or a resources template is shown as its text, without the `|` and the indentation of a YAML block, so that a copied one can be used as it is.\n\n## Known limit\n\nWith all namespaces selected and no Accessible Namespaces set for the cluster, Freelens sends one list for the whole cluster. A user who may not list a kind cluster-wide then sees the warning and no objects, until they select the namespaces they may read.\n\n## What's Changed\n\n- Require Freelens 2.2 and drop the error boundaries of the extension in #398\n- Show on the Overview what could not be loaded in #399\n- Show the printer columns in the details as the extension does in #401\n- Draw the charts of the Overview with the host's StatusChart in #402\n- Copy revisions, digests, images and editors from the details in #403\n- Show the certificates of certSecretRef in the details in #404\n- Load only the selected namespaces on the Overview in #405\n- Update Flux Operator to v0.65.0 and reconcile on Resume in #408\n- Show the Overview to a user who may not list the custom resource definitions in #409\n\nThe models are checked against Flux 2.10.2 and the Flux Operator v0.65.0, which change no API that the extension uses. The rest are dependency updates and changes to the tests and the workflows (#388, #389, #390, #391, #407).\n\n**Full Changelog**: https://github.com/freelensapp/freelens-fluxcd-extension/compare/v6.2.0...v6.3.0\n"
+    },
+    {
       "version": "v6.2.0",
       "name": "v6.2.0",
       "publishedAt": "2026-11-27T14:29:22Z",
@@ -990,12 +1080,22 @@
   ],
   "tarFiles": [
     {
+      "filename": "freelensapp-fluxcd-extension-6.3.0.tgz",
+      "releaseTag": "v6.3.0",
+      "releaseName": "v6.3.0",
+      "size": 238007,
+      "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0.tgz",
+      "downloadCount": 3,
+      "type": "tar.gz",
+      "createdAt": "2026-12-23T14:20:35Z"
+    },
+    {
       "filename": "freelensapp-fluxcd-extension-6.2.0.tgz",
       "releaseTag": "v6.2.0",
       "releaseName": "v6.2.0",
       "size": 229454,
       "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz",
-      "downloadCount": 52,
+      "downloadCount": 53,
       "type": "tar.gz",
       "createdAt": "2026-11-27T14:29:21Z"
     },
@@ -1065,7 +1165,7 @@
       "releaseName": "v5.2.1",
       "size": 288649,
       "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v5.2.1/freelensapp-fluxcd-extension-5.2.1.tgz",
-      "downloadCount": 129,
+      "downloadCount": 130,
       "type": "tar.gz",
       "createdAt": "2025-11-26T23:21:41Z"
     },
@@ -1135,7 +1235,7 @@
       "releaseName": "v3.1.1-0",
       "size": 225760,
       "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v3.1.1-0/freelensapp-extension-fluxcd-3.1.1-0.tgz",
-      "downloadCount": 20,
+      "downloadCount": 21,
       "type": "tar.gz",
       "createdAt": "2025-05-28T20:44:28Z"
     },
@@ -1145,7 +1245,7 @@
       "releaseName": "v3.1.0",
       "size": 225750,
       "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v3.1.0/freelensapp-extension-fluxcd-3.1.0.tgz",
-      "downloadCount": 27,
+      "downloadCount": 28,
       "type": "tar.gz",
       "createdAt": "2025-05-22T13:28:04Z"
     },
@@ -1155,88 +1255,88 @@
       "releaseName": "v3.0.0",
       "size": 145415,
       "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v3.0.0/freelensapp-extension-fluxcd-3.0.0.tgz",
-      "downloadCount": 22,
+      "downloadCount": 23,
       "type": "tar.gz",
       "createdAt": "2025-05-15T18:51:11Z"
     }
   ],
   "latestRelease": {
-    "id": 460704331,
-    "tagName": "v6.2.0",
-    "name": "v6.2.0",
+    "id": 494703873,
+    "tagName": "v6.3.0",
+    "name": "v6.3.0",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-11-27T14:28:17Z",
-    "publishedAt": "2026-11-27T14:29:22Z",
-    "body": "The Overview as cards on Freelens 2.1, the suspended state shown as the `flux` CLI shows it, the fields of the Flux Operator v0.64, and details panels that show every field of the Flux 2.10 APIs.\n\n## Requirements\n\n- Freelens >= 2.0.0 (the Overview cards need Freelens >= 2.1.0)\n- Flux >= v2.0.0, <= 2.10.x\n- flux-operator >= v0.6.0, for the `fluxcd.controlplane.io` kinds\n- source-watcher >= v2.0.0, for `ArtifactGenerator` (optional)\n\n## Install or upgrade\n\nIn Freelens 2.0, open Extensions, enter `@freelensapp/fluxcd-extension` and press Install. You can also install the `.tgz` of this release by its URL: Freelens checks it against the `.tgz.sha256` next to it.\n\n## Changed\n\n- **Suspended in place of Resumed**: the list pages and the details panels say whether an object is suspended as the `SUSPENDED` column of the `flux` CLI does. A `Suspended` column and a `Suspended` item replace `Resumed`, `Enabled` and `Reconciliation Enabled`. `False` shows in the color of success and `True` in the color of an error. The Flux Operator kinds and ArtifactGenerator show the item in their details only, because their `Condition` column already shows a suspended object. The `Suspended` column of FluxReport is still the number of suspended objects that its reconcilers count.\n- **Alert and Provider `v1beta3` and `v1`**: these objects are static from notification-controller v1.2.0 (Flux v2.2.0) on, so they no longer get a Reconcile item, which did nothing, and they no longer model a status, which the API server never returns. The Overview counts them as Ready unless they are suspended. `v1beta2` keeps Reconcile and is counted by its `Ready` condition.\n\n## New\n\n- **Overview cards**: with the Cards overview style of Freelens 2.1 (Preferences -> Personalization -> Overview style), the Overview shows a status card per kind in place of its pie chart, and switches while it is open. A click on a card opens the page of the kind.\n- **Flux Operator v0.64**:\n  - FluxInstance shows the Source Watcher settings of the cluster.\n  - ResourceSetInputProvider shows the `namespaceSelector` of a selector and the last handled force request.\n- **Sources `v1`**:\n  - Every kind shows the last handled reconcile request.\n  - GitRepository shows the URL, the observed ignore, the observed recurse submodules and the observed sparse checkout, and the included artifacts with their revisions and digests.\n  - HelmRepository shows the type and the URL.\n  - HelmChart shows the observed chart name, source revision and values files.\n  - Bucket shows the endpoint and the observed ignore.\n  - OCIRepository shows the URL, the source ignore and its observed value, and the observed layer selector.\n  - The four artifact kinds show the latest artifact URL.\n- **HelmRelease `v2`**: the details show every field of helm-controller v1.7. The install, upgrade, rollback, test and uninstall settings each get a section with their remediation. The panel also shows:\n  - the kubeconfig, the persistent client and the drift detection ignore rules;\n  - the chart metadata, reconcile strategy and verification;\n  - the full OCIRepository template;\n  - the failure counters and the last attempted release;\n  - the history action, deleted and OCI digest columns, and the test hooks.\n- **Kustomization `v1`**: the key of the kubeconfig Secret, `value` or `value.yaml` by default.\n- **Alert `v1`**: an event source shows its namespace when it differs from the Alert's, and its `matchLabels`.\n- **Provider `v1`**: the type, in the details too.\n- **Image kinds `v1`**: the short names of the CRDs, such as `imgrepo`, `imgpol` and `iua`.\n- **SBOM**: the release has a CycloneDX SBOM next to the SPDX one, and attests the build provenance of its assets.\n\n## Fixed\n\n- **HelmRelease and Kustomization details**: a ConfigMap and a Secret of the same name in `valuesFrom` or `postBuild.substituteFrom` no longer show each other's contents. The same goes for two keys of one source.\n- **Alert details**: event sources named `*` that differ only in their namespace or `matchLabels` no longer share a React key, in `v1` and `v1beta2`.\n- **OCIRepository, HelmChart and the OCI chart template of HelmRelease**:\n  - an empty `matchOIDCIdentity` no longer shows an empty OIDC Identity;\n  - identities whose issuer and subject join to the same text no longer share a React key.\n- **ImageRepository**: Timeout shows the interval, its default, when it is not set.\n- **ImageUpdateAutomation**: Update Path shows `./`, its default, when it is not set.\n- **OCIRepository layer selector**: without a media type the item is hidden, and without an operation it shows `extract`, the default.\n\n## What's Changed\n\n- Show the Overview as cards when the user chooses the Cards overview style in #368\n- No Reconcile for Alert and Provider, and count them as Ready on the Overview in #371\n- Tell sources of the same name apart in valuesFrom and substituteFrom, and hide an empty OIDC Identity in #372\n- Model and show the flux-operator v0.64 fields, and test against its CRDs in #374\n- Fix the remaining details and model bugs of #256 in #376\n- Show the missing fields of the source-controller v1 kinds in their details in #378\n- Show the missing fields of HelmRelease v2 in its details in #382\n- Show the last missing fields of Kustomization, Provider and Alert, and name the enum aliases of ArtifactGenerator and ImagePolicy in #381\n- Show the suspended state as Suspended, as the flux CLI does in #385\n\nThe rest are dependency updates, the integration tests against Freelens v2.1.0, and changes to the build, the release and the workflows (#355, #360, #361, #362, #366, #369, #383, #386).\n\n**Full Changelog**: https://github.com/freelensapp/freelens-fluxcd-extension/compare/v6.1.0...v6.2.0\n",
+    "createdAt": "2026-12-23T14:19:36Z",
+    "publishedAt": "2026-12-23T14:20:36Z",
+    "body": "For Freelens 2.2: an Overview that works for users with limited rights, the certificates of `certSecretRef` in the details, and copy icons for revisions, digests and images.\n\n## Requirements\n\n- Freelens >= 2.2.0. Freelens 2.0 and 2.1 do not load this release; use [6.2.0](https://github.com/freelensapp/freelens-fluxcd-extension/releases/tag/v6.2.0) there.\n- Flux >= v2.0.0, <= 2.10.x\n- flux-operator >= v0.6.0, for `FluxInstance` and `FluxReport`, and >= v0.14.0, for `ResourceSet` and `ResourceSetInputProvider` (optional)\n- source-watcher >= v2.0.0, for `ArtifactGenerator` (optional)\n\n## Install or upgrade\n\nIn Freelens, open Extensions, enter `@freelensapp/fluxcd-extension` and press Install. You can also install the `.tgz` of this release by its URL: Freelens checks it against the `.tgz.sha256` next to it.\n\n## New\n\n- **Certificates in the details**: a kind with a `certSecretRef` shows the certificates of the Secret, with their issuer and expiry, and not only a link to it. This covers Bucket, HelmRepository, OCIRepository, ImageRepository, Provider, ResourceSetInputProvider and the OCIRepository template of a HelmRelease.\n- **Copy icons**: revisions, digests, checksums, the last push commit, the source verification fingerprint and the webhook path of a Receiver can be copied with a click, and so can the text of every editor. The images of an ImagePolicy show as `name:tag`, and their icon copies the full reference with the digest.\n- **Warning on the Overview**: what could not be loaded is named above the charts, with the reason in the tooltip. Before, a kind was left out without a word when one of its lists was refused.\n- **HelmRepository and ImageRepository `v1beta2`**: the details show `provider` and `insecure`, and those of HelmRepository also `certSecretRef`.\n\n## Changed\n\n- **The Overview loads the selected namespaces only**, as the list pages do, and loads again when the selection changes.\n- **Charts of the Overview**: they are drawn by Freelens, in the colors of the theme. The legend lists only the states that a kind has, and the title of a chart can be reached with the keyboard.\n- **Header of the Overview**: the namespace selector is on the right, in one row with the title, as in the rest of Freelens.\n- **Ready in the details**: the column that Freelens shows above the panel is the same badge as `Condition` on the list pages, so it also tells In Progress, Stalled and Suspended. Columns that the panel shows anyway are hidden there.\n- **Insecure**: `True` shows in the color of an error and `False` in that of success. It was the other way round.\n\n## Fixed\n\n- **Overview with limited rights**: it stayed empty, or never got past \"Loading Flux components...\", for these users, and now shows the objects they may read:\n  - a user who may list the namespaces, but read Flux objects in some of them only: select those namespaces;\n  - a user who may not list the namespaces, with a kubeconfig context that names one;\n  - a user who may not list the custom resource definitions.\n- **Resume of an ArtifactGenerator**: it now starts a reconciliation. Before, a change made while the object was suspended was not applied until one of its sources changed.\n- **Patches and templates in the details**: a patch, a readiness expression or a resources template is shown as its text, without the `|` and the indentation of a YAML block, so that a copied one can be used as it is.\n\n## Known limit\n\nWith all namespaces selected and no Accessible Namespaces set for the cluster, Freelens sends one list for the whole cluster. A user who may not list a kind cluster-wide then sees the warning and no objects, until they select the namespaces they may read.\n\n## What's Changed\n\n- Require Freelens 2.2 and drop the error boundaries of the extension in #398\n- Show on the Overview what could not be loaded in #399\n- Show the printer columns in the details as the extension does in #401\n- Draw the charts of the Overview with the host's StatusChart in #402\n- Copy revisions, digests, images and editors from the details in #403\n- Show the certificates of certSecretRef in the details in #404\n- Load only the selected namespaces on the Overview in #405\n- Update Flux Operator to v0.65.0 and reconcile on Resume in #408\n- Show the Overview to a user who may not list the custom resource definitions in #409\n\nThe models are checked against Flux 2.10.2 and the Flux Operator v0.65.0, which change no API that the extension uses. The rest are dependency updates and changes to the tests and the workflows (#388, #389, #390, #391, #407).\n\n**Full Changelog**: https://github.com/freelensapp/freelens-fluxcd-extension/compare/v6.2.0...v6.3.0\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelensapp-fluxcd-extension-6.2.0-cdx.json",
-        "size": 116604,
-        "downloadCount": 4,
+        "name": "freelensapp-fluxcd-extension-6.3.0-cdx.json",
+        "size": 121993,
+        "downloadCount": 2,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0-cdx.json",
-        "createdAt": "2026-11-27T14:29:21Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-cdx.json",
+        "createdAt": "2026-12-23T14:20:35Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-fluxcd-extension-6.2.0-cdx.json.sha256",
+        "name": "freelensapp-fluxcd-extension-6.3.0-cdx.json.sha256",
         "size": 110,
-        "downloadCount": 3,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0-cdx.json.sha256",
-        "createdAt": "2026-11-27T14:29:21Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-cdx.json.sha256",
+        "createdAt": "2026-12-23T14:20:35Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-fluxcd-extension-6.2.0-spdx.json",
-        "size": 212149,
-        "downloadCount": 3,
+        "name": "freelensapp-fluxcd-extension-6.3.0-spdx.json",
+        "size": 221670,
+        "downloadCount": 2,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0-spdx.json",
-        "createdAt": "2026-11-27T14:29:21Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-spdx.json",
+        "createdAt": "2026-12-23T14:20:35Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-fluxcd-extension-6.2.0-spdx.json.sha256",
+        "name": "freelensapp-fluxcd-extension-6.3.0-spdx.json.sha256",
         "size": 111,
+        "downloadCount": 2,
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-spdx.json.sha256",
+        "createdAt": "2026-12-23T14:20:35Z",
+        "isTarGz": false,
+        "isTar": false
+      },
+      {
+        "name": "freelensapp-fluxcd-extension-6.3.0.tgz",
+        "size": 238007,
         "downloadCount": 3,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0-spdx.json.sha256",
-        "createdAt": "2026-11-27T14:29:21Z",
-        "isTarGz": false,
-        "isTar": false
-      },
-      {
-        "name": "freelensapp-fluxcd-extension-6.2.0.tgz",
-        "size": 229454,
-        "downloadCount": 52,
-        "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz",
-        "createdAt": "2026-11-27T14:29:21Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0.tgz",
+        "createdAt": "2026-12-23T14:20:35Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelensapp-fluxcd-extension-6.2.0.tgz.sha256",
+        "name": "freelensapp-fluxcd-extension-6.3.0.tgz.sha256",
         "size": 105,
-        "downloadCount": 18,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.2.0/freelensapp-fluxcd-extension-6.2.0.tgz.sha256",
-        "createdAt": "2026-11-27T14:29:21Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0.tgz.sha256",
+        "createdAt": "2026-12-23T14:20:35Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 17,
+  "totalReleases": 18,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-23T07:26:29.381Z"
+  "lastScanned": "2026-12-23T15:00:56.848Z"
 }
