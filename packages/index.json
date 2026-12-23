@@ -489,10 +489,10 @@
     "fullName": "mubarak-j/freelens-kyverno-extension",
     "description": "Freelens extension for Kyverno",
     "stars": 0,
-    "updatedAt": "2026-12-14T05:32:56Z",
-    "latestVersion": "0.1.0",
-    "hasReleases": false,
-    "hasTarFiles": false
+    "updatedAt": "2026-12-23T00:27:04Z",
+    "latestVersion": "v0.1.1",
+    "hasReleases": true,
+    "hasTarFiles": true
   },
   {
     "name": "freelens-service-map-extension",
