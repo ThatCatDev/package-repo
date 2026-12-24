@@ -150,7 +150,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.3.0-cdx.json",
           "size": 121993,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-cdx.json",
           "createdAt": "2026-12-23T14:20:35Z",
@@ -160,7 +160,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.3.0-cdx.json.sha256",
           "size": 110,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-cdx.json.sha256",
           "createdAt": "2026-12-23T14:20:35Z",
@@ -170,7 +170,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.3.0-spdx.json",
           "size": 221670,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-spdx.json",
           "createdAt": "2026-12-23T14:20:35Z",
@@ -180,7 +180,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.3.0-spdx.json.sha256",
           "size": 111,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-spdx.json.sha256",
           "createdAt": "2026-12-23T14:20:35Z",
@@ -190,7 +190,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.3.0.tgz",
           "size": 238007,
-          "downloadCount": 3,
+          "downloadCount": 5,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0.tgz",
           "createdAt": "2026-12-23T14:20:35Z",
@@ -200,7 +200,7 @@
         {
           "name": "freelensapp-fluxcd-extension-6.3.0.tgz.sha256",
           "size": 105,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0.tgz.sha256",
           "createdAt": "2026-12-23T14:20:35Z",
@@ -1085,7 +1085,7 @@
       "releaseName": "v6.3.0",
       "size": 238007,
       "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0.tgz",
-      "downloadCount": 3,
+      "downloadCount": 5,
       "type": "tar.gz",
       "createdAt": "2026-12-23T14:20:35Z"
     },
@@ -1277,7 +1277,7 @@
       {
         "name": "freelensapp-fluxcd-extension-6.3.0-cdx.json",
         "size": 121993,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/json",
         "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-cdx.json",
         "createdAt": "2026-12-23T14:20:35Z",
@@ -1287,7 +1287,7 @@
       {
         "name": "freelensapp-fluxcd-extension-6.3.0-cdx.json.sha256",
         "size": 110,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-cdx.json.sha256",
         "createdAt": "2026-12-23T14:20:35Z",
@@ -1297,7 +1297,7 @@
       {
         "name": "freelensapp-fluxcd-extension-6.3.0-spdx.json",
         "size": 221670,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/json",
         "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-spdx.json",
         "createdAt": "2026-12-23T14:20:35Z",
@@ -1307,7 +1307,7 @@
       {
         "name": "freelensapp-fluxcd-extension-6.3.0-spdx.json.sha256",
         "size": 111,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0-spdx.json.sha256",
         "createdAt": "2026-12-23T14:20:35Z",
@@ -1317,7 +1317,7 @@
       {
         "name": "freelensapp-fluxcd-extension-6.3.0.tgz",
         "size": 238007,
-        "downloadCount": 3,
+        "downloadCount": 5,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0.tgz",
         "createdAt": "2026-12-23T14:20:35Z",
@@ -1327,7 +1327,7 @@
       {
         "name": "freelensapp-fluxcd-extension-6.3.0.tgz.sha256",
         "size": 105,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v6.3.0/freelensapp-fluxcd-extension-6.3.0.tgz.sha256",
         "createdAt": "2026-12-23T14:20:35Z",
@@ -1338,5 +1338,5 @@
   },
   "totalReleases": 18,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-24T06:41:18.279Z"
+  "lastScanned": "2026-12-24T14:21:46.647Z"
 }
