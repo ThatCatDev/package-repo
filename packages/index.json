@@ -72,7 +72,7 @@
     "description": "Freelens extension for cert-manager",
     "stars": 2,
     "updatedAt": "2026-11-30T05:44:22Z",
-    "latestVersion": "v0.8.1",
+    "latestVersion": "v0.9.0",
     "hasReleases": true,
     "hasTarFiles": true
   },
@@ -490,7 +490,7 @@
     "description": "Freelens extension for Kyverno",
     "stars": 0,
     "updatedAt": "2026-12-23T00:27:04Z",
-    "latestVersion": "v0.1.2",
+    "latestVersion": "v0.2.0",
     "hasReleases": true,
     "hasTarFiles": true
   },
