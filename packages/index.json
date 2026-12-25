@@ -193,7 +193,7 @@
     "description": "Freelens extension for External Secrets Operator",
     "stars": 1,
     "updatedAt": "2026-11-14T11:36:34Z",
-    "latestVersion": "v2.3.2",
+    "latestVersion": "v2.4.0",
     "hasReleases": true,
     "hasTarFiles": true
   },
@@ -374,10 +374,10 @@
     "hasTarFiles": false
   },
   {
-    "name": "@mike-callahan/jobset-extension",
+    "name": "freelens-jobset-extension",
     "repoName": "freelens-jobset-extension",
     "fullName": "mike-callahan/freelens-jobset-extension",
-    "description": "Extension that adds information on sigs.k8s.io JobSets",
+    "description": "",
     "stars": 3,
     "updatedAt": "2026-02-27T07:31:08Z",
     "latestVersion": "v1.0.0",
@@ -616,13 +616,13 @@
     "hasTarFiles": true
   },
   {
-    "name": "@freelensapp/trivy-extension",
+    "name": "freelens-trivy-extension",
     "repoName": "freelens-trivy-extension",
     "fullName": "johnvox/freelens-trivy-extension",
-    "description": "Trivy Operator Freelens extension",
+    "description": "",
     "stars": 0,
     "updatedAt": "2026-10-19T20:46:50Z",
-    "latestVersion": "0.0.1-180",
+    "latestVersion": null,
     "hasReleases": false,
     "hasTarFiles": false
   },

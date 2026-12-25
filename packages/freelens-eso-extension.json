@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-11T21:00:06Z",
   "updatedAt": "2026-11-14T11:36:34Z",
-  "pushedAt": "2026-12-24T13:40:22Z",
+  "pushedAt": "2026-12-24T23:36:15Z",
   "defaultBranch": "main",
   "topics": [
     "external-secrets",
@@ -31,7 +31,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/eso-extension",
-    "version": "2.3.2",
+    "version": "2.4.1-0",
     "description": "Freelens extension for External Secrets Operator",
     "repository": {
       "type": "git",
@@ -45,7 +45,7 @@
     ],
     "engines": {
       "node": ">= 24.0.0",
-      "freelens": "^2.1.0"
+      "freelens": "^2.2.0"
     },
     "copyright": "© 2025-2026 Freelens Authors",
     "license": "MIT",
@@ -56,7 +56,7 @@
       "registry": "https://registry.npmjs.org/"
     },
     "scripts": {
-      "biome": "pnpm dlx @biomejs/biome@2.6.3",
+      "biome": "pnpm dlx @biomejs/biome@2.6.11",
       "biome:check": "pnpm biome check",
       "biome:fix": "pnpm biome check --fix",
       "biome:migrate": "pnpm biome migrate --write",
@@ -68,8 +68,8 @@
       "lint": "pnpm lint:check",
       "lint:check": "pnpm biome:check",
       "lint:fix": "pnpm biome:fix",
-      "knip": "pnpm dlx knip@6.41.0 --dependencies --files --no-gitignore --no-config-hints",
-      "knip:check": "pnpm \"/^knip:(development|production)\\$/\"",
+      "knip": "pnpm dlx knip@6.56.2 --dependencies --files --no-gitignore --no-config-hints",
+      "knip:check": "pnpm \"/^knip:(?!check\\$)/\"",
       "knip:development": "pnpm knip",
       "knip:production": "pnpm knip --production --strict",
       "test": "pnpm test:unit",
@@ -82,38 +82,38 @@
       "type:check:integration": "tsc -p integration",
       "type:check:environments": "tsc -p environment-tests/tsconfig.main.json && tsc -p environment-tests/tsconfig.renderer.json && tsc -p environment-tests",
       "build": "vite build && vite build --mode main",
-      "dev": "pnpm \"/^dev:(renderer|main)\\$/\"",
+      "dev": "pnpm \"/^dev:/\"",
       "dev:main": "vite build --watch --mode main",
       "dev:renderer": "vite build --watch --no-emptyOutDir",
       "bump-version": "pnpm version --no-commit-hooks --no-git-checks --no-git-tag-version",
       "pack:dev": "pnpm bump-version prerelease && pnpm build && pnpm clean:tgz && pnpm pack && pnpm dlx shx@0.4.0 ls \"$PWD/*.tgz\"",
       "clean": "pnpm clean:dist",
       "clean:dist": "pnpm dlx shx@0.4.0 rm -rf dist",
-      "clean:dts": "pnpm dlx shx@0.4.0 rm -f \"src/**/*.d.scss.ts\"",
+      "clean:dts": "pnpm dlx shx@0.4.0 rm -f \"src/**/*.d.css.ts\" \"src/**/*.d.scss.ts\"",
       "clean:node_modules": "pnpm dlx shx@0.4.0 rm -rf node_modules",
       "clean:tgz": "pnpm dlx shx@0.4.0 rm -f \"*.tgz\"",
-      "clean:all": "pnpm \"/^clean:(dist|dts|node_modules|tgz)\\$/\""
+      "clean:all": "pnpm \"/^clean:(?!all\\$)/\""
     },
     "devDependencies": {
-      "@freelensapp/extensions": "2.0.0",
+      "@freelensapp/extensions": "2.2.0",
       "@testing-library/dom": "10.4.2",
       "@testing-library/react": "16.3.3",
-      "@types/node": "24.19.2",
-      "@types/react": "19.3.0",
+      "@types/node": "24.19.5",
+      "@types/react": "19.3.4",
       "@types/react-dom": "19.3.0",
-      "@vitejs/plugin-react": "6.1.2",
-      "electron": "44.10.0",
+      "@vitejs/plugin-react": "6.3.1",
+      "electron": "44.13.3",
       "esbuild": "0.28.2",
-      "jsdom": "30.1.3",
-      "mobx": "7.0.6",
-      "mobx-react": "10.0.2",
-      "playwright": "1.64.1",
+      "jsdom": "31.3.0",
+      "mobx": "7.1.8",
+      "mobx-react": "10.0.4",
+      "playwright": "1.66.0",
       "react": "19.3.1",
       "react-dom": "19.3.1",
-      "sass-embedded": "1.105.2",
+      "sass-embedded": "1.109.0",
       "typescript": "7.0.2",
-      "vite": "8.3.5",
-      "vitest": "5.0.5"
+      "vite": "8.4.4",
+      "vitest": "5.1.2"
     },
     "keywords": [
       "extension",
@@ -124,9 +124,85 @@
       "external-secrets",
       "eso"
     ],
-    "packageManager": "pnpm@12.15.0+sha512.b3951d6d6ff4a9f13dc7cf56cd28d2b8eb37dbcc9c68e52e1e1191873ea9f82a017287ab50baadc5ccc494f036c67c0e47eb13608c2fa36f47711b61ea128e61"
+    "packageManager": "pnpm@12.30.1"
   },
   "releases": [
+    {
+      "id": 496715360,
+      "tagName": "v2.4.0",
+      "name": "v2.4.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-24T23:24:06Z",
+      "publishedAt": "2026-12-24T23:25:01Z",
+      "body": "The release for Freelens 2.2. The details show the store once, as a link, and the status in the same colors as the lists.\n\n## Requirements\n\n- Freelens 2.2.0 or a later 2.x. On Freelens 2.0 and 2.1 stay on [2.3.2](https://github.com/freelensapp/freelens-eso-extension/releases/tag/v2.3.2).\n- The External Secrets Operator 0.5 or later; PushSecret needs 0.7. The extension follows ESO 2.15.\n\n## Install or upgrade\n\nOn the Extensions page of Freelens, enter `@freelensapp/eso-extension` and press Install.\n\n## Changed\n\n- **The store once in the details.** The details of an ExternalSecret and a ClusterExternalSecret showed the store at the top, and again below as Secret Store Ref. Now there is one item, Store, with a link to the store where it can be opened. (in #19)\n- **Status and Ready as badges.** In the details of every kind that has them they show in the color of the condition, as in the lists, not as plain text. (in #19)\n- **Last Sync as the time since the sync** in the details of an ExternalSecret and a PushSecret, as in the lists, not the ISO date. (in #19)\n- **Errors in a view** are now caught by Freelens 2.2, which shows its own error view in place of the page or the panel that failed. (in #18)\n\n## Known limit\n\n- An ExternalSecret whose target is another resource than a Secret (`spec.target.manifest`) shows a link to a Secret that does not exist. This and the other gaps to the API of ESO are listed in #20.\n\n## Maintenance\n\n- The release has a CycloneDX SBOM next to the SPDX one, and a build provenance attestation for its files, which `gh attestation verify <file> --repo freelensapp/freelens-eso-extension` checks. (in #11)\n- The integration tests run against Freelens 2.2.0. (in #18)\n- The README has new screenshots, in a light and a dark theme, and says which ESO release has which kind. (in #21)\n- Dependency updates. (in #10, #12, #13)\n\n**Full Changelog**: https://github.com/freelensapp/freelens-eso-extension/compare/v2.3.2...v2.4.0\n\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-eso-extension-2.4.0-cdx.json",
+          "size": 121849,
+          "downloadCount": 2,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0-cdx.json",
+          "createdAt": "2026-12-24T23:25:01Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-eso-extension-2.4.0-cdx.json.sha256",
+          "size": 107,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0-cdx.json.sha256",
+          "createdAt": "2026-12-24T23:25:00Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-eso-extension-2.4.0-spdx.json",
+          "size": 221670,
+          "downloadCount": 2,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0-spdx.json",
+          "createdAt": "2026-12-24T23:25:00Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-eso-extension-2.4.0-spdx.json.sha256",
+          "size": 108,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0-spdx.json.sha256",
+          "createdAt": "2026-12-24T23:25:00Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-eso-extension-2.4.0.tgz",
+          "size": 42586,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0.tgz",
+          "createdAt": "2026-12-24T23:25:00Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-eso-extension-2.4.0.tgz.sha256",
+          "size": 102,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0.tgz.sha256",
+          "createdAt": "2026-12-24T23:25:00Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
     {
       "id": 462335116,
       "tagName": "v2.3.2",
@@ -298,6 +374,13 @@
   ],
   "tags": [
     {
+      "name": "v2.4.0",
+      "commitSha": "3910de01aaafa21bdf49eb7e8be39ecdce51ded8",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-eso-extension/commits/3910de01aaafa21bdf49eb7e8be39ecdce51ded8",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-eso-extension/zipball/refs/tags/v2.4.0",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-eso-extension/tarball/refs/tags/v2.4.0"
+    },
+    {
       "name": "v2.3.2",
       "commitSha": "96adb532b00e3a42a6a0dc42cc18ca21a9463842",
       "commitUrl": "https://api.github.com/repos/freelensapp/freelens-eso-extension/commits/96adb532b00e3a42a6a0dc42cc18ca21a9463842",
@@ -321,6 +404,13 @@
   ],
   "versionHistory": [
     {
+      "version": "v2.4.0",
+      "name": "v2.4.0",
+      "publishedAt": "2026-12-24T23:25:01Z",
+      "isPrerelease": false,
+      "notes": "The release for Freelens 2.2. The details show the store once, as a link, and the status in the same colors as the lists.\n\n## Requirements\n\n- Freelens 2.2.0 or a later 2.x. On Freelens 2.0 and 2.1 stay on [2.3.2](https://github.com/freelensapp/freelens-eso-extension/releases/tag/v2.3.2).\n- The External Secrets Operator 0.5 or later; PushSecret needs 0.7. The extension follows ESO 2.15.\n\n## Install or upgrade\n\nOn the Extensions page of Freelens, enter `@freelensapp/eso-extension` and press Install.\n\n## Changed\n\n- **The store once in the details.** The details of an ExternalSecret and a ClusterExternalSecret showed the store at the top, and again below as Secret Store Ref. Now there is one item, Store, with a link to the store where it can be opened. (in #19)\n- **Status and Ready as badges.** In the details of every kind that has them they show in the color of the condition, as in the lists, not as plain text. (in #19)\n- **Last Sync as the time since the sync** in the details of an ExternalSecret and a PushSecret, as in the lists, not the ISO date. (in #19)\n- **Errors in a view** are now caught by Freelens 2.2, which shows its own error view in place of the page or the panel that failed. (in #18)\n\n## Known limit\n\n- An ExternalSecret whose target is another resource than a Secret (`spec.target.manifest`) shows a link to a Secret that does not exist. This and the other gaps to the API of ESO are listed in #20.\n\n## Maintenance\n\n- The release has a CycloneDX SBOM next to the SPDX one, and a build provenance attestation for its files, which `gh attestation verify <file> --repo freelensapp/freelens-eso-extension` checks. (in #11)\n- The integration tests run against Freelens 2.2.0. (in #18)\n- The README has new screenshots, in a light and a dark theme, and says which ESO release has which kind. (in #21)\n- Dependency updates. (in #10, #12, #13)\n\n**Full Changelog**: https://github.com/freelensapp/freelens-eso-extension/compare/v2.3.2...v2.4.0\n\n"
+    },
+    {
       "version": "v2.3.2",
       "name": "v2.3.2",
       "publishedAt": "2026-11-29T12:31:34Z",
@@ -343,6 +433,16 @@
     }
   ],
   "tarFiles": [
+    {
+      "filename": "freelensapp-eso-extension-2.4.0.tgz",
+      "releaseTag": "v2.4.0",
+      "releaseName": "v2.4.0",
+      "size": 42586,
+      "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0.tgz",
+      "downloadCount": 2,
+      "type": "tar.gz",
+      "createdAt": "2026-12-24T23:25:00Z"
+    },
     {
       "filename": "freelensapp-eso-extension-2.3.2.tgz",
       "releaseTag": "v2.3.2",
@@ -375,62 +475,82 @@
     }
   ],
   "latestRelease": {
-    "id": 462335116,
-    "tagName": "v2.3.2",
-    "name": "v2.3.2",
+    "id": 496715360,
+    "tagName": "v2.4.0",
+    "name": "v2.4.0",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-11-29T12:30:38Z",
-    "publishedAt": "2026-11-29T12:31:34Z",
-    "body": "## Changes\n\n- The External Secrets icon in the cluster sidebar keeps its outline. Freelens fills every shape of an inline SVG icon, so the robot of the icon showed as a filled silhouette, without its password field. (#7)\n",
+    "createdAt": "2026-12-24T23:24:06Z",
+    "publishedAt": "2026-12-24T23:25:01Z",
+    "body": "The release for Freelens 2.2. The details show the store once, as a link, and the status in the same colors as the lists.\n\n## Requirements\n\n- Freelens 2.2.0 or a later 2.x. On Freelens 2.0 and 2.1 stay on [2.3.2](https://github.com/freelensapp/freelens-eso-extension/releases/tag/v2.3.2).\n- The External Secrets Operator 0.5 or later; PushSecret needs 0.7. The extension follows ESO 2.15.\n\n## Install or upgrade\n\nOn the Extensions page of Freelens, enter `@freelensapp/eso-extension` and press Install.\n\n## Changed\n\n- **The store once in the details.** The details of an ExternalSecret and a ClusterExternalSecret showed the store at the top, and again below as Secret Store Ref. Now there is one item, Store, with a link to the store where it can be opened. (in #19)\n- **Status and Ready as badges.** In the details of every kind that has them they show in the color of the condition, as in the lists, not as plain text. (in #19)\n- **Last Sync as the time since the sync** in the details of an ExternalSecret and a PushSecret, as in the lists, not the ISO date. (in #19)\n- **Errors in a view** are now caught by Freelens 2.2, which shows its own error view in place of the page or the panel that failed. (in #18)\n\n## Known limit\n\n- An ExternalSecret whose target is another resource than a Secret (`spec.target.manifest`) shows a link to a Secret that does not exist. This and the other gaps to the API of ESO are listed in #20.\n\n## Maintenance\n\n- The release has a CycloneDX SBOM next to the SPDX one, and a build provenance attestation for its files, which `gh attestation verify <file> --repo freelensapp/freelens-eso-extension` checks. (in #11)\n- The integration tests run against Freelens 2.2.0. (in #18)\n- The README has new screenshots, in a light and a dark theme, and says which ESO release has which kind. (in #21)\n- Dependency updates. (in #10, #12, #13)\n\n**Full Changelog**: https://github.com/freelensapp/freelens-eso-extension/compare/v2.3.2...v2.4.0\n\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelensapp-eso-extension-2.3.2-spdx.json",
-        "size": 190168,
-        "downloadCount": 1,
+        "name": "freelensapp-eso-extension-2.4.0-cdx.json",
+        "size": 121849,
+        "downloadCount": 2,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2-spdx.json",
-        "createdAt": "2026-11-29T12:31:34Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0-cdx.json",
+        "createdAt": "2026-12-24T23:25:01Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-eso-extension-2.3.2-spdx.json.sha256",
+        "name": "freelensapp-eso-extension-2.4.0-cdx.json.sha256",
+        "size": 107,
+        "downloadCount": 2,
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0-cdx.json.sha256",
+        "createdAt": "2026-12-24T23:25:00Z",
+        "isTarGz": false,
+        "isTar": false
+      },
+      {
+        "name": "freelensapp-eso-extension-2.4.0-spdx.json",
+        "size": 221670,
+        "downloadCount": 2,
+        "contentType": "application/json",
+        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0-spdx.json",
+        "createdAt": "2026-12-24T23:25:00Z",
+        "isTarGz": false,
+        "isTar": false
+      },
+      {
+        "name": "freelensapp-eso-extension-2.4.0-spdx.json.sha256",
         "size": 108,
         "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2-spdx.json.sha256",
-        "createdAt": "2026-11-29T12:31:34Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0-spdx.json.sha256",
+        "createdAt": "2026-12-24T23:25:00Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-eso-extension-2.3.2.tgz",
-        "size": 44138,
-        "downloadCount": 32,
+        "name": "freelensapp-eso-extension-2.4.0.tgz",
+        "size": 42586,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2.tgz",
-        "createdAt": "2026-11-29T12:31:34Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0.tgz",
+        "createdAt": "2026-12-24T23:25:00Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelensapp-eso-extension-2.3.2.tgz.sha256",
+        "name": "freelensapp-eso-extension-2.4.0.tgz.sha256",
         "size": 102,
-        "downloadCount": 5,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.3.2/freelensapp-eso-extension-2.3.2.tgz.sha256",
-        "createdAt": "2026-11-29T12:31:34Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0.tgz.sha256",
+        "createdAt": "2026-12-24T23:25:00Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 3,
+  "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-24T20:02:50.150Z"
+  "lastScanned": "2026-12-25T00:02:19.927Z"
 }
