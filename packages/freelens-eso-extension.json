@@ -184,7 +184,7 @@
         {
           "name": "freelensapp-eso-extension-2.4.0.tgz",
           "size": 42586,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0.tgz",
           "createdAt": "2026-12-24T23:25:00Z",
@@ -439,7 +439,7 @@
       "releaseName": "v2.4.0",
       "size": 42586,
       "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0.tgz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "type": "tar.gz",
       "createdAt": "2026-12-24T23:25:00Z"
     },
@@ -531,7 +531,7 @@
       {
         "name": "freelensapp-eso-extension-2.4.0.tgz",
         "size": 42586,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-eso-extension/releases/download/v2.4.0/freelensapp-eso-extension-2.4.0.tgz",
         "createdAt": "2026-12-24T23:25:00Z",
@@ -552,5 +552,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-25T05:35:49.314Z"
+  "lastScanned": "2026-12-25T12:33:49.640Z"
 }

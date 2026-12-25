@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-05-06T08:04:54Z",
   "updatedAt": "2026-12-13T02:56:51Z",
-  "pushedAt": "2026-12-25T03:51:05Z",
+  "pushedAt": "2026-12-25T12:30:29Z",
   "defaultBranch": "main",
   "topics": [
     "ai",
@@ -114,11 +114,11 @@
       "@types/react-dom": "19.3.0",
       "@vitejs/plugin-react": "6.3.1",
       "ai": "^7.1.20",
+      "diff": "^9.0.0",
       "electron": "44.13.3",
       "esbuild": "0.28.2",
       "jsdom": "31.3.0",
       "loglevel": "^1.9.2",
-      "lucide-react": "^1.63.0",
       "mobx": "7.1.8",
       "mobx-react": "10.0.4",
       "monaco-editor": "0.58.0",
@@ -752,5 +752,5 @@
   },
   "totalReleases": 9,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-25T05:35:06.481Z"
+  "lastScanned": "2026-12-25T12:32:58.101Z"
 }
