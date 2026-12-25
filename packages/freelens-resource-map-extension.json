@@ -5,11 +5,11 @@
   "description": "Freelens extension to visualize Kubernetes resources and their relations",
   "homepage": "https://freelens.app/",
   "stars": 14,
-  "forks": 1,
+  "forks": 2,
   "language": "TypeScript",
   "createdAt": "2025-04-23T16:59:51Z",
   "updatedAt": "2026-12-17T07:48:43Z",
-  "pushedAt": "2026-12-25T11:26:41Z",
+  "pushedAt": "2026-12-25T13:31:07Z",
   "defaultBranch": "main",
   "topics": [
     "force-graph",
@@ -439,5 +439,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-25T12:33:04.165Z"
+  "lastScanned": "2026-12-25T18:56:34.497Z"
 }
