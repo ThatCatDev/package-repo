@@ -143,7 +143,7 @@
         {
           "name": "freelensapp-vals-extension-1.2.0-cdx.json",
           "size": 121897,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0-cdx.json",
           "createdAt": "2026-12-23T18:11:14Z",
@@ -153,7 +153,7 @@
         {
           "name": "freelensapp-vals-extension-1.2.0-cdx.json.sha256",
           "size": 108,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0-cdx.json.sha256",
           "createdAt": "2026-12-23T18:11:14Z",
@@ -163,7 +163,7 @@
         {
           "name": "freelensapp-vals-extension-1.2.0-spdx.json",
           "size": 221670,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0-spdx.json",
           "createdAt": "2026-12-23T18:11:14Z",
@@ -173,7 +173,7 @@
         {
           "name": "freelensapp-vals-extension-1.2.0-spdx.json.sha256",
           "size": 109,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0-spdx.json.sha256",
           "createdAt": "2026-12-23T18:11:14Z",
@@ -183,7 +183,7 @@
         {
           "name": "freelensapp-vals-extension-1.2.0.tgz",
           "size": 32342,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0.tgz",
           "createdAt": "2026-12-23T18:11:14Z",
@@ -193,7 +193,7 @@
         {
           "name": "freelensapp-vals-extension-1.2.0.tgz.sha256",
           "size": 103,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0.tgz.sha256",
           "createdAt": "2026-12-23T18:11:14Z",
@@ -458,7 +458,7 @@
       "releaseName": "v1.2.0",
       "size": 32342,
       "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0.tgz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "type": "tar.gz",
       "createdAt": "2026-12-23T18:11:14Z"
     },
@@ -510,7 +510,7 @@
       {
         "name": "freelensapp-vals-extension-1.2.0-cdx.json",
         "size": 121897,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/json",
         "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0-cdx.json",
         "createdAt": "2026-12-23T18:11:14Z",
@@ -520,7 +520,7 @@
       {
         "name": "freelensapp-vals-extension-1.2.0-cdx.json.sha256",
         "size": 108,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0-cdx.json.sha256",
         "createdAt": "2026-12-23T18:11:14Z",
@@ -530,7 +530,7 @@
       {
         "name": "freelensapp-vals-extension-1.2.0-spdx.json",
         "size": 221670,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/json",
         "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0-spdx.json",
         "createdAt": "2026-12-23T18:11:14Z",
@@ -540,7 +540,7 @@
       {
         "name": "freelensapp-vals-extension-1.2.0-spdx.json.sha256",
         "size": 109,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0-spdx.json.sha256",
         "createdAt": "2026-12-23T18:11:14Z",
@@ -550,7 +550,7 @@
       {
         "name": "freelensapp-vals-extension-1.2.0.tgz",
         "size": 32342,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0.tgz",
         "createdAt": "2026-12-23T18:11:14Z",
@@ -560,7 +560,7 @@
       {
         "name": "freelensapp-vals-extension-1.2.0.tgz.sha256",
         "size": 103,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-vals-extension/releases/download/v1.2.0/freelensapp-vals-extension-1.2.0.tgz.sha256",
         "createdAt": "2026-12-23T18:11:14Z",
@@ -571,5 +571,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-25T00:01:54.162Z"
+  "lastScanned": "2026-12-25T05:35:34.580Z"
 }

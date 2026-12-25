@@ -374,10 +374,10 @@
     "hasTarFiles": false
   },
   {
-    "name": "freelens-jobset-extension",
+    "name": "@mike-callahan/jobset-extension",
     "repoName": "freelens-jobset-extension",
     "fullName": "mike-callahan/freelens-jobset-extension",
-    "description": "",
+    "description": "Extension that adds information on sigs.k8s.io JobSets",
     "stars": 3,
     "updatedAt": "2026-02-27T07:31:08Z",
     "latestVersion": "v1.0.0",
@@ -616,13 +616,13 @@
     "hasTarFiles": true
   },
   {
-    "name": "freelens-trivy-extension",
+    "name": "@freelensapp/trivy-extension",
     "repoName": "freelens-trivy-extension",
     "fullName": "johnvox/freelens-trivy-extension",
-    "description": "",
+    "description": "Trivy Operator Freelens extension",
     "stars": 0,
     "updatedAt": "2026-10-19T20:46:50Z",
-    "latestVersion": null,
+    "latestVersion": "0.0.1-180",
     "hasReleases": false,
     "hasTarFiles": false
   },
