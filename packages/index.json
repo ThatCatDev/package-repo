@@ -55,18 +55,18 @@
     "hasTarFiles": true
   },
   {
-    "name": "@freelensapp/capi-extension",
+    "name": "freelens-capi-extension",
     "repoName": "freelens-capi-extension",
     "fullName": "freelensapp/freelens-capi-extension",
     "description": "Freelens extension for Cluster API",
     "stars": 1,
     "updatedAt": "2026-11-21T23:11:37Z",
-    "latestVersion": "1.0.0-0",
+    "latestVersion": null,
     "hasReleases": false,
     "hasTarFiles": false
   },
   {
-    "name": "@freelensapp/cert-manager-extension",
+    "name": "freelens-cert-manager-extension",
     "repoName": "freelens-cert-manager-extension",
     "fullName": "freelensapp/freelens-cert-manager-extension",
     "description": "Freelens extension for cert-manager",
@@ -80,7 +80,7 @@
     "name": "freelens-cilium-extension",
     "repoName": "freelens-cilium-extension",
     "fullName": "GeindreauQ/freelens-cilium-extension",
-    "description": "Freelens extension for Cilium: network policies explained and drawn, denied traffic from Hubble with an allow generator, LB IPAM and L2 announcements, runtime state and a policy builder",
+    "description": "",
     "stars": 0,
     "updatedAt": "2026-12-10T18:56:55Z",
     "latestVersion": "v0.3.0",
@@ -99,7 +99,7 @@
     "hasTarFiles": false
   },
   {
-    "name": "@freelensapp/cnpg-extension",
+    "name": "freelens-cnpg-extension",
     "repoName": "freelens-cnpg-extension",
     "fullName": "freelensapp/freelens-cnpg-extension",
     "description": "Freelens extension for CloudNativePG",
@@ -154,21 +154,21 @@
     "hasTarFiles": false
   },
   {
-    "name": "@omarluq/freelens-duplicate-extension",
+    "name": "freelens-duplicate-extension",
     "repoName": "freelens-duplicate-extension",
     "fullName": "omarluq/freelens-duplicate-extension",
-    "description": "Create duplicate debug pods from freelens",
+    "description": "🗐 Create duplicate k8s resources from freelens",
     "stars": 6,
     "updatedAt": "2026-10-27T14:32:31Z",
-    "latestVersion": "1.0.0",
+    "latestVersion": null,
     "hasReleases": false,
     "hasTarFiles": false
   },
   {
-    "name": "@maltazar/freelens-envoy-gateway-extension",
+    "name": "freelens-envoy-extension",
     "repoName": "freelens-envoy-extension",
     "fullName": "Maltazar/freelens-envoy-extension",
-    "description": "Envoy Gateway policies, proxies and attachment visibility for Freelens 2",
+    "description": "",
     "stars": 0,
     "updatedAt": "2026-11-06T15:19:39Z",
     "latestVersion": "v0.1.2",
@@ -198,7 +198,7 @@
     "hasTarFiles": true
   },
   {
-    "name": "@freelensapp/example-extension",
+    "name": "freelens-example-extension",
     "repoName": "freelens-example-extension",
     "fullName": "freelensapp/freelens-example-extension",
     "description": "Example of a Freelens extension",
@@ -248,7 +248,7 @@
     "description": "The method for building a Freelens extension with an AI coding agent",
     "stars": 1,
     "updatedAt": "2026-11-21T22:56:31Z",
-    "latestVersion": "v0.1.9",
+    "latestVersion": "v0.1.10",
     "hasReleases": true,
     "hasTarFiles": false
   },
@@ -286,10 +286,10 @@
     "hasTarFiles": false
   },
   {
-    "name": "@freelensapp/fluxcd-extension",
+    "name": "freelens-fluxcd-extension",
     "repoName": "freelens-fluxcd-extension",
     "fullName": "freelensapp/freelens-fluxcd-extension",
-    "description": "Freelens extension for FluxCD",
+    "description": "Freelens FluxCD extension",
     "stars": 128,
     "updatedAt": "2026-12-21T17:18:10Z",
     "latestVersion": "v6.3.0",
@@ -374,10 +374,10 @@
     "hasTarFiles": false
   },
   {
-    "name": "@mike-callahan/jobset-extension",
+    "name": "freelens-jobset-extension",
     "repoName": "freelens-jobset-extension",
     "fullName": "mike-callahan/freelens-jobset-extension",
-    "description": "Extension that adds information on sigs.k8s.io JobSets",
+    "description": "",
     "stars": 3,
     "updatedAt": "2026-02-27T07:31:08Z",
     "latestVersion": "v1.0.0",
@@ -388,7 +388,7 @@
     "name": "freelens-k8sfoams-extension",
     "repoName": "freelens-k8sfoams-extension",
     "fullName": "adrianhaj/freelens-k8sfoams-extension",
-    "description": "Kubernetes resource requests per node and pod, with scheduling simulators, for Freelens",
+    "description": "Freelens extension that shows the requested CPU and memory of each node and pod, and simulates drains and node removal. A TypeScript port of k8sfoams.",
     "stars": 4,
     "updatedAt": "2026-12-22T09:40:49Z",
     "latestVersion": "v0.1.2",
@@ -418,10 +418,10 @@
     "hasTarFiles": true
   },
   {
-    "name": "@freelensapp/kargo-extension",
+    "name": "freelens-kargo-extension",
     "repoName": "freelens-kargo-extension",
     "fullName": "jhajali/freelens-kargo-extension",
-    "description": "Freelens extension for Kargo",
+    "description": "",
     "stars": 0,
     "updatedAt": "2026-11-09T11:39:19Z",
     "latestVersion": "v0.1.0",
@@ -451,10 +451,10 @@
     "hasTarFiles": true
   },
   {
-    "name": "@freelensapp/kubeblocks-extension",
+    "name": "freelens-kubeblocks-extension",
     "repoName": "freelens-kubeblocks-extension",
     "fullName": "jhajali/freelens-kubeblocks-extension",
-    "description": "Freelens extension for KubeBlocks",
+    "description": "",
     "stars": 0,
     "updatedAt": "2026-11-09T11:39:24Z",
     "latestVersion": "v0.1.2",
@@ -473,7 +473,7 @@
     "hasTarFiles": true
   },
   {
-    "name": "@freelensapp/kubeswift-extension",
+    "name": "freelens-kubeswift-extension",
     "repoName": "freelens-kubeswift-extension",
     "fullName": "freelensapp/freelens-kubeswift-extension",
     "description": "Freelens extension for KubeSwift",
@@ -528,10 +528,10 @@
     "hasTarFiles": false
   },
   {
-    "name": "@gastivo/freelens-pod-security-extension",
+    "name": "freelens-pod-security-extension",
     "repoName": "freelens-pod-security-extension",
     "fullName": "gastivo/freelens-pod-security-extension",
-    "description": "Freelens extension that shows whether a Pod meets common security best practices",
+    "description": "Freelens extension: shows whether a Pod meets common security best practices and whether its namespace enforces Pod Security Admission. Honors Radar's ignore-checks annotation.",
     "stars": 3,
     "updatedAt": "2026-12-25T12:11:54Z",
     "latestVersion": "v0.3.0",
@@ -539,21 +539,21 @@
     "hasTarFiles": true
   },
   {
-    "name": "@mryoda/freelens-product-navigation-extension",
+    "name": "freelens-product-navigation-extension",
     "repoName": "freelens-product-navigation-extension",
     "fullName": "MrYoda/freelens-product-navigation-extension",
-    "description": "Product-oriented navigation for Freelens",
+    "description": "Product-centric navigation extension",
     "stars": 0,
     "updatedAt": "2026-10-13T18:02:48Z",
-    "latestVersion": "0.3.4",
+    "latestVersion": null,
     "hasReleases": false,
     "hasTarFiles": false
   },
   {
-    "name": "@tal-naeh/freelens-rabbitmq-extension",
+    "name": "freelens-rabbitmq-extension",
     "repoName": "freelens-rabbitmq-extension",
     "fullName": "Tal-Naeh/freelens-rabbitmq-extension",
-    "description": "Freelens extension for RabbitMQ — cluster-native queue, exchange, connection and message inspection",
+    "description": "Freelens extension for RabbitMQ: k8s-native discovery, port-forwarded Management API, read-only-by-default queue/exchange/connection/message inspection",
     "stars": 1,
     "updatedAt": "2026-10-21T14:13:16Z",
     "latestVersion": "v0.2.2",
@@ -583,10 +583,10 @@
     "hasTarFiles": true
   },
   {
-    "name": "freelens-stats-extension",
+    "name": "freelens-sre-stats-extension",
     "repoName": "freelens-sre-stats-extension",
     "fullName": "YoranSys/freelens-sre-stats-extension",
-    "description": "SRE investigation stats for Freelens clusters",
+    "description": "",
     "stars": 0,
     "updatedAt": "2026-08-01T08:59:10Z",
     "latestVersion": "v0.1.1",
@@ -616,18 +616,18 @@
     "hasTarFiles": true
   },
   {
-    "name": "@freelensapp/trivy-extension",
+    "name": "freelens-trivy-extension",
     "repoName": "freelens-trivy-extension",
     "fullName": "johnvox/freelens-trivy-extension",
-    "description": "Trivy Operator Freelens extension",
+    "description": "",
     "stars": 0,
     "updatedAt": "2026-10-19T20:46:50Z",
-    "latestVersion": "0.0.1-180",
+    "latestVersion": null,
     "hasReleases": false,
     "hasTarFiles": false
   },
   {
-    "name": "@hellboyhha/freelens-trivy-operator-extension",
+    "name": "freelens-trivy-operator-extension",
     "repoName": "freelens-trivy-operator-extension",
     "fullName": "hellboyhha/freelens-trivy-operator-extension",
     "description": "Freelens extension for Trivy Operator: vulnerability, config audit, exposed secret, RBAC, SBOM and compliance reports",
@@ -638,7 +638,7 @@
     "hasTarFiles": true
   },
   {
-    "name": "@freelensapp/vals-extension",
+    "name": "freelens-vals-extension",
     "repoName": "freelens-vals-extension",
     "fullName": "freelensapp/freelens-vals-extension",
     "description": "Freelens extension for vals-operator",

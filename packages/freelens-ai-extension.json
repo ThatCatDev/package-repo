@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-05-06T08:04:54Z",
   "updatedAt": "2026-12-13T02:56:51Z",
-  "pushedAt": "2026-12-25T14:21:44Z",
+  "pushedAt": "2026-12-25T23:09:41Z",
   "defaultBranch": "main",
   "topics": [
     "ai",
@@ -101,6 +101,8 @@
       "clean:all": "pnpm \"/^clean:(?!all\\$)/\""
     },
     "devDependencies": {
+      "@ai-sdk/anthropic": "^4.0.128",
+      "@ai-sdk/google": "^4.0.149",
       "@ai-sdk/mcp": "^2.0.122",
       "@ai-sdk/openai": "^4.0.144",
       "@ai-sdk/openai-compatible": "^3.0.112",
@@ -752,5 +754,5 @@
   },
   "totalReleases": 9,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-25T18:56:29.458Z"
+  "lastScanned": "2026-12-25T23:15:32.535Z"
 }
