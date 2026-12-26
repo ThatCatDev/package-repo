@@ -468,7 +468,7 @@
     "description": "Read-only Ray job, worker and scheduling diagnostics for Freelens",
     "stars": 1,
     "updatedAt": "2026-12-13T13:22:43Z",
-    "latestVersion": "v0.1.0",
+    "latestVersion": "v0.1.1",
     "hasReleases": true,
     "hasTarFiles": true
   },
