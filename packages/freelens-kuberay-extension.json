@@ -80,7 +80,7 @@
         {
           "name": "freelens-kuberay-extension-0.1.0.tgz",
           "size": 58438,
-          "downloadCount": 4,
+          "downloadCount": 7,
           "contentType": "application/x-gtar",
           "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.0/freelens-kuberay-extension-0.1.0.tgz",
           "createdAt": "2026-12-11T15:23:56Z",
@@ -90,7 +90,7 @@
         {
           "name": "freelens-kuberay-extension-0.1.0.tgz.sha256",
           "size": 103,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.0/freelens-kuberay-extension-0.1.0.tgz.sha256",
           "createdAt": "2026-12-11T15:23:56Z",
@@ -125,7 +125,7 @@
       "releaseName": "KubeRay for Freelens v0.1.0",
       "size": 58438,
       "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.0/freelens-kuberay-extension-0.1.0.tgz",
-      "downloadCount": 4,
+      "downloadCount": 7,
       "type": "tar.gz",
       "createdAt": "2026-12-11T15:23:56Z"
     }
@@ -147,7 +147,7 @@
       {
         "name": "freelens-kuberay-extension-0.1.0.tgz",
         "size": 58438,
-        "downloadCount": 4,
+        "downloadCount": 7,
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.0/freelens-kuberay-extension-0.1.0.tgz",
         "createdAt": "2026-12-11T15:23:56Z",
@@ -157,7 +157,7 @@
       {
         "name": "freelens-kuberay-extension-0.1.0.tgz.sha256",
         "size": 103,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.0/freelens-kuberay-extension-0.1.0.tgz.sha256",
         "createdAt": "2026-12-11T15:23:56Z",
@@ -168,5 +168,5 @@
   },
   "totalReleases": 1,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-25T23:16:06.258Z"
+  "lastScanned": "2026-12-26T03:04:16.525Z"
 }

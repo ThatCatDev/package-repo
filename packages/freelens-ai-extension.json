@@ -8,16 +8,20 @@
   "forks": 9,
   "language": "TypeScript",
   "createdAt": "2025-05-06T08:04:54Z",
-  "updatedAt": "2026-12-13T02:56:51Z",
-  "pushedAt": "2026-12-25T23:09:41Z",
+  "updatedAt": "2026-12-25T23:59:06Z",
+  "pushedAt": "2026-12-26T00:29:02Z",
   "defaultBranch": "main",
   "topics": [
     "ai",
+    "anthropic",
     "freelens",
+    "gemini",
     "genai",
     "genai-chatbot",
     "kubernetes",
+    "litellm",
     "llm",
+    "mcp",
     "ollama",
     "openai"
   ],
@@ -754,5 +758,5 @@
   },
   "totalReleases": 9,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-25T23:15:32.535Z"
+  "lastScanned": "2026-12-26T03:03:45.200Z"
 }

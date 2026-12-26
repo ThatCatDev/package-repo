@@ -1,8 +1,8 @@
 {
-  "name": "freelens-pod-security-extension",
+  "name": "@gastivo/freelens-pod-security-extension",
   "repoName": "freelens-pod-security-extension",
   "fullName": "gastivo/freelens-pod-security-extension",
-  "description": "Freelens extension: shows whether a Pod meets common security best practices and whether its namespace enforces Pod Security Admission. Honors Radar's ignore-checks annotation.",
+  "description": "Freelens extension that shows whether a Pod meets common security best practices",
   "homepage": "https://github.com/gastivo/freelens-pod-security-extension",
   "stars": 3,
   "forks": 0,
@@ -29,7 +29,93 @@
     "cloneUrl": "https://github.com/gastivo/freelens-pod-security-extension.git",
     "sshUrl": "git@github.com:gastivo/freelens-pod-security-extension.git"
   },
-  "packageJson": null,
+  "packageJson": {
+    "name": "@gastivo/freelens-pod-security-extension",
+    "version": "0.3.0",
+    "description": "Freelens extension that shows whether a Pod meets common security best practices",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/gastivo/freelens-pod-security-extension.git"
+    },
+    "main": "dist/main.js",
+    "renderer": "dist/renderer.js",
+    "files": [
+      "dist/**/*"
+    ],
+    "engines": {
+      "node": ">= 24.0.0",
+      "freelens": "^2.0.0"
+    },
+    "copyright": "© 2026 Gastivo contributors",
+    "license": "MIT",
+    "type": "module",
+    "author": {
+      "name": "Gastivo"
+    },
+    "publishConfig": {
+      "access": "public",
+      "registry": "https://registry.npmjs.org/"
+    },
+    "scripts": {
+      "biome": "pnpm dlx @biomejs/biome@2.6.8",
+      "biome:check": "pnpm biome check",
+      "biome:fix": "pnpm biome check --fix",
+      "lint": "pnpm lint:check",
+      "lint:check": "pnpm biome:check",
+      "lint:fix": "pnpm biome:fix",
+      "knip": "pnpm dlx knip@6.45.1 --dependencies --files --no-gitignore --no-config-hints",
+      "knip:check": "pnpm \"/^knip:(development|production)\\$/\"",
+      "knip:development": "pnpm knip",
+      "knip:production": "pnpm knip --production --strict",
+      "test": "pnpm test:unit",
+      "test:unit": "vitest run",
+      "type:check": "pnpm type:check:sources && pnpm type:check:tests && pnpm type:check:tooling",
+      "type:check:sources": "tsc -p src/main && tsc -p src/renderer",
+      "type:check:tests": "tsc -p src/tsconfig.json",
+      "type:check:tooling": "tsc -p tsconfig.json",
+      "build": "vite build && vite build --mode main",
+      "dev": "pnpm \"/^dev:(renderer|main)\\$/\"",
+      "dev:main": "vite build --watch --mode main",
+      "dev:renderer": "vite build --watch --no-emptyOutDir",
+      "bump-version": "pnpm version --no-commit-hooks --no-git-checks --no-git-tag-version",
+      "pack:dev": "pnpm bump-version prerelease && pnpm build && pnpm clean:tgz && pnpm pack && pnpm dlx shx@0.4.0 ls \"$PWD/*.tgz\"",
+      "clean": "pnpm clean:dist",
+      "clean:dist": "pnpm dlx shx@0.4.0 rm -rf dist",
+      "clean:dts": "pnpm dlx shx@0.4.0 rm -f \"src/**/*.d.css.ts\" \"src/**/*.d.scss.ts\"",
+      "clean:node_modules": "pnpm dlx shx@0.4.0 rm -rf node_modules",
+      "clean:tgz": "pnpm dlx shx@0.4.0 rm -f \"*.tgz\"",
+      "clean:all": "pnpm \"/^clean:(dist|dts|node_modules|tgz)\\$/\""
+    },
+    "devDependencies": {
+      "@freelensapp/extensions": "2.1.0",
+      "@testing-library/dom": "10.4.2",
+      "@testing-library/react": "16.3.3",
+      "@types/node": "24.19.4",
+      "@types/react": "19.3.0",
+      "@types/react-dom": "19.3.0",
+      "@vitejs/plugin-react": "6.3.1",
+      "electron": "44.11.5",
+      "esbuild": "0.28.2",
+      "jsdom": "31.0.1",
+      "mobx": "7.1.7",
+      "mobx-react": "10.0.4",
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "sass-embedded": "1.108.2",
+      "typescript": "7.0.2",
+      "vite": "8.4.1",
+      "vitest": "5.1.2"
+    },
+    "keywords": [
+      "extension",
+      "freelensapp",
+      "freelens",
+      "kubernetes",
+      "security",
+      "pod-security"
+    ],
+    "packageManager": "pnpm@12.23.0"
+  },
   "releases": [
     {
       "id": 476280510,
@@ -516,5 +602,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-25T23:15:56.525Z"
+  "lastScanned": "2026-12-26T03:04:07.590Z"
 }
