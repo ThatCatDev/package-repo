@@ -2,14 +2,14 @@
   "name": "@freelensapp/ai-extension",
   "repoName": "freelens-ai-extension",
   "fullName": "freelensapp/freelens-ai-extension",
-  "description": "AI capabilities for Freelens",
+  "description": "AI chat for your Kubernetes clusters in Freelens. Needs only an LLM API or a local model.",
   "homepage": "https://freelens.app/",
   "stars": 38,
   "forks": 9,
   "language": "TypeScript",
   "createdAt": "2025-05-06T08:04:54Z",
   "updatedAt": "2026-12-25T23:59:06Z",
-  "pushedAt": "2026-12-26T15:33:38Z",
+  "pushedAt": "2026-12-26T17:12:59Z",
   "defaultBranch": "main",
   "topics": [
     "ai",
@@ -38,8 +38,8 @@
   },
   "packageJson": {
     "name": "@freelensapp/ai-extension",
-    "version": "1.0.1-0",
-    "description": "AI capabilities for Freelens",
+    "version": "2.0.1-0",
+    "description": "AI chat for your Kubernetes clusters in Freelens. Needs only an LLM API or a local model.",
     "repository": {
       "type": "git",
       "url": "git+https://github.com/freelensapp/freelens-ai-extension.git",
@@ -142,17 +142,98 @@
     },
     "keywords": [
       "ai",
+      "anthropic",
       "extension",
       "freelens",
       "freelensapp",
+      "gemini",
+      "kubernetes",
       "lens",
+      "llm",
       "mcp",
+      "ollama",
       "openai",
       "openlens"
     ],
     "packageManager": "pnpm@12.30.1"
   },
   "releases": [
+    {
+      "id": 498637474,
+      "tagName": "v2.0.0",
+      "name": "v2.0.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-26T16:48:43Z",
+      "publishedAt": "2026-12-26T16:49:48Z",
+      "body": "Freelens AI works with OpenAI, Anthropic, Google Gemini and local models, needs nothing installed but an LLM API, and shows you more of what its agent does. This release also fixes a bug of 1.0.0 that could remove settings from your workloads.\n\n> [!WARNING]\n> **Update from 1.0.0 if you let the agent change resources.** When it created or updated a Pod, a Deployment or a Service from a whole manifest, 1.0.0 dropped the fields that it did not know, such as `env`, `resources`, `volumes` or the probes, and an update removed them from the cluster. Patches and other kinds were not affected. Fixed in #349.\n\n## Requirements\n\n- **Freelens 2.2.0 or later.** On Freelens 2.0 or 2.1 update Freelens first, and do not stay on 1.0.0 because of the bug above. For Freelens 1 use v0.7.1.\n- An LLM API with a model that supports tool calling.\n\n## Install or upgrade\n\nIn Freelens, go to Extensions, enter `@freelensapp/ai-extension` and press Install, or enter the URL of the `freelensapp-ai-extension-2.0.0.tgz` asset below; Freelens checks it against the `.tgz.sha256` next to it. Then [connect a model](https://github.com/freelensapp/freelens-ai-extension/blob/v2.0.0/README.md#connect-a-model).\n\nThis is a major release because a few things work differently. When you upgrade from 1.0.0:\n\n- Your API key, base URL, models and other preferences are kept. The key is encrypted at the first start. On a Linux system without a secret store it is removed instead: set `OPENAI_API_KEY` in the environment of Freelens.\n- The chats stay on the screen, but the agent forgets them once and starts anew.\n- \"Bypass Approvals\" is gone. The YOLO mode takes its place, after you turn on \"Offer the YOLO mode\" in the preferences.\n- There is one agent instead of five, and it asks about every change separately.\n\n## New\n\n### Models\n\n- **Anthropic and Google Gemini**, each through its own API, next to OpenAI and everything with an OpenAI-compatible API (#360). One provider is used at a time, and each keeps its key, base URL and models (#362).\n- **The models are listed for you.** The preferences show the models that the provider offers to your key, and a name that is not in the list can be typed (#361). There are no default models any more, so a new installation starts with choosing one.\n- **Local models know their limits.** The extension asks Ollama and LM Studio for the context that the model was loaded with, and cuts the results that do not fit, with a note, where the model used to lose them and could repeat the same call over and over. For another server there is the \"Context size\" preference (#366). The README describes [Ollama](https://github.com/freelensapp/freelens-ai-extension/blob/v2.0.0/README.md#ollama) and [LM Studio](https://github.com/freelensapp/freelens-ai-extension/blob/v2.0.0/README.md#lm-studio) step by step.\n- **Reasoning effort** works for Claude, Gemini, DeepSeek and Qwen too, and has the values \"Extra high\" and \"Maximum\". \"Disable thinking mode\" also works with Ollama (#359, #360).\n\n### Approvals\n\n- **Four permission modes** next to the prompt, for each cluster: Manual asks before every change, Accept edits lets the agent create, update and patch, Auto asks only before deletions, Secret values and commands not known to be safe, and YOLO never asks (#353).\n- **A diff** shows what an update of a whole resource adds and removes (#353).\n- **Every change is approved on its own**, also when the agent asks for several at once, and a waiting approval survives a restart of Freelens (#336).\n- **The values of Secrets** are read only after your approval, and are hidden in the chat (#349).\n\n### Chat\n\n- **Every tool call is a line** in the chat, with its input and result a click away (#356).\n- **Stop** ends an answer, and the agent remembers what it had already done. A run goes on when you leave the page (#354).\n- **\"/\" menu, ready questions and the namespace filter** are at the prompt (#354).\n- **Context and cost** have a ring each, and a dialog that shows what fills the context or how the cost adds up. A note tells when the chat reaches your cost limit, 5 USD unless you change it (#354, #364).\n- **\"Explain\"** of a warning Event is a part of the conversation, so you can go on with \"Fix it\" (#367).\n- **The base prompt** of the agent can be changed in the preferences, next to your own rules (#358).\n\n### Agent\n\n- **kubectl and helm** run from the chat, for what the other tools do not cover, such as Helm releases. Both come with Freelens, and a command that is not known to only read asks first (#349).\n- One agent with all the tools replaces the team of five, so it can look into the cluster and act on what it finds in one go (#336).\n\n## Security\n\n- The API keys are encrypted with the secret store of your system, and the token of the internal bridge is not written to the disk any more (#350). Backups of the old preferences file may still hold the key in clear text.\n- The MCP configuration is still saved in clear text, tokens included. The preferences now say so.\n\n## Fixed\n\n- The agent sees the whole resource, such as the `data` of a ConfigMap or the `rules` of a Role, and so does the backup in an approval (#349).\n- An update of a custom resource no longer fails when the model leaves out the `resourceVersion` (#349).\n- \"Retry\" after a failed run does not repeat a change that was already applied (#336).\n- Text typed while an approval waits stays in the prompt instead of being taken for the answer (#354).\n- Claude models behind a gateway no longer refuse the request because of its `temperature` (#359).\n- A request that the provider declines ends with an error that says so, not with an empty answer (#360).\n- A `fields` selector with a filter, as models often write it, finds what it should (#343).\n\n## Known limits\n\n- With MCP enabled, the chat uses the tools of your MCP servers instead of its own. Two servers with a tool of the same name do not start.\n- `helm get values` runs without asking, although its output can hold passwords.\n- A Secret value that you let the agent read stays in the stored conversation on your computer until you clear the chat.\n\n## Other changes\n\n- The agents run on the Vercel AI SDK instead of LangChain (#336), and the Kubernetes tools come from [`@freelensapp/agent-tools`](https://github.com/freelensapp/freelens-agent-tools), shared with Freelens for Claude (#349).\n- Every file of the release has a build attestation, which `gh attestation verify <file> --repo freelensapp/freelens-ai-extension` checks, and there is a CycloneDX SBOM next to the SPDX one.\n- The dependencies are those of Freelens 2.2.0 (#334).\n\n**Full Changelog**: https://github.com/freelensapp/freelens-ai-extension/compare/v1.0.0...v2.0.0\n\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-ai-extension-2.0.0-cdx.json",
+          "size": 123163,
+          "downloadCount": 2,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0-cdx.json",
+          "createdAt": "2026-12-26T16:49:47Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-ai-extension-2.0.0-cdx.json.sha256",
+          "size": 106,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0-cdx.json.sha256",
+          "createdAt": "2026-12-26T16:49:47Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-ai-extension-2.0.0-spdx.json",
+          "size": 224558,
+          "downloadCount": 2,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0-spdx.json",
+          "createdAt": "2026-12-26T16:49:47Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-ai-extension-2.0.0-spdx.json.sha256",
+          "size": 107,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0-spdx.json.sha256",
+          "createdAt": "2026-12-26T16:49:47Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-ai-extension-2.0.0.tgz",
+          "size": 2296223,
+          "downloadCount": 3,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0.tgz",
+          "createdAt": "2026-12-26T16:49:47Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-ai-extension-2.0.0.tgz.sha256",
+          "size": 101,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0.tgz.sha256",
+          "createdAt": "2026-12-26T16:49:47Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
     {
       "id": 428409969,
       "tagName": "v1.0.0",
@@ -170,7 +251,7 @@
         {
           "name": "freelensapp-ai-extension-1.0.0-spdx.json",
           "size": 204247,
-          "downloadCount": 5,
+          "downloadCount": 8,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v1.0.0/freelensapp-ai-extension-1.0.0-spdx.json",
           "createdAt": "2026-10-29T21:22:39Z",
@@ -190,7 +271,7 @@
         {
           "name": "freelensapp-ai-extension-1.0.0.tgz",
           "size": 3315102,
-          "downloadCount": 72,
+          "downloadCount": 73,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v1.0.0/freelensapp-ai-extension-1.0.0.tgz",
           "createdAt": "2026-10-29T21:22:39Z",
@@ -226,7 +307,7 @@
         {
           "name": "freelensapp-ai-extension-0.7.1-spdx.json",
           "size": 1940000,
-          "downloadCount": 8,
+          "downloadCount": 9,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.1/freelensapp-ai-extension-0.7.1-spdx.json",
           "createdAt": "2026-09-06T10:07:09Z",
@@ -246,7 +327,7 @@
         {
           "name": "freelensapp-ai-extension-0.7.1.tgz",
           "size": 2306658,
-          "downloadCount": 41,
+          "downloadCount": 42,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.1/freelensapp-ai-extension-0.7.1.tgz",
           "createdAt": "2026-09-06T10:07:09Z",
@@ -282,7 +363,7 @@
         {
           "name": "freelensapp-ai-extension-0.7.0-spdx.json",
           "size": 1940000,
-          "downloadCount": 4,
+          "downloadCount": 5,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.0/freelensapp-ai-extension-0.7.0-spdx.json",
           "createdAt": "2026-08-27T13:29:47Z",
@@ -302,7 +383,7 @@
         {
           "name": "freelensapp-ai-extension-0.7.0.tgz",
           "size": 2306187,
-          "downloadCount": 8,
+          "downloadCount": 9,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.0/freelensapp-ai-extension-0.7.0.tgz",
           "createdAt": "2026-08-27T13:29:47Z",
@@ -338,7 +419,7 @@
         {
           "name": "freelensapp-ai-extension-0.6.0.tgz",
           "size": 2373681,
-          "downloadCount": 37,
+          "downloadCount": 38,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.6.0/freelensapp-ai-extension-0.6.0.tgz",
           "createdAt": "2026-05-15T17:43:49Z",
@@ -480,6 +561,13 @@
   ],
   "tags": [
     {
+      "name": "v2.0.0",
+      "commitSha": "914ef69a61c38c82a485e0262bd7ef9986bcdb08",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-ai-extension/commits/914ef69a61c38c82a485e0262bd7ef9986bcdb08",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-ai-extension/zipball/refs/tags/v2.0.0",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-ai-extension/tarball/refs/tags/v2.0.0"
+    },
+    {
       "name": "v1.0.0",
       "commitSha": "20382a7dc8f1159c38a15d7f795208a7c40a4280",
       "commitUrl": "https://api.github.com/repos/freelensapp/freelens-ai-extension/commits/20382a7dc8f1159c38a15d7f795208a7c40a4280",
@@ -544,6 +632,13 @@
     }
   ],
   "versionHistory": [
+    {
+      "version": "v2.0.0",
+      "name": "v2.0.0",
+      "publishedAt": "2026-12-26T16:49:48Z",
+      "isPrerelease": false,
+      "notes": "Freelens AI works with OpenAI, Anthropic, Google Gemini and local models, needs nothing installed but an LLM API, and shows you more of what its agent does. This release also fixes a bug of 1.0.0 that could remove settings from your workloads.\n\n> [!WARNING]\n> **Update from 1.0.0 if you let the agent change resources.** When it created or updated a Pod, a Deployment or a Service from a whole manifest, 1.0.0 dropped the fields that it did not know, such as `env`, `resources`, `volumes` or the probes, and an update removed them from the cluster. Patches and other kinds were not affected. Fixed in #349.\n\n## Requirements\n\n- **Freelens 2.2.0 or later.** On Freelens 2.0 or 2.1 update Freelens first, and do not stay on 1.0.0 because of the bug above. For Freelens 1 use v0.7.1.\n- An LLM API with a model that supports tool calling.\n\n## Install or upgrade\n\nIn Freelens, go to Extensions, enter `@freelensapp/ai-extension` and press Install, or enter the URL of the `freelensapp-ai-extension-2.0.0.tgz` asset below; Freelens checks it against the `.tgz.sha256` next to it. Then [connect a model](https://github.com/freelensapp/freelens-ai-extension/blob/v2.0.0/README.md#connect-a-model).\n\nThis is a major release because a few things work differently. When you upgrade from 1.0.0:\n\n- Your API key, base URL, models and other preferences are kept. The key is encrypted at the first start. On a Linux system without a secret store it is removed instead: set `OPENAI_API_KEY` in the environment of Freelens.\n- The chats stay on the screen, but the agent forgets them once and starts anew.\n- \"Bypass Approvals\" is gone. The YOLO mode takes its place, after you turn on \"Offer the YOLO mode\" in the preferences.\n- There is one agent instead of five, and it asks about every change separately.\n\n## New\n\n### Models\n\n- **Anthropic and Google Gemini**, each through its own API, next to OpenAI and everything with an OpenAI-compatible API (#360). One provider is used at a time, and each keeps its key, base URL and models (#362).\n- **The models are listed for you.** The preferences show the models that the provider offers to your key, and a name that is not in the list can be typed (#361). There are no default models any more, so a new installation starts with choosing one.\n- **Local models know their limits.** The extension asks Ollama and LM Studio for the context that the model was loaded with, and cuts the results that do not fit, with a note, where the model used to lose them and could repeat the same call over and over. For another server there is the \"Context size\" preference (#366). The README describes [Ollama](https://github.com/freelensapp/freelens-ai-extension/blob/v2.0.0/README.md#ollama) and [LM Studio](https://github.com/freelensapp/freelens-ai-extension/blob/v2.0.0/README.md#lm-studio) step by step.\n- **Reasoning effort** works for Claude, Gemini, DeepSeek and Qwen too, and has the values \"Extra high\" and \"Maximum\". \"Disable thinking mode\" also works with Ollama (#359, #360).\n\n### Approvals\n\n- **Four permission modes** next to the prompt, for each cluster: Manual asks before every change, Accept edits lets the agent create, update and patch, Auto asks only before deletions, Secret values and commands not known to be safe, and YOLO never asks (#353).\n- **A diff** shows what an update of a whole resource adds and removes (#353).\n- **Every change is approved on its own**, also when the agent asks for several at once, and a waiting approval survives a restart of Freelens (#336).\n- **The values of Secrets** are read only after your approval, and are hidden in the chat (#349).\n\n### Chat\n\n- **Every tool call is a line** in the chat, with its input and result a click away (#356).\n- **Stop** ends an answer, and the agent remembers what it had already done. A run goes on when you leave the page (#354).\n- **\"/\" menu, ready questions and the namespace filter** are at the prompt (#354).\n- **Context and cost** have a ring each, and a dialog that shows what fills the context or how the cost adds up. A note tells when the chat reaches your cost limit, 5 USD unless you change it (#354, #364).\n- **\"Explain\"** of a warning Event is a part of the conversation, so you can go on with \"Fix it\" (#367).\n- **The base prompt** of the agent can be changed in the preferences, next to your own rules (#358).\n\n### Agent\n\n- **kubectl and helm** run from the chat, for what the other tools do not cover, such as Helm releases. Both come with Freelens, and a command that is not known to only read asks first (#349).\n- One agent with all the tools replaces the team of five, so it can look into the cluster and act on what it finds in one go (#336).\n\n## Security\n\n- The API keys are encrypted with the secret store of your system, and the token of the internal bridge is not written to the disk any more (#350). Backups of the old preferences file may still hold the key in clear text.\n- The MCP configuration is still saved in clear text, tokens included. The preferences now say so.\n\n## Fixed\n\n- The agent sees the whole resource, such as the `data` of a ConfigMap or the `rules` of a Role, and so does the backup in an approval (#349).\n- An update of a custom resource no longer fails when the model leaves out the `resourceVersion` (#349).\n- \"Retry\" after a failed run does not repeat a change that was already applied (#336).\n- Text typed while an approval waits stays in the prompt instead of being taken for the answer (#354).\n- Claude models behind a gateway no longer refuse the request because of its `temperature` (#359).\n- A request that the provider declines ends with an error that says so, not with an empty answer (#360).\n- A `fields` selector with a filter, as models often write it, finds what it should (#343).\n\n## Known limits\n\n- With MCP enabled, the chat uses the tools of your MCP servers instead of its own. Two servers with a tool of the same name do not start.\n- `helm get values` runs without asking, although its output can hold passwords.\n- A Secret value that you let the agent read stays in the stored conversation on your computer until you clear the chat.\n\n## Other changes\n\n- The agents run on the Vercel AI SDK instead of LangChain (#336), and the Kubernetes tools come from [`@freelensapp/agent-tools`](https://github.com/freelensapp/freelens-agent-tools), shared with Freelens for Claude (#349).\n- Every file of the release has a build attestation, which `gh attestation verify <file> --repo freelensapp/freelens-ai-extension` checks, and there is a CycloneDX SBOM next to the SPDX one.\n- The dependencies are those of Freelens 2.2.0 (#334).\n\n**Full Changelog**: https://github.com/freelensapp/freelens-ai-extension/compare/v1.0.0...v2.0.0\n\n"
+    },
     {
       "version": "v1.0.0",
       "name": "v1.0.0",
@@ -610,12 +705,22 @@
   ],
   "tarFiles": [
     {
+      "filename": "freelensapp-ai-extension-2.0.0.tgz",
+      "releaseTag": "v2.0.0",
+      "releaseName": "v2.0.0",
+      "size": 2296223,
+      "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0.tgz",
+      "downloadCount": 3,
+      "type": "tar.gz",
+      "createdAt": "2026-12-26T16:49:47Z"
+    },
+    {
       "filename": "freelensapp-ai-extension-1.0.0.tgz",
       "releaseTag": "v1.0.0",
       "releaseName": "v1.0.0",
       "size": 3315102,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v1.0.0/freelensapp-ai-extension-1.0.0.tgz",
-      "downloadCount": 72,
+      "downloadCount": 73,
       "type": "tar.gz",
       "createdAt": "2026-10-29T21:22:39Z"
     },
@@ -625,7 +730,7 @@
       "releaseName": "v0.7.1",
       "size": 2306658,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.1/freelensapp-ai-extension-0.7.1.tgz",
-      "downloadCount": 41,
+      "downloadCount": 42,
       "type": "tar.gz",
       "createdAt": "2026-09-06T10:07:09Z"
     },
@@ -635,7 +740,7 @@
       "releaseName": "v0.7.0",
       "size": 2306187,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.0/freelensapp-ai-extension-0.7.0.tgz",
-      "downloadCount": 8,
+      "downloadCount": 9,
       "type": "tar.gz",
       "createdAt": "2026-08-27T13:29:47Z"
     },
@@ -645,7 +750,7 @@
       "releaseName": "v0.6.0",
       "size": 2373681,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.6.0/freelensapp-ai-extension-0.6.0.tgz",
-      "downloadCount": 37,
+      "downloadCount": 38,
       "type": "tar.gz",
       "createdAt": "2026-05-15T17:43:49Z"
     },
@@ -701,62 +806,82 @@
     }
   ],
   "latestRelease": {
-    "id": 428409969,
-    "tagName": "v1.0.0",
-    "name": "v1.0.0",
+    "id": 498637474,
+    "tagName": "v2.0.0",
+    "name": "v2.0.0",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-10-29T21:21:41Z",
-    "publishedAt": "2026-10-29T21:22:40Z",
-    "body": "The first release for Freelens 2. Freelens AI now runs on the Freelens v2 extension API, and its agents run in the main process of Freelens.\n\n**This release requires Freelens 2.0.0 or later.** It does not load in Freelens 1; keep using v0.7.1 there. The 1.x releases are for Freelens 2, the 0.x releases for Freelens 1.\n\n## Highlights\n\n### Freelens v2 extension API (#298)\n\n- The extension is built for the Freelens v2 extension API as an ES module, and uses the React 19, mobx and Monaco editor of Freelens instead of copies of its own.\n- Installed from a directory, the extension reloads on a rebuild without a restart of Freelens.\n- Every page, menu item and preference of the extension has its own error boundary: an error in one of them shows an error page or leaves the item out, instead of taking down the whole cluster view or preferences page.\n\n### The agents run in the main process (#298)\n\n- The LangGraph agents, the Kubernetes tools, the MCP servers and the calls to the model run in the main process of Freelens. The chat talks to them over a local bridge on `127.0.0.1` that answers only to the token of the current launch, and the API key never leaves the main process.\n- Every cluster has its own agents, conversation and memory: two clusters open at once never share a run, and the conversation of each cluster survives a restart of Freelens.\n- Every request to the model endpoint, and for the model pricing, follows the proxy and certificate preferences of Freelens.\n- The Kubernetes tools reach every kind by its path, custom resources included, and still ask for approval before every change.\n- A stdio MCP server runs with the kubeconfig of the cluster the chat is open for, not with the current context of your kubeconfig. The servers stop when MCP is turned off, its configuration changes, the cluster is disconnected or the extension stops.\n\n### New default models (#328)\n\n- The default model list is now the flagship models of the OpenAI API: `gpt-6.1-sol` (selected by default), `gpt-6-astra`, `gpt-6.1-terra` and `gpt-6-luna`. A saved model list is kept; \"Reset to defaults\" loads the new one.\n- GPT-6 models, and `gpt-5.6`, `gpt-5.x-pro` and `codex`, go through the OpenAI Responses API, which they need for tools.\n\n## Fixes\n\n- The pod logs tool no longer returns the logs of the previous container when the model does not ask for them (#312).\n- Deleting a pod with its finalizers now removes the finalizers, and the tool reports whether the pod is gone instead of always reporting success (#313).\n- \"Clear chat\" while an approval is pending leaves a usable chat: the next message is a new prompt, not an answer to the cleared approval (#314).\n- Disabling or reloading the extension while an answer streams ends the answer with a note in the chat instead of a network error (#315).\n- \"Explain\" on a warning Event no longer shows `[object Object]` for models served through the Responses API (#328).\n\n## Other changes\n\n- The chat renders Markdown with `react-markdown` 10 and `remark-gfm` 4 (#9).\n- Dependencies updated: `@freelensapp/extensions` 2.0.0, `@langchain/core` 1.3, `@langchain/langgraph` 1.5, `@langchain/openai` 1.8, `@langchain/mcp-adapters` 2.0, `lucide-react` 1.63, `yaml` 2.9, and the toolchain of Freelens 2.0.0.\n- The integration tests run against Freelens dev v2.0.0 with a kind cluster, including a prompt and \"Explain\" against a real model (#326).\n- The repository is aligned with freelensapp/freelens-example-extension (#306).\n\n## Install\n\nIn Freelens, go to Extensions, enter `@freelensapp/ai-extension` and press Install, or enter the URL of the `freelensapp-ai-extension-1.0.0.tgz` asset below; Freelens checks it against the `.tgz.sha256` next to it. Then set the API key in the extension's preferences, as described in the [set up guide](https://github.com/freelensapp/freelens-ai-extension/blob/v1.0.0/docs/SET_UP_EXTENSION.md).\n\n**Full Changelog**: https://github.com/freelensapp/freelens-ai-extension/compare/v0.7.1...v1.0.0\n",
+    "createdAt": "2026-12-26T16:48:43Z",
+    "publishedAt": "2026-12-26T16:49:48Z",
+    "body": "Freelens AI works with OpenAI, Anthropic, Google Gemini and local models, needs nothing installed but an LLM API, and shows you more of what its agent does. This release also fixes a bug of 1.0.0 that could remove settings from your workloads.\n\n> [!WARNING]\n> **Update from 1.0.0 if you let the agent change resources.** When it created or updated a Pod, a Deployment or a Service from a whole manifest, 1.0.0 dropped the fields that it did not know, such as `env`, `resources`, `volumes` or the probes, and an update removed them from the cluster. Patches and other kinds were not affected. Fixed in #349.\n\n## Requirements\n\n- **Freelens 2.2.0 or later.** On Freelens 2.0 or 2.1 update Freelens first, and do not stay on 1.0.0 because of the bug above. For Freelens 1 use v0.7.1.\n- An LLM API with a model that supports tool calling.\n\n## Install or upgrade\n\nIn Freelens, go to Extensions, enter `@freelensapp/ai-extension` and press Install, or enter the URL of the `freelensapp-ai-extension-2.0.0.tgz` asset below; Freelens checks it against the `.tgz.sha256` next to it. Then [connect a model](https://github.com/freelensapp/freelens-ai-extension/blob/v2.0.0/README.md#connect-a-model).\n\nThis is a major release because a few things work differently. When you upgrade from 1.0.0:\n\n- Your API key, base URL, models and other preferences are kept. The key is encrypted at the first start. On a Linux system without a secret store it is removed instead: set `OPENAI_API_KEY` in the environment of Freelens.\n- The chats stay on the screen, but the agent forgets them once and starts anew.\n- \"Bypass Approvals\" is gone. The YOLO mode takes its place, after you turn on \"Offer the YOLO mode\" in the preferences.\n- There is one agent instead of five, and it asks about every change separately.\n\n## New\n\n### Models\n\n- **Anthropic and Google Gemini**, each through its own API, next to OpenAI and everything with an OpenAI-compatible API (#360). One provider is used at a time, and each keeps its key, base URL and models (#362).\n- **The models are listed for you.** The preferences show the models that the provider offers to your key, and a name that is not in the list can be typed (#361). There are no default models any more, so a new installation starts with choosing one.\n- **Local models know their limits.** The extension asks Ollama and LM Studio for the context that the model was loaded with, and cuts the results that do not fit, with a note, where the model used to lose them and could repeat the same call over and over. For another server there is the \"Context size\" preference (#366). The README describes [Ollama](https://github.com/freelensapp/freelens-ai-extension/blob/v2.0.0/README.md#ollama) and [LM Studio](https://github.com/freelensapp/freelens-ai-extension/blob/v2.0.0/README.md#lm-studio) step by step.\n- **Reasoning effort** works for Claude, Gemini, DeepSeek and Qwen too, and has the values \"Extra high\" and \"Maximum\". \"Disable thinking mode\" also works with Ollama (#359, #360).\n\n### Approvals\n\n- **Four permission modes** next to the prompt, for each cluster: Manual asks before every change, Accept edits lets the agent create, update and patch, Auto asks only before deletions, Secret values and commands not known to be safe, and YOLO never asks (#353).\n- **A diff** shows what an update of a whole resource adds and removes (#353).\n- **Every change is approved on its own**, also when the agent asks for several at once, and a waiting approval survives a restart of Freelens (#336).\n- **The values of Secrets** are read only after your approval, and are hidden in the chat (#349).\n\n### Chat\n\n- **Every tool call is a line** in the chat, with its input and result a click away (#356).\n- **Stop** ends an answer, and the agent remembers what it had already done. A run goes on when you leave the page (#354).\n- **\"/\" menu, ready questions and the namespace filter** are at the prompt (#354).\n- **Context and cost** have a ring each, and a dialog that shows what fills the context or how the cost adds up. A note tells when the chat reaches your cost limit, 5 USD unless you change it (#354, #364).\n- **\"Explain\"** of a warning Event is a part of the conversation, so you can go on with \"Fix it\" (#367).\n- **The base prompt** of the agent can be changed in the preferences, next to your own rules (#358).\n\n### Agent\n\n- **kubectl and helm** run from the chat, for what the other tools do not cover, such as Helm releases. Both come with Freelens, and a command that is not known to only read asks first (#349).\n- One agent with all the tools replaces the team of five, so it can look into the cluster and act on what it finds in one go (#336).\n\n## Security\n\n- The API keys are encrypted with the secret store of your system, and the token of the internal bridge is not written to the disk any more (#350). Backups of the old preferences file may still hold the key in clear text.\n- The MCP configuration is still saved in clear text, tokens included. The preferences now say so.\n\n## Fixed\n\n- The agent sees the whole resource, such as the `data` of a ConfigMap or the `rules` of a Role, and so does the backup in an approval (#349).\n- An update of a custom resource no longer fails when the model leaves out the `resourceVersion` (#349).\n- \"Retry\" after a failed run does not repeat a change that was already applied (#336).\n- Text typed while an approval waits stays in the prompt instead of being taken for the answer (#354).\n- Claude models behind a gateway no longer refuse the request because of its `temperature` (#359).\n- A request that the provider declines ends with an error that says so, not with an empty answer (#360).\n- A `fields` selector with a filter, as models often write it, finds what it should (#343).\n\n## Known limits\n\n- With MCP enabled, the chat uses the tools of your MCP servers instead of its own. Two servers with a tool of the same name do not start.\n- `helm get values` runs without asking, although its output can hold passwords.\n- A Secret value that you let the agent read stays in the stored conversation on your computer until you clear the chat.\n\n## Other changes\n\n- The agents run on the Vercel AI SDK instead of LangChain (#336), and the Kubernetes tools come from [`@freelensapp/agent-tools`](https://github.com/freelensapp/freelens-agent-tools), shared with Freelens for Claude (#349).\n- Every file of the release has a build attestation, which `gh attestation verify <file> --repo freelensapp/freelens-ai-extension` checks, and there is a CycloneDX SBOM next to the SPDX one.\n- The dependencies are those of Freelens 2.2.0 (#334).\n\n**Full Changelog**: https://github.com/freelensapp/freelens-ai-extension/compare/v1.0.0...v2.0.0\n\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelensapp-ai-extension-1.0.0-spdx.json",
-        "size": 204247,
-        "downloadCount": 5,
+        "name": "freelensapp-ai-extension-2.0.0-cdx.json",
+        "size": 123163,
+        "downloadCount": 2,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v1.0.0/freelensapp-ai-extension-1.0.0-spdx.json",
-        "createdAt": "2026-10-29T21:22:39Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0-cdx.json",
+        "createdAt": "2026-12-26T16:49:47Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-ai-extension-1.0.0-spdx.json.sha256",
+        "name": "freelensapp-ai-extension-2.0.0-cdx.json.sha256",
+        "size": 106,
+        "downloadCount": 1,
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0-cdx.json.sha256",
+        "createdAt": "2026-12-26T16:49:47Z",
+        "isTarGz": false,
+        "isTar": false
+      },
+      {
+        "name": "freelensapp-ai-extension-2.0.0-spdx.json",
+        "size": 224558,
+        "downloadCount": 2,
+        "contentType": "application/json",
+        "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0-spdx.json",
+        "createdAt": "2026-12-26T16:49:47Z",
+        "isTarGz": false,
+        "isTar": false
+      },
+      {
+        "name": "freelensapp-ai-extension-2.0.0-spdx.json.sha256",
         "size": 107,
+        "downloadCount": 1,
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0-spdx.json.sha256",
+        "createdAt": "2026-12-26T16:49:47Z",
+        "isTarGz": false,
+        "isTar": false
+      },
+      {
+        "name": "freelensapp-ai-extension-2.0.0.tgz",
+        "size": 2296223,
         "downloadCount": 3,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v1.0.0/freelensapp-ai-extension-1.0.0-spdx.json.sha256",
-        "createdAt": "2026-10-29T21:22:39Z",
-        "isTarGz": false,
-        "isTar": false
-      },
-      {
-        "name": "freelensapp-ai-extension-1.0.0.tgz",
-        "size": 3315102,
-        "downloadCount": 72,
-        "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v1.0.0/freelensapp-ai-extension-1.0.0.tgz",
-        "createdAt": "2026-10-29T21:22:39Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0.tgz",
+        "createdAt": "2026-12-26T16:49:47Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelensapp-ai-extension-1.0.0.tgz.sha256",
+        "name": "freelensapp-ai-extension-2.0.0.tgz.sha256",
         "size": 101,
-        "downloadCount": 11,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v1.0.0/freelensapp-ai-extension-1.0.0.tgz.sha256",
-        "createdAt": "2026-10-29T21:22:39Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0.tgz.sha256",
+        "createdAt": "2026-12-26T16:49:47Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 9,
+  "totalReleases": 10,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-26T15:54:37.665Z"
+  "lastScanned": "2026-12-26T19:47:05.206Z"
 }

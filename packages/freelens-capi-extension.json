@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-21T23:04:27Z",
   "updatedAt": "2026-11-21T23:11:37Z",
-  "pushedAt": "2026-12-26T15:53:46Z",
+  "pushedAt": "2026-12-26T19:39:57Z",
   "defaultBranch": "main",
   "topics": [
     "capi",
@@ -81,6 +81,8 @@
       "test:integration:real-project": "vitest run --config vitest.integration-real-project.config.ts",
       "test:integration:large": "vitest run --config vitest.integration-large.config.ts",
       "test:integration:machines": "vitest run --config vitest.integration-machines.config.ts",
+      "test:integration:machine-pools": "vitest run --config vitest.integration-machine-pools.config.ts",
+      "test:integration:cluster-classes": "vitest run --config vitest.integration-cluster-classes.config.ts",
       "test:real-project": "vitest run --config vitest.real-project.config.ts",
       "e2e:cluster:up": "node e2e/scripts/environment.mts up",
       "e2e:cluster:up:definitions": "node e2e/scripts/environment.mts up-definitions",
@@ -93,6 +95,7 @@
       "e2e:fixtures:up": "node e2e/scripts/environment.mts fixtures-up",
       "e2e:fixtures:down": "node e2e/scripts/environment.mts fixtures-down",
       "e2e:fixtures:check": "node e2e/scripts/environment.mts fixtures-check",
+      "e2e:upgrade": "node e2e/scripts/environment.mts upgrade",
       "demo:up": "pnpm e2e:cluster:up && node e2e/scripts/environment.mts demo",
       "demo:down": "pnpm e2e:cluster:down",
       "pre-review": "node e2e/scripts/pre-review.mts",
@@ -156,5 +159,5 @@
   "latestRelease": null,
   "totalReleases": 0,
   "hasTarFiles": false,
-  "lastScanned": "2026-12-26T15:55:09.498Z"
+  "lastScanned": "2026-12-26T19:47:40.507Z"
 }

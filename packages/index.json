@@ -25,10 +25,10 @@
     "name": "@freelensapp/ai-extension",
     "repoName": "freelens-ai-extension",
     "fullName": "freelensapp/freelens-ai-extension",
-    "description": "AI capabilities for Freelens",
+    "description": "AI chat for your Kubernetes clusters in Freelens. Needs only an LLM API or a local model.",
     "stars": 38,
     "updatedAt": "2026-12-25T23:59:06Z",
-    "latestVersion": "v1.0.0",
+    "latestVersion": "v2.0.0",
     "hasReleases": true,
     "hasTarFiles": true
   },
