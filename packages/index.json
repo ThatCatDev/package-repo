@@ -1,20 +1,20 @@
 [
   {
-    "name": "argo-rollouts-freelens-extension",
+    "name": "@cardonexinc/freelens-argo-rollouts-extension",
     "repoName": "argo-rollouts-freelens-extension",
     "fullName": "CardonexInc/argo-rollouts-freelens-extension",
-    "description": "",
+    "description": "Argo Rollouts extension for Freelens",
     "stars": 2,
     "updatedAt": "2026-09-17T21:56:17Z",
-    "latestVersion": null,
+    "latestVersion": "0.0.4",
     "hasReleases": false,
     "hasTarFiles": false
   },
   {
-    "name": "freelens-agentbridge-extension",
+    "name": "@freelensapp/agentbridge-extension",
     "repoName": "freelens-agentbridge-extension",
     "fullName": "freelensapp/freelens-agentbridge-extension",
-    "description": "Freelens Agent Bridge Extension",
+    "description": "Freelens extension for per-cluster AI CLI sessions",
     "stars": 5,
     "updatedAt": "2026-11-11T06:41:32Z",
     "latestVersion": "v2.1.0",
@@ -66,7 +66,7 @@
     "hasTarFiles": false
   },
   {
-    "name": "freelens-cert-manager-extension",
+    "name": "@freelensapp/cert-manager-extension",
     "repoName": "freelens-cert-manager-extension",
     "fullName": "freelensapp/freelens-cert-manager-extension",
     "description": "Freelens extension for cert-manager",
@@ -209,10 +209,10 @@
     "hasTarFiles": true
   },
   {
-    "name": "freelens-ext-k-menu",
+    "name": "@thatcatdev/k-menu",
     "repoName": "freelens-ext-k-menu",
     "fullName": "ThatCatDev/freelens-ext-k-menu",
-    "description": "cmd+k searchable menu for freelens",
+    "description": "K-Menu: A powerful command palette for Freelens",
     "stars": 0,
     "updatedAt": "2025-11-24T03:27:11Z",
     "latestVersion": "v2.1.0",
@@ -374,10 +374,10 @@
     "hasTarFiles": false
   },
   {
-    "name": "freelens-jobset-extension",
+    "name": "@mike-callahan/jobset-extension",
     "repoName": "freelens-jobset-extension",
     "fullName": "mike-callahan/freelens-jobset-extension",
-    "description": "",
+    "description": "Extension that adds information on sigs.k8s.io JobSets",
     "stars": 3,
     "updatedAt": "2026-02-27T07:31:08Z",
     "latestVersion": "v1.0.0",
@@ -388,7 +388,7 @@
     "name": "freelens-k8sfoams-extension",
     "repoName": "freelens-k8sfoams-extension",
     "fullName": "adrianhaj/freelens-k8sfoams-extension",
-    "description": "Freelens extension that shows the requested CPU and memory of each node and pod, and simulates drains and node removal. A TypeScript port of k8sfoams.",
+    "description": "Kubernetes resource requests per node and pod, with scheduling simulators, for Freelens",
     "stars": 4,
     "updatedAt": "2026-12-22T09:40:49Z",
     "latestVersion": "v0.1.2",
@@ -484,10 +484,10 @@
     "hasTarFiles": true
   },
   {
-    "name": "freelens-kyverno-extension",
+    "name": "@mubarak-j/freelens-kyverno-extension",
     "repoName": "freelens-kyverno-extension",
     "fullName": "mubarak-j/freelens-kyverno-extension",
-    "description": "Freelens extension for Kyverno: the policies of Kyverno, with their state and rules, in Freelens",
+    "description": "Freelens extension for Kyverno",
     "stars": 0,
     "updatedAt": "2026-12-23T00:27:04Z",
     "latestVersion": "v0.2.0",
@@ -608,7 +608,7 @@
     "name": "freelens-teleport-extension",
     "repoName": "freelens-teleport-extension",
     "fullName": "baptisterajaut/freelens-teleport-extension",
-    "description": "Teleport Kubernetes clusters in the Freelens catalog, with local tsh proxy management",
+    "description": "Teleport Kubernetes clusters in the Freelens catalog, with local proxy management",
     "stars": 0,
     "updatedAt": "2026-10-29T16:27:32Z",
     "latestVersion": "v0.2.0",
