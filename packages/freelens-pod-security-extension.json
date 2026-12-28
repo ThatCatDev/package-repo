@@ -144,7 +144,7 @@
         {
           "name": "gastivo-freelens-pod-security-extension-0.3.0-cdx.json.sha256",
           "size": 121,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0-cdx.json.sha256",
           "createdAt": "2026-12-10T06:56:40Z",
@@ -164,7 +164,7 @@
         {
           "name": "gastivo-freelens-pod-security-extension-0.3.0-spdx.json.sha256",
           "size": 122,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0-spdx.json.sha256",
           "createdAt": "2026-12-10T06:56:40Z",
@@ -174,7 +174,7 @@
         {
           "name": "gastivo-freelens-pod-security-extension-0.3.0.tgz",
           "size": 26491,
-          "downloadCount": 16,
+          "downloadCount": 17,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0.tgz",
           "createdAt": "2026-12-10T06:56:40Z",
@@ -184,7 +184,7 @@
         {
           "name": "gastivo-freelens-pod-security-extension-0.3.0.tgz.sha256",
           "size": 116,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0.tgz.sha256",
           "createdAt": "2026-12-10T06:56:40Z",
@@ -489,7 +489,7 @@
       "releaseName": "v0.3.0",
       "size": 26491,
       "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0.tgz",
-      "downloadCount": 16,
+      "downloadCount": 17,
       "type": "tar.gz",
       "createdAt": "2026-12-10T06:56:40Z"
     },
@@ -551,7 +551,7 @@
       {
         "name": "gastivo-freelens-pod-security-extension-0.3.0-cdx.json.sha256",
         "size": 121,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0-cdx.json.sha256",
         "createdAt": "2026-12-10T06:56:40Z",
@@ -571,7 +571,7 @@
       {
         "name": "gastivo-freelens-pod-security-extension-0.3.0-spdx.json.sha256",
         "size": 122,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0-spdx.json.sha256",
         "createdAt": "2026-12-10T06:56:40Z",
@@ -581,7 +581,7 @@
       {
         "name": "gastivo-freelens-pod-security-extension-0.3.0.tgz",
         "size": 26491,
-        "downloadCount": 16,
+        "downloadCount": 17,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0.tgz",
         "createdAt": "2026-12-10T06:56:40Z",
@@ -591,7 +591,7 @@
       {
         "name": "gastivo-freelens-pod-security-extension-0.3.0.tgz.sha256",
         "size": 116,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0.tgz.sha256",
         "createdAt": "2026-12-10T06:56:40Z",
@@ -602,5 +602,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-28T00:10:26.196Z"
+  "lastScanned": "2026-12-28T06:11:03.707Z"
 }
