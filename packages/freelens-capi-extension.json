@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-21T23:04:27Z",
   "updatedAt": "2026-11-21T23:11:37Z",
-  "pushedAt": "2026-12-27T20:23:33Z",
+  "pushedAt": "2026-12-27T21:43:58Z",
   "defaultBranch": "main",
   "topics": [
     "capi",
@@ -81,6 +81,7 @@
       "test:integration:real-project": "vitest run --config vitest.integration-real-project.config.ts",
       "test:integration:large": "vitest run --config vitest.integration-large.config.ts",
       "test:integration:machines": "vitest run --config vitest.integration-machines.config.ts",
+      "test:integration:machine-deployments": "vitest run --config vitest.integration-machine-deployments.config.ts",
       "test:integration:machine-pools": "vitest run --config vitest.integration-machine-pools.config.ts",
       "test:integration:control-planes": "vitest run --config vitest.integration-control-planes.config.ts",
       "test:integration:cluster-classes": "vitest run --config vitest.integration-cluster-classes.config.ts",
@@ -163,5 +164,5 @@
   "latestRelease": null,
   "totalReleases": 0,
   "hasTarFiles": false,
-  "lastScanned": "2026-12-27T20:33:13.081Z"
+  "lastScanned": "2026-12-28T00:10:43.269Z"
 }
