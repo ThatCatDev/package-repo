@@ -80,7 +80,7 @@
         {
           "name": "freelens-kuberay-extension-0.1.1.tgz",
           "size": 60764,
-          "downloadCount": 11,
+          "downloadCount": 14,
           "contentType": "application/x-gtar",
           "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.1/freelens-kuberay-extension-0.1.1.tgz",
           "createdAt": "2026-12-26T12:29:23Z",
@@ -175,7 +175,7 @@
       "releaseName": "KubeRay for Freelens v0.1.1",
       "size": 60764,
       "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.1/freelens-kuberay-extension-0.1.1.tgz",
-      "downloadCount": 11,
+      "downloadCount": 14,
       "type": "tar.gz",
       "createdAt": "2026-12-26T12:29:23Z"
     },
@@ -207,7 +207,7 @@
       {
         "name": "freelens-kuberay-extension-0.1.1.tgz",
         "size": 60764,
-        "downloadCount": 11,
+        "downloadCount": 14,
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.1/freelens-kuberay-extension-0.1.1.tgz",
         "createdAt": "2026-12-26T12:29:23Z",
@@ -228,5 +228,5 @@
   },
   "totalReleases": 2,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-28T06:11:11.572Z"
+  "lastScanned": "2026-12-28T16:26:54.910Z"
 }

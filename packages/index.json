@@ -389,8 +389,8 @@
     "repoName": "freelens-k8sfoams-extension",
     "fullName": "adrianhaj/freelens-k8sfoams-extension",
     "description": "Kubernetes resource requests per node and pod, with scheduling simulators, for Freelens",
-    "stars": 4,
-    "updatedAt": "2026-12-22T09:40:49Z",
+    "stars": 5,
+    "updatedAt": "2026-12-28T11:32:52Z",
     "latestVersion": "v0.1.2",
     "hasReleases": true,
     "hasTarFiles": true
@@ -532,8 +532,8 @@
     "repoName": "freelens-pod-security-extension",
     "fullName": "gastivo/freelens-pod-security-extension",
     "description": "Freelens extension that shows whether a Pod meets common security best practices",
-    "stars": 3,
-    "updatedAt": "2026-12-25T12:11:54Z",
+    "stars": 4,
+    "updatedAt": "2026-12-28T11:27:06Z",
     "latestVersion": "v0.3.0",
     "hasReleases": true,
     "hasTarFiles": true

@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-11T21:00:06Z",
   "updatedAt": "2026-11-14T11:36:34Z",
-  "pushedAt": "2026-12-27T23:02:39Z",
+  "pushedAt": "2026-12-28T16:03:04Z",
   "defaultBranch": "main",
   "topics": [
     "external-secrets",
@@ -552,5 +552,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-28T06:11:37.311Z"
+  "lastScanned": "2026-12-28T16:27:20.372Z"
 }

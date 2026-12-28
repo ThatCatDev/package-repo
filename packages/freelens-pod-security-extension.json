@@ -4,12 +4,12 @@
   "fullName": "gastivo/freelens-pod-security-extension",
   "description": "Freelens extension that shows whether a Pod meets common security best practices",
   "homepage": "https://github.com/gastivo/freelens-pod-security-extension",
-  "stars": 3,
+  "stars": 4,
   "forks": 0,
   "language": "TypeScript",
   "createdAt": "2026-12-09T14:47:49Z",
-  "updatedAt": "2026-12-25T12:11:54Z",
-  "pushedAt": "2026-12-23T17:06:13Z",
+  "updatedAt": "2026-12-28T11:27:06Z",
+  "pushedAt": "2026-12-28T06:56:57Z",
   "defaultBranch": "main",
   "topics": [
     "freelens",
@@ -90,20 +90,20 @@
       "@freelensapp/extensions": "2.1.0",
       "@testing-library/dom": "10.4.2",
       "@testing-library/react": "16.3.3",
-      "@types/node": "24.19.4",
+      "@types/node": "24.19.5",
       "@types/react": "19.3.0",
       "@types/react-dom": "19.3.0",
       "@vitejs/plugin-react": "6.3.1",
       "electron": "44.11.5",
       "esbuild": "0.28.2",
-      "jsdom": "31.0.1",
+      "jsdom": "31.3.0",
       "mobx": "7.1.7",
       "mobx-react": "10.0.4",
       "react": "19.3.1",
       "react-dom": "19.3.1",
       "sass-embedded": "1.108.2",
-      "typescript": "7.0.2",
-      "vite": "8.4.1",
+      "typescript": "7.1.2",
+      "vite": "8.4.5",
       "vitest": "5.1.2"
     },
     "keywords": [
@@ -174,7 +174,7 @@
         {
           "name": "gastivo-freelens-pod-security-extension-0.3.0.tgz",
           "size": 26491,
-          "downloadCount": 17,
+          "downloadCount": 26,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0.tgz",
           "createdAt": "2026-12-10T06:56:40Z",
@@ -489,7 +489,7 @@
       "releaseName": "v0.3.0",
       "size": 26491,
       "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0.tgz",
-      "downloadCount": 17,
+      "downloadCount": 26,
       "type": "tar.gz",
       "createdAt": "2026-12-10T06:56:40Z"
     },
@@ -581,7 +581,7 @@
       {
         "name": "gastivo-freelens-pod-security-extension-0.3.0.tgz",
         "size": 26491,
-        "downloadCount": 17,
+        "downloadCount": 26,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/gastivo/freelens-pod-security-extension/releases/download/v0.3.0/gastivo-freelens-pod-security-extension-0.3.0.tgz",
         "createdAt": "2026-12-10T06:56:40Z",
@@ -602,5 +602,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-28T06:11:03.707Z"
+  "lastScanned": "2026-12-28T16:26:43.471Z"
 }
