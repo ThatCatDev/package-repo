@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-05-06T08:04:54Z",
   "updatedAt": "2026-12-25T23:59:06Z",
-  "pushedAt": "2026-12-28T03:28:43Z",
+  "pushedAt": "2026-12-28T18:49:37Z",
   "defaultBranch": "main",
   "topics": [
     "ai",
@@ -175,7 +175,7 @@
         {
           "name": "freelensapp-ai-extension-2.1.0-cdx.json",
           "size": 123163,
-          "downloadCount": 4,
+          "downloadCount": 5,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.1.0/freelensapp-ai-extension-2.1.0-cdx.json",
           "createdAt": "2026-12-26T23:25:20Z",
@@ -195,7 +195,7 @@
         {
           "name": "freelensapp-ai-extension-2.1.0-spdx.json",
           "size": 224558,
-          "downloadCount": 4,
+          "downloadCount": 5,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.1.0/freelensapp-ai-extension-2.1.0-spdx.json",
           "createdAt": "2026-12-26T23:25:20Z",
@@ -215,7 +215,7 @@
         {
           "name": "freelensapp-ai-extension-2.1.0.tgz",
           "size": 2333040,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.1.0/freelensapp-ai-extension-2.1.0.tgz",
           "createdAt": "2026-12-26T23:25:20Z",
@@ -251,7 +251,7 @@
         {
           "name": "freelensapp-ai-extension-2.0.0-cdx.json",
           "size": 123163,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0-cdx.json",
           "createdAt": "2026-12-26T16:49:47Z",
@@ -271,7 +271,7 @@
         {
           "name": "freelensapp-ai-extension-2.0.0-spdx.json",
           "size": 224558,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0-spdx.json",
           "createdAt": "2026-12-26T16:49:47Z",
@@ -291,7 +291,7 @@
         {
           "name": "freelensapp-ai-extension-2.0.0.tgz",
           "size": 2296223,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0.tgz",
           "createdAt": "2026-12-26T16:49:47Z",
@@ -327,7 +327,7 @@
         {
           "name": "freelensapp-ai-extension-1.0.0-spdx.json",
           "size": 204247,
-          "downloadCount": 10,
+          "downloadCount": 11,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v1.0.0/freelensapp-ai-extension-1.0.0-spdx.json",
           "createdAt": "2026-10-29T21:22:39Z",
@@ -383,7 +383,7 @@
         {
           "name": "freelensapp-ai-extension-0.7.1-spdx.json",
           "size": 1940000,
-          "downloadCount": 10,
+          "downloadCount": 11,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.1/freelensapp-ai-extension-0.7.1-spdx.json",
           "createdAt": "2026-09-06T10:07:09Z",
@@ -403,7 +403,7 @@
         {
           "name": "freelensapp-ai-extension-0.7.1.tgz",
           "size": 2306658,
-          "downloadCount": 43,
+          "downloadCount": 44,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.1/freelensapp-ai-extension-0.7.1.tgz",
           "createdAt": "2026-09-06T10:07:09Z",
@@ -439,7 +439,7 @@
         {
           "name": "freelensapp-ai-extension-0.7.0-spdx.json",
           "size": 1940000,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.0/freelensapp-ai-extension-0.7.0-spdx.json",
           "createdAt": "2026-08-27T13:29:47Z",
@@ -459,7 +459,7 @@
         {
           "name": "freelensapp-ai-extension-0.7.0.tgz",
           "size": 2306187,
-          "downloadCount": 10,
+          "downloadCount": 11,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.0/freelensapp-ai-extension-0.7.0.tgz",
           "createdAt": "2026-08-27T13:29:47Z",
@@ -495,7 +495,7 @@
         {
           "name": "freelensapp-ai-extension-0.6.0.tgz",
           "size": 2373681,
-          "downloadCount": 39,
+          "downloadCount": 40,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.6.0/freelensapp-ai-extension-0.6.0.tgz",
           "createdAt": "2026-05-15T17:43:49Z",
@@ -521,7 +521,7 @@
         {
           "name": "freelensapp-ai-extension-0.5.0.tgz",
           "size": 2371835,
-          "downloadCount": 10,
+          "downloadCount": 11,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.5.0/freelensapp-ai-extension-0.5.0.tgz",
           "createdAt": "2026-05-07T18:39:50Z",
@@ -547,7 +547,7 @@
         {
           "name": "freelensapp-ai-extension-0.4.1.tgz",
           "size": 2366502,
-          "downloadCount": 56,
+          "downloadCount": 57,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.4.1/freelensapp-ai-extension-0.4.1.tgz",
           "createdAt": "2025-09-21T16:12:41Z",
@@ -573,7 +573,7 @@
         {
           "name": "freelensapp-ai-extension-0.4.0.tgz",
           "size": 2366346,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.4.0/freelensapp-ai-extension-0.4.0.tgz",
           "createdAt": "2025-09-12T16:41:52Z",
@@ -599,7 +599,7 @@
         {
           "name": "freelensapp-ai-extension-0.2.0.tgz",
           "size": 2361659,
-          "downloadCount": 16,
+          "downloadCount": 17,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.2.0/freelensapp-ai-extension-0.2.0.tgz",
           "createdAt": "2025-08-10T15:55:56Z",
@@ -625,7 +625,7 @@
         {
           "name": "freelensapp-ai-extension-0.1.0.tgz",
           "size": 2361310,
-          "downloadCount": 24,
+          "downloadCount": 25,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.1.0/freelensapp-ai-extension-0.1.0.tgz",
           "createdAt": "2025-07-14T17:01:12Z",
@@ -800,7 +800,7 @@
       "releaseName": "v2.1.0",
       "size": 2333040,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.1.0/freelensapp-ai-extension-2.1.0.tgz",
-      "downloadCount": 6,
+      "downloadCount": 7,
       "type": "tar.gz",
       "createdAt": "2026-12-26T23:25:20Z"
     },
@@ -810,7 +810,7 @@
       "releaseName": "v2.0.0",
       "size": 2296223,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.0.0/freelensapp-ai-extension-2.0.0.tgz",
-      "downloadCount": 6,
+      "downloadCount": 7,
       "type": "tar.gz",
       "createdAt": "2026-12-26T16:49:47Z"
     },
@@ -830,7 +830,7 @@
       "releaseName": "v0.7.1",
       "size": 2306658,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.1/freelensapp-ai-extension-0.7.1.tgz",
-      "downloadCount": 43,
+      "downloadCount": 44,
       "type": "tar.gz",
       "createdAt": "2026-09-06T10:07:09Z"
     },
@@ -840,7 +840,7 @@
       "releaseName": "v0.7.0",
       "size": 2306187,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.7.0/freelensapp-ai-extension-0.7.0.tgz",
-      "downloadCount": 10,
+      "downloadCount": 11,
       "type": "tar.gz",
       "createdAt": "2026-08-27T13:29:47Z"
     },
@@ -850,7 +850,7 @@
       "releaseName": "v0.6.0",
       "size": 2373681,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.6.0/freelensapp-ai-extension-0.6.0.tgz",
-      "downloadCount": 39,
+      "downloadCount": 40,
       "type": "tar.gz",
       "createdAt": "2026-05-15T17:43:49Z"
     },
@@ -860,7 +860,7 @@
       "releaseName": "v0.5.0",
       "size": 2371835,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.5.0/freelensapp-ai-extension-0.5.0.tgz",
-      "downloadCount": 10,
+      "downloadCount": 11,
       "type": "tar.gz",
       "createdAt": "2026-05-07T18:39:50Z"
     },
@@ -870,7 +870,7 @@
       "releaseName": "v0.4.1",
       "size": 2366502,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.4.1/freelensapp-ai-extension-0.4.1.tgz",
-      "downloadCount": 56,
+      "downloadCount": 57,
       "type": "tar.gz",
       "createdAt": "2025-09-21T16:12:41Z"
     },
@@ -880,7 +880,7 @@
       "releaseName": "v0.4.0",
       "size": 2366346,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.4.0/freelensapp-ai-extension-0.4.0.tgz",
-      "downloadCount": 6,
+      "downloadCount": 7,
       "type": "tar.gz",
       "createdAt": "2025-09-12T16:41:52Z"
     },
@@ -890,7 +890,7 @@
       "releaseName": "v0.2.0",
       "size": 2361659,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.2.0/freelensapp-ai-extension-0.2.0.tgz",
-      "downloadCount": 16,
+      "downloadCount": 17,
       "type": "tar.gz",
       "createdAt": "2025-08-10T15:55:56Z"
     },
@@ -900,7 +900,7 @@
       "releaseName": "v0.1.0",
       "size": 2361310,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v0.1.0/freelensapp-ai-extension-0.1.0.tgz",
-      "downloadCount": 24,
+      "downloadCount": 25,
       "type": "tar.gz",
       "createdAt": "2025-07-14T17:01:12Z"
     }
@@ -922,7 +922,7 @@
       {
         "name": "freelensapp-ai-extension-2.1.0-cdx.json",
         "size": 123163,
-        "downloadCount": 4,
+        "downloadCount": 5,
         "contentType": "application/json",
         "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.1.0/freelensapp-ai-extension-2.1.0-cdx.json",
         "createdAt": "2026-12-26T23:25:20Z",
@@ -942,7 +942,7 @@
       {
         "name": "freelensapp-ai-extension-2.1.0-spdx.json",
         "size": 224558,
-        "downloadCount": 4,
+        "downloadCount": 5,
         "contentType": "application/json",
         "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.1.0/freelensapp-ai-extension-2.1.0-spdx.json",
         "createdAt": "2026-12-26T23:25:20Z",
@@ -962,7 +962,7 @@
       {
         "name": "freelensapp-ai-extension-2.1.0.tgz",
         "size": 2333040,
-        "downloadCount": 6,
+        "downloadCount": 7,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.1.0/freelensapp-ai-extension-2.1.0.tgz",
         "createdAt": "2026-12-26T23:25:20Z",
@@ -983,5 +983,5 @@
   },
   "totalReleases": 11,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-28T16:26:26.565Z"
+  "lastScanned": "2026-12-29T00:41:58.595Z"
 }

@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-21T23:04:27Z",
   "updatedAt": "2026-11-21T23:11:37Z",
-  "pushedAt": "2026-12-28T16:04:50Z",
+  "pushedAt": "2026-12-28T21:53:57Z",
   "defaultBranch": "main",
   "topics": [
     "capi",
@@ -90,6 +90,7 @@
       "test:integration:health-checks": "vitest run --config vitest.integration-health-checks.config.ts",
       "test:integration:providers": "vitest run --config vitest.integration-providers.config.ts",
       "test:integration:ip-addresses": "vitest run --config vitest.integration-ip-addresses.config.ts",
+      "test:integration:actions": "vitest run --config vitest.integration-actions.config.ts",
       "test:real-project": "vitest run --config vitest.real-project.config.ts",
       "e2e:cluster:up": "node e2e/scripts/environment.mts up",
       "e2e:cluster:up:definitions": "node e2e/scripts/environment.mts up-definitions",
@@ -125,6 +126,9 @@
       "clean:node_modules": "pnpm dlx shx@0.4.0 rm -rf node_modules",
       "clean:tgz": "pnpm dlx shx@0.4.0 rm -f \"*.tgz\"",
       "clean:all": "pnpm \"/^clean:(?!all\\$)/\""
+    },
+    "dependencies": {
+      "js-yaml": "5.6.1"
     },
     "devDependencies": {
       "@freelensapp/extensions": "2.2.0",
@@ -166,5 +170,5 @@
   "latestRelease": null,
   "totalReleases": 0,
   "hasTarFiles": false,
-  "lastScanned": "2026-12-28T16:27:01.877Z"
+  "lastScanned": "2026-12-29T00:42:39.317Z"
 }
