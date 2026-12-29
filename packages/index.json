@@ -39,7 +39,7 @@
     "description": "Azure AKS cluster connector for Freelens: signs in with Entra ID and lists AKS clusters in the catalog",
     "stars": 0,
     "updatedAt": "2026-12-12T09:19:38Z",
-    "latestVersion": "v0.1.5",
+    "latestVersion": "v0.1.6",
     "hasReleases": true,
     "hasTarFiles": true
   },
@@ -389,8 +389,8 @@
     "repoName": "freelens-k8sfoams-extension",
     "fullName": "adrianhaj/freelens-k8sfoams-extension",
     "description": "Kubernetes resource requests per node and pod, with scheduling simulators, for Freelens",
-    "stars": 5,
-    "updatedAt": "2026-12-28T11:32:52Z",
+    "stars": 6,
+    "updatedAt": "2026-12-29T11:58:10Z",
     "latestVersion": "v0.1.2",
     "hasReleases": true,
     "hasTarFiles": true
@@ -402,7 +402,7 @@
     "description": "Freelens extension for Apache Kafka",
     "stars": 4,
     "updatedAt": "2026-11-07T16:33:36Z",
-    "latestVersion": "v2.0.0",
+    "latestVersion": "v2.0.1",
     "hasReleases": true,
     "hasTarFiles": true
   },
@@ -564,7 +564,7 @@
     "name": "freelens-resource-filter-extension",
     "repoName": "freelens-resource-filter-extension",
     "fullName": "mojish/freelens-resource-filter-extension",
-    "description": "",
+    "description": "Freelens extension: field-based filtering for any Kubernetes resource, including CRDs",
     "stars": 1,
     "updatedAt": "2026-11-04T18:37:39Z",
     "latestVersion": "v0.5.0",

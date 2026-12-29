@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-16T18:27:56Z",
   "updatedAt": "2026-12-12T09:19:38Z",
-  "pushedAt": "2026-12-23T03:50:57Z",
+  "pushedAt": "2026-12-29T12:07:36Z",
   "defaultBranch": "main",
   "topics": [
     "aks",
@@ -33,7 +33,7 @@
   },
   "packageJson": {
     "name": "freelens-aks-extension",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "description": "Azure AKS cluster connector for Freelens: signs in with Entra ID and lists AKS clusters in the catalog",
     "repository": {
       "type": "git",
@@ -128,6 +128,42 @@
   },
   "releases": [
     {
+      "id": 502207301,
+      "tagName": "v0.1.6",
+      "name": "v0.1.6",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-29T10:17:54Z",
+      "publishedAt": "2026-12-29T10:18:32Z",
+      "body": "Install in Freelens: Extensions, enter the path to the downloaded `freelens-aks-extension-0.1.6.tgz`, Install. Tested on macOS and Linux; Windows is not tested yet.\n\n## What's Changed\n* ci: Bump jdx/mise-action from 5.6.0 to 5.6.2 by @dependabot[bot] in https://github.com/eyescreamxd/freelens-aks-extension/pull/12\n* ci: let no dependency update merge without review or a waiting time by @eyescreamxd in https://github.com/eyescreamxd/freelens-aks-extension/pull/13\n* feat: say why a cluster's API server does not answer (0.1.6) by @eyescreamxd in https://github.com/eyescreamxd/freelens-aks-extension/pull/15\n\n\n**Full Changelog**: https://github.com/eyescreamxd/freelens-aks-extension/compare/v0.1.5...v0.1.6",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelens-aks-extension-0.1.6.tgz",
+          "size": 682893,
+          "downloadCount": 2,
+          "contentType": "application/x-gtar",
+          "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.6/freelens-aks-extension-0.1.6.tgz",
+          "createdAt": "2026-12-29T10:18:31Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelens-aks-extension-0.1.6.tgz.sha256",
+          "size": 99,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.6/freelens-aks-extension-0.1.6.tgz.sha256",
+          "createdAt": "2026-12-29T10:18:31Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
+    {
       "id": 486398759,
       "tagName": "v0.1.5",
       "name": "v0.1.5",
@@ -144,7 +180,7 @@
         {
           "name": "freelens-aks-extension-0.1.5.tgz",
           "size": 679263,
-          "downloadCount": 5,
+          "downloadCount": 6,
           "contentType": "application/x-gtar",
           "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.5/freelens-aks-extension-0.1.5.tgz",
           "createdAt": "2026-12-17T13:15:23Z",
@@ -238,6 +274,13 @@
   ],
   "tags": [
     {
+      "name": "v0.1.6",
+      "commitSha": "143ff75201ece95702e24402f997868ab4706d9b",
+      "commitUrl": "https://api.github.com/repos/eyescreamxd/freelens-aks-extension/commits/143ff75201ece95702e24402f997868ab4706d9b",
+      "zipballUrl": "https://api.github.com/repos/eyescreamxd/freelens-aks-extension/zipball/refs/tags/v0.1.6",
+      "tarballUrl": "https://api.github.com/repos/eyescreamxd/freelens-aks-extension/tarball/refs/tags/v0.1.6"
+    },
+    {
       "name": "v0.1.5",
       "commitSha": "53b3364402213376541c964b9bcdcc31400fcd79",
       "commitUrl": "https://api.github.com/repos/eyescreamxd/freelens-aks-extension/commits/53b3364402213376541c964b9bcdcc31400fcd79",
@@ -282,6 +325,13 @@
   ],
   "versionHistory": [
     {
+      "version": "v0.1.6",
+      "name": "v0.1.6",
+      "publishedAt": "2026-12-29T10:18:32Z",
+      "isPrerelease": false,
+      "notes": "Install in Freelens: Extensions, enter the path to the downloaded `freelens-aks-extension-0.1.6.tgz`, Install. Tested on macOS and Linux; Windows is not tested yet.\n\n## What's Changed\n* ci: Bump jdx/mise-action from 5.6.0 to 5.6.2 by @dependabot[bot] in https://github.com/eyescreamxd/freelens-aks-extension/pull/12\n* ci: let no dependency update merge without review or a waiting time by @eyescreamxd in https://github.com/eyescreamxd/freelens-aks-extension/pull/13\n* feat: say why a cluster's API server does not answer (0.1.6) by @eyescreamxd in https://github.com/eyescreamxd/freelens-aks-extension/pull/15\n\n\n**Full Changelog**: https://github.com/eyescreamxd/freelens-aks-extension/compare/v0.1.5...v0.1.6"
+    },
+    {
       "version": "v0.1.5",
       "name": "v0.1.5",
       "publishedAt": "2026-12-17T13:15:23Z",
@@ -305,12 +355,22 @@
   ],
   "tarFiles": [
     {
+      "filename": "freelens-aks-extension-0.1.6.tgz",
+      "releaseTag": "v0.1.6",
+      "releaseName": "v0.1.6",
+      "size": 682893,
+      "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.6/freelens-aks-extension-0.1.6.tgz",
+      "downloadCount": 2,
+      "type": "tar.gz",
+      "createdAt": "2026-12-29T10:18:31Z"
+    },
+    {
       "filename": "freelens-aks-extension-0.1.5.tgz",
       "releaseTag": "v0.1.5",
       "releaseName": "v0.1.5",
       "size": 679263,
       "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.5/freelens-aks-extension-0.1.5.tgz",
-      "downloadCount": 5,
+      "downloadCount": 6,
       "type": "tar.gz",
       "createdAt": "2026-12-17T13:15:23Z"
     },
@@ -336,42 +396,42 @@
     }
   ],
   "latestRelease": {
-    "id": 486398759,
-    "tagName": "v0.1.5",
-    "name": "v0.1.5",
+    "id": 502207301,
+    "tagName": "v0.1.6",
+    "name": "v0.1.6",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-12-17T13:14:53Z",
-    "publishedAt": "2026-12-17T13:15:23Z",
-    "body": "Install in Freelens: Extensions, enter the path to the downloaded `freelens-aks-extension-0.1.5.tgz`, Install. Tested on macOS and Linux; Windows is not tested yet.\n\n## What's Changed\n* ci: Bump semver from 7.8.5 to 7.8.6 by @dependabot[bot] in https://github.com/eyescreamxd/freelens-aks-extension/pull/10\n* feat: show why a cluster cannot connect, and the recent events (0.1.5) by @eyescreamxd in https://github.com/eyescreamxd/freelens-aks-extension/pull/11\n\n\n**Full Changelog**: https://github.com/eyescreamxd/freelens-aks-extension/compare/v0.1.4...v0.1.5",
+    "createdAt": "2026-12-29T10:17:54Z",
+    "publishedAt": "2026-12-29T10:18:32Z",
+    "body": "Install in Freelens: Extensions, enter the path to the downloaded `freelens-aks-extension-0.1.6.tgz`, Install. Tested on macOS and Linux; Windows is not tested yet.\n\n## What's Changed\n* ci: Bump jdx/mise-action from 5.6.0 to 5.6.2 by @dependabot[bot] in https://github.com/eyescreamxd/freelens-aks-extension/pull/12\n* ci: let no dependency update merge without review or a waiting time by @eyescreamxd in https://github.com/eyescreamxd/freelens-aks-extension/pull/13\n* feat: say why a cluster's API server does not answer (0.1.6) by @eyescreamxd in https://github.com/eyescreamxd/freelens-aks-extension/pull/15\n\n\n**Full Changelog**: https://github.com/eyescreamxd/freelens-aks-extension/compare/v0.1.5...v0.1.6",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelens-aks-extension-0.1.5.tgz",
-        "size": 679263,
-        "downloadCount": 5,
+        "name": "freelens-aks-extension-0.1.6.tgz",
+        "size": 682893,
+        "downloadCount": 2,
         "contentType": "application/x-gtar",
-        "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.5/freelens-aks-extension-0.1.5.tgz",
-        "createdAt": "2026-12-17T13:15:23Z",
+        "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.6/freelens-aks-extension-0.1.6.tgz",
+        "createdAt": "2026-12-29T10:18:31Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelens-aks-extension-0.1.5.tgz.sha256",
+        "name": "freelens-aks-extension-0.1.6.tgz.sha256",
         "size": 99,
-        "downloadCount": 5,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.5/freelens-aks-extension-0.1.5.tgz.sha256",
-        "createdAt": "2026-12-17T13:15:23Z",
+        "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.6/freelens-aks-extension-0.1.6.tgz.sha256",
+        "createdAt": "2026-12-29T10:18:31Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 3,
+  "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-29T07:41:15.259Z"
+  "lastScanned": "2026-12-29T15:57:46.916Z"
 }

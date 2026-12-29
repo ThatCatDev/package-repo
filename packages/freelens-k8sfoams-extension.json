@@ -4,11 +4,11 @@
   "fullName": "adrianhaj/freelens-k8sfoams-extension",
   "description": "Kubernetes resource requests per node and pod, with scheduling simulators, for Freelens",
   "homepage": "https://adrianhaj.github.io/freelens-k8sfoams-extension/",
-  "stars": 5,
+  "stars": 6,
   "forks": 0,
   "language": "JavaScript",
   "createdAt": "2026-12-22T06:59:11Z",
-  "updatedAt": "2026-12-28T11:32:52Z",
+  "updatedAt": "2026-12-29T11:58:10Z",
   "pushedAt": "2026-12-23T07:29:57Z",
   "defaultBranch": "main",
   "topics": [
@@ -350,5 +350,5 @@
   },
   "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-29T07:40:48.675Z"
+  "lastScanned": "2026-12-29T15:57:23.634Z"
 }
