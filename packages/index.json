@@ -564,7 +564,7 @@
     "name": "freelens-resource-filter-extension",
     "repoName": "freelens-resource-filter-extension",
     "fullName": "mojish/freelens-resource-filter-extension",
-    "description": "Freelens extension: field-based filtering for any Kubernetes resource, including CRDs",
+    "description": "",
     "stars": 1,
     "updatedAt": "2026-11-04T18:37:39Z",
     "latestVersion": "v0.5.0",
