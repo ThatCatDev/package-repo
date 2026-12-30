@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-09-05T18:44:25Z",
   "updatedAt": "2026-11-07T16:33:36Z",
-  "pushedAt": "2026-12-29T15:35:37Z",
+  "pushedAt": "2026-12-29T23:43:28Z",
   "defaultBranch": "main",
   "topics": [
     "apache-kafka",
@@ -210,7 +210,7 @@
         {
           "name": "freelensapp-kafka-extension-2.0.1-spdx.json",
           "size": 244027,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/json",
           "downloadUrl": "https://github.com/freelensapp/freelens-kafka-extension/releases/download/v2.0.1/freelensapp-kafka-extension-2.0.1-spdx.json",
           "createdAt": "2026-12-29T15:36:19Z",
@@ -220,7 +220,7 @@
         {
           "name": "freelensapp-kafka-extension-2.0.1-spdx.json.sha256",
           "size": 110,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-kafka-extension/releases/download/v2.0.1/freelensapp-kafka-extension-2.0.1-spdx.json.sha256",
           "createdAt": "2026-12-29T15:36:19Z",
@@ -230,7 +230,7 @@
         {
           "name": "freelensapp-kafka-extension-2.0.1.tgz",
           "size": 1481370,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-kafka-extension/releases/download/v2.0.1/freelensapp-kafka-extension-2.0.1.tgz",
           "createdAt": "2026-12-29T15:36:19Z",
@@ -240,7 +240,7 @@
         {
           "name": "freelensapp-kafka-extension-2.0.1.tgz.sha256",
           "size": 104,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-kafka-extension/releases/download/v2.0.1/freelensapp-kafka-extension-2.0.1.tgz.sha256",
           "createdAt": "2026-12-29T15:36:19Z",
@@ -745,7 +745,7 @@
       "releaseName": "v2.0.1",
       "size": 1481370,
       "downloadUrl": "https://github.com/freelensapp/freelens-kafka-extension/releases/download/v2.0.1/freelensapp-kafka-extension-2.0.1.tgz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "type": "tar.gz",
       "createdAt": "2026-12-29T15:36:19Z"
     },
@@ -877,7 +877,7 @@
       {
         "name": "freelensapp-kafka-extension-2.0.1-spdx.json",
         "size": 244027,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/json",
         "downloadUrl": "https://github.com/freelensapp/freelens-kafka-extension/releases/download/v2.0.1/freelensapp-kafka-extension-2.0.1-spdx.json",
         "createdAt": "2026-12-29T15:36:19Z",
@@ -887,7 +887,7 @@
       {
         "name": "freelensapp-kafka-extension-2.0.1-spdx.json.sha256",
         "size": 110,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-kafka-extension/releases/download/v2.0.1/freelensapp-kafka-extension-2.0.1-spdx.json.sha256",
         "createdAt": "2026-12-29T15:36:19Z",
@@ -897,7 +897,7 @@
       {
         "name": "freelensapp-kafka-extension-2.0.1.tgz",
         "size": 1481370,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-kafka-extension/releases/download/v2.0.1/freelensapp-kafka-extension-2.0.1.tgz",
         "createdAt": "2026-12-29T15:36:19Z",
@@ -907,7 +907,7 @@
       {
         "name": "freelensapp-kafka-extension-2.0.1.tgz.sha256",
         "size": 104,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-kafka-extension/releases/download/v2.0.1/freelensapp-kafka-extension-2.0.1.tgz.sha256",
         "createdAt": "2026-12-29T15:36:19Z",
@@ -918,5 +918,5 @@
   },
   "totalReleases": 12,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-29T21:59:40.299Z"
+  "lastScanned": "2026-12-30T02:29:36.823Z"
 }
