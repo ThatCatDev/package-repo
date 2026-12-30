@@ -144,7 +144,7 @@
         {
           "name": "freelens-aks-extension-0.1.6.tgz",
           "size": 682893,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/x-gtar",
           "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.6/freelens-aks-extension-0.1.6.tgz",
           "createdAt": "2026-12-29T10:18:31Z",
@@ -154,7 +154,7 @@
         {
           "name": "freelens-aks-extension-0.1.6.tgz.sha256",
           "size": 99,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.6/freelens-aks-extension-0.1.6.tgz.sha256",
           "createdAt": "2026-12-29T10:18:31Z",
@@ -360,7 +360,7 @@
       "releaseName": "v0.1.6",
       "size": 682893,
       "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.6/freelens-aks-extension-0.1.6.tgz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "type": "tar.gz",
       "createdAt": "2026-12-29T10:18:31Z"
     },
@@ -412,7 +412,7 @@
       {
         "name": "freelens-aks-extension-0.1.6.tgz",
         "size": 682893,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.6/freelens-aks-extension-0.1.6.tgz",
         "createdAt": "2026-12-29T10:18:31Z",
@@ -422,7 +422,7 @@
       {
         "name": "freelens-aks-extension-0.1.6.tgz.sha256",
         "size": 99,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/eyescreamxd/freelens-aks-extension/releases/download/v0.1.6/freelens-aks-extension-0.1.6.tgz.sha256",
         "createdAt": "2026-12-29T10:18:31Z",
@@ -433,5 +433,5 @@
   },
   "totalReleases": 4,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-30T02:29:58.943Z"
+  "lastScanned": "2026-12-30T09:43:49.129Z"
 }
