@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-09-18T13:53:42Z",
   "updatedAt": "2026-12-20T02:29:28Z",
-  "pushedAt": "2026-12-30T13:47:16Z",
+  "pushedAt": "2026-12-30T19:15:43Z",
   "defaultBranch": "main",
   "topics": [
     "cloudnativepg",
@@ -452,5 +452,5 @@
   },
   "totalReleases": 3,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-30T17:18:08.922Z"
+  "lastScanned": "2026-12-30T22:47:57.024Z"
 }
