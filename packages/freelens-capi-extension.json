@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-21T23:04:27Z",
   "updatedAt": "2026-11-21T23:11:37Z",
-  "pushedAt": "2026-12-30T09:28:59Z",
+  "pushedAt": "2026-12-30T17:13:30Z",
   "defaultBranch": "main",
   "topics": [
     "capi",
@@ -75,6 +75,7 @@
       "knip:check": "pnpm \"/^knip:(?!check\\$)/\"",
       "knip:development": "pnpm knip",
       "knip:production": "pnpm knip --production --strict",
+      "package:check": "vitest run --config vitest.package.config.ts",
       "test": "pnpm test:unit",
       "test:unit": "vitest run",
       "test:integration": "vitest run --config vitest.integration.config.ts",
@@ -92,6 +93,7 @@
       "test:integration:ip-addresses": "vitest run --config vitest.integration-ip-addresses.config.ts",
       "test:integration:actions": "vitest run --config vitest.integration-actions.config.ts",
       "test:real-project": "vitest run --config vitest.real-project.config.ts",
+      "test:long": "node e2e/scripts/long-suite.mts",
       "e2e:cluster:up": "node e2e/scripts/environment.mts up",
       "e2e:cluster:up:definitions": "node e2e/scripts/environment.mts up-definitions",
       "e2e:cluster:up:kamaji": "node e2e/scripts/environment.mts up-kamaji",
@@ -161,7 +163,7 @@
       "capi",
       "kubernetes"
     ],
-    "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0"
+    "packageManager": "pnpm@12.30.1"
   },
   "releases": [],
   "tags": [],
@@ -170,5 +172,5 @@
   "latestRelease": null,
   "totalReleases": 0,
   "hasTarFiles": false,
-  "lastScanned": "2026-12-30T09:43:43.539Z"
+  "lastScanned": "2026-12-30T17:18:31.847Z"
 }

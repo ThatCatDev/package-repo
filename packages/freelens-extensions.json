@@ -1,69 +1,164 @@
 {
   "name": "freelens-extensions",
   "repoName": "freelens-extensions",
-  "fullName": "maytanthegeek/freelens-extensions",
-  "description": "Monorepo of Freelens extensions and shared tooling.",
-  "homepage": "https://github.com/maytanthegeek/freelens-extensions",
+  "fullName": "sphr2k/freelens-extensions",
+  "description": "FreeLens extensions and a combined marketplace index",
+  "homepage": "https://github.com/sphr2k/freelens-extensions",
   "stars": 0,
   "forks": 0,
-  "language": "TypeScript",
-  "createdAt": "2026-06-03T12:52:24Z",
-  "updatedAt": "2026-06-03T14:16:57Z",
-  "pushedAt": "2026-06-03T14:04:41Z",
+  "language": "JavaScript",
+  "createdAt": "2026-12-30T14:43:45Z",
+  "updatedAt": "2026-12-30T14:44:53Z",
+  "pushedAt": "2026-12-30T17:05:35Z",
   "defaultBranch": "main",
   "topics": [],
   "license": null,
   "owner": {
-    "login": "maytanthegeek",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/10925493?v=4",
-    "url": "https://github.com/maytanthegeek"
+    "login": "sphr2k",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/1213706?v=4",
+    "url": "https://github.com/sphr2k"
   },
   "repository": {
-    "url": "https://github.com/maytanthegeek/freelens-extensions",
-    "cloneUrl": "https://github.com/maytanthegeek/freelens-extensions.git",
-    "sshUrl": "git@github.com:maytanthegeek/freelens-extensions.git"
+    "url": "https://github.com/sphr2k/freelens-extensions",
+    "cloneUrl": "https://github.com/sphr2k/freelens-extensions.git",
+    "sshUrl": "git@github.com:sphr2k/freelens-extensions.git"
   },
-  "packageJson": {
-    "name": "freelens-extensions",
-    "version": "0.0.0",
-    "private": true,
-    "description": "Monorepo of Freelens extensions and shared tooling.",
-    "license": "MIT",
-    "workspaces": {
-      "packages": [
-        "packages/*"
-      ],
-      "catalog": {
-        "@freelensapp/extensions": "^1.9.0",
-        "react": "^17.0.2",
-        "react-dom": "^17.0.2",
-        "@types/react": "^17.0.83",
-        "mobx": "^6.15.0",
-        "mobx-react": "^7.6.0"
-      }
+  "packageJson": null,
+  "releases": [
+    {
+      "id": 504247413,
+      "tagName": "restart-window-v0.2.0",
+      "name": "Restart Window 0.2.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-30T17:05:15Z",
+      "publishedAt": "2026-12-30T17:05:33Z",
+      "body": "FreeLens 2.x extension. Hides old restart outlines after a configurable interval (default 24 hours). Install from the marketplace or download the attached archive.",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelens-restart-window-0.2.0.tgz",
+          "size": 3958,
+          "downloadCount": 2,
+          "contentType": "application/x-gtar",
+          "downloadUrl": "https://github.com/sphr2k/freelens-extensions/releases/download/restart-window-v0.2.0/freelens-restart-window-0.2.0.tgz",
+          "createdAt": "2026-12-30T17:05:31Z",
+          "isTarGz": true,
+          "isTar": false
+        }
+      ]
     },
-    "scripts": {
-      "build": "bun run --filter '*' --parallel --if-present build",
-      "type-check": "bun run --filter '*' --parallel --if-present type-check",
-      "clean": "bun run --filter '*' --parallel --if-present clean",
-      "lint": "biome lint",
-      "format": "biome format --write",
-      "check": "biome check --write",
-      "prepare": "git config core.hooksPath .githooks"
-    },
-    "devDependencies": {
-      "@biomejs/biome": "2.4.16",
-      "@types/bun": "^1.1.0",
-      "@types/node": "^22.0.0",
-      "typescript": "^5.6.0"
+    {
+      "id": 504160880,
+      "tagName": "restart-window-v0.1.1",
+      "name": "Restart Window 0.1.1",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2026-12-30T15:54:04Z",
+      "publishedAt": "2026-12-30T15:54:23Z",
+      "body": "FreeLens 2.x extension. Hides old restart outlines after 24 hours of continuous container uptime. Install from the marketplace or download the attached archive.",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelens-restart-window-0.1.1.tgz",
+          "size": 2429,
+          "downloadCount": 2,
+          "contentType": "application/x-gtar",
+          "downloadUrl": "https://github.com/sphr2k/freelens-extensions/releases/download/restart-window-v0.1.1/freelens-restart-window-0.1.1.tgz",
+          "createdAt": "2026-12-30T15:54:22Z",
+          "isTarGz": true,
+          "isTar": false
+        }
+      ]
     }
+  ],
+  "tags": [
+    {
+      "name": "restart-window-v0.2.0",
+      "commitSha": "928ac775885b8cdb792b257aa49d78dbe23d364e",
+      "commitUrl": "https://api.github.com/repos/sphr2k/freelens-extensions/commits/928ac775885b8cdb792b257aa49d78dbe23d364e",
+      "zipballUrl": "https://api.github.com/repos/sphr2k/freelens-extensions/zipball/refs/tags/restart-window-v0.2.0",
+      "tarballUrl": "https://api.github.com/repos/sphr2k/freelens-extensions/tarball/refs/tags/restart-window-v0.2.0"
+    },
+    {
+      "name": "restart-window-v0.1.1",
+      "commitSha": "e2f759aacd5500830b62cde4ab95c011f667657a",
+      "commitUrl": "https://api.github.com/repos/sphr2k/freelens-extensions/commits/e2f759aacd5500830b62cde4ab95c011f667657a",
+      "zipballUrl": "https://api.github.com/repos/sphr2k/freelens-extensions/zipball/refs/tags/restart-window-v0.1.1",
+      "tarballUrl": "https://api.github.com/repos/sphr2k/freelens-extensions/tarball/refs/tags/restart-window-v0.1.1"
+    }
+  ],
+  "versionHistory": [
+    {
+      "version": "restart-window-v0.2.0",
+      "name": "Restart Window 0.2.0",
+      "publishedAt": "2026-12-30T17:05:33Z",
+      "isPrerelease": false,
+      "notes": "FreeLens 2.x extension. Hides old restart outlines after a configurable interval (default 24 hours). Install from the marketplace or download the attached archive."
+    },
+    {
+      "version": "restart-window-v0.1.1",
+      "name": "Restart Window 0.1.1",
+      "publishedAt": "2026-12-30T15:54:23Z",
+      "isPrerelease": false,
+      "notes": "FreeLens 2.x extension. Hides old restart outlines after 24 hours of continuous container uptime. Install from the marketplace or download the attached archive."
+    }
+  ],
+  "tarFiles": [
+    {
+      "filename": "freelens-restart-window-0.2.0.tgz",
+      "releaseTag": "restart-window-v0.2.0",
+      "releaseName": "Restart Window 0.2.0",
+      "size": 3958,
+      "downloadUrl": "https://github.com/sphr2k/freelens-extensions/releases/download/restart-window-v0.2.0/freelens-restart-window-0.2.0.tgz",
+      "downloadCount": 2,
+      "type": "tar.gz",
+      "createdAt": "2026-12-30T17:05:31Z"
+    },
+    {
+      "filename": "freelens-restart-window-0.1.1.tgz",
+      "releaseTag": "restart-window-v0.1.1",
+      "releaseName": "Restart Window 0.1.1",
+      "size": 2429,
+      "downloadUrl": "https://github.com/sphr2k/freelens-extensions/releases/download/restart-window-v0.1.1/freelens-restart-window-0.1.1.tgz",
+      "downloadCount": 2,
+      "type": "tar.gz",
+      "createdAt": "2026-12-30T15:54:22Z"
+    }
+  ],
+  "latestRelease": {
+    "id": 504247413,
+    "tagName": "restart-window-v0.2.0",
+    "name": "Restart Window 0.2.0",
+    "draft": false,
+    "prerelease": false,
+    "createdAt": "2026-12-30T17:05:15Z",
+    "publishedAt": "2026-12-30T17:05:33Z",
+    "body": "FreeLens 2.x extension. Hides old restart outlines after a configurable interval (default 24 hours). Install from the marketplace or download the attached archive.",
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+    },
+    "assets": [
+      {
+        "name": "freelens-restart-window-0.2.0.tgz",
+        "size": 3958,
+        "downloadCount": 2,
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/sphr2k/freelens-extensions/releases/download/restart-window-v0.2.0/freelens-restart-window-0.2.0.tgz",
+        "createdAt": "2026-12-30T17:05:31Z",
+        "isTarGz": true,
+        "isTar": false
+      }
+    ]
   },
-  "releases": [],
-  "tags": [],
-  "versionHistory": [],
-  "tarFiles": [],
-  "latestRelease": null,
-  "totalReleases": 0,
-  "hasTarFiles": false,
-  "lastScanned": "2026-12-30T09:43:35.724Z"
+  "totalReleases": 2,
+  "hasTarFiles": true,
+  "lastScanned": "2026-12-30T17:18:24.861Z"
 }

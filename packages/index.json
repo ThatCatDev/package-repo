@@ -255,13 +255,13 @@
   {
     "name": "freelens-extensions",
     "repoName": "freelens-extensions",
-    "fullName": "maytanthegeek/freelens-extensions",
-    "description": "Monorepo of Freelens extensions and shared tooling.",
+    "fullName": "sphr2k/freelens-extensions",
+    "description": "FreeLens extensions and a combined marketplace index",
     "stars": 0,
-    "updatedAt": "2026-06-03T14:16:57Z",
-    "latestVersion": "0.0.0",
-    "hasReleases": false,
-    "hasTarFiles": false
+    "updatedAt": "2026-12-30T14:44:53Z",
+    "latestVersion": "restart-window-v0.2.0",
+    "hasReleases": true,
+    "hasTarFiles": true
   },
   {
     "name": "freelens-externalsecrets-extension",

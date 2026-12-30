@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-05-13T15:46:23Z",
   "updatedAt": "2026-12-21T17:18:10Z",
-  "pushedAt": "2026-12-28T16:31:43Z",
+  "pushedAt": "2026-12-30T15:38:16Z",
   "defaultBranch": "main",
   "topics": [
     "fluxcd",
@@ -552,7 +552,7 @@
         {
           "name": "freelensapp-fluxcd-extension-5.2.2.tgz",
           "size": 288857,
-          "downloadCount": 97,
+          "downloadCount": 98,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v5.2.2/freelensapp-fluxcd-extension-5.2.2.tgz",
           "createdAt": "2026-02-11T18:26:05Z",
@@ -1155,7 +1155,7 @@
       "releaseName": "v5.2.2",
       "size": 288857,
       "downloadUrl": "https://github.com/freelensapp/freelens-fluxcd-extension/releases/download/v5.2.2/freelensapp-fluxcd-extension-5.2.2.tgz",
-      "downloadCount": 97,
+      "downloadCount": 98,
       "type": "tar.gz",
       "createdAt": "2026-02-11T18:26:05Z"
     },
@@ -1338,5 +1338,5 @@
   },
   "totalReleases": 18,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-30T09:43:04.788Z"
+  "lastScanned": "2026-12-30T17:17:57.663Z"
 }

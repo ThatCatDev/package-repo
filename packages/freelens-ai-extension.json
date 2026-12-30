@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-05-06T08:04:54Z",
   "updatedAt": "2026-12-25T23:59:06Z",
-  "pushedAt": "2026-12-30T07:34:18Z",
+  "pushedAt": "2026-12-30T13:44:11Z",
   "defaultBranch": "main",
   "topics": [
     "ai",
@@ -215,7 +215,7 @@
         {
           "name": "freelensapp-ai-extension-2.1.0.tgz",
           "size": 2333040,
-          "downloadCount": 8,
+          "downloadCount": 9,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.1.0/freelensapp-ai-extension-2.1.0.tgz",
           "createdAt": "2026-12-26T23:25:20Z",
@@ -800,7 +800,7 @@
       "releaseName": "v2.1.0",
       "size": 2333040,
       "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.1.0/freelensapp-ai-extension-2.1.0.tgz",
-      "downloadCount": 8,
+      "downloadCount": 9,
       "type": "tar.gz",
       "createdAt": "2026-12-26T23:25:20Z"
     },
@@ -962,7 +962,7 @@
       {
         "name": "freelensapp-ai-extension-2.1.0.tgz",
         "size": 2333040,
-        "downloadCount": 8,
+        "downloadCount": 9,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/freelensapp/freelens-ai-extension/releases/download/v2.1.0/freelensapp-ai-extension-2.1.0.tgz",
         "createdAt": "2026-12-26T23:25:20Z",
@@ -983,5 +983,5 @@
   },
   "totalReleases": 11,
   "hasTarFiles": true,
-  "lastScanned": "2026-12-30T09:43:05.964Z"
+  "lastScanned": "2026-12-30T17:17:58.606Z"
 }
