@@ -61,9 +61,9 @@
     "description": "Freelens extension for Cluster API",
     "stars": 1,
     "updatedAt": "2026-11-21T23:11:37Z",
-    "latestVersion": "1.0.0-0",
-    "hasReleases": false,
-    "hasTarFiles": false
+    "latestVersion": "v1.0.0-1",
+    "hasReleases": true,
+    "hasTarFiles": true
   },
   {
     "name": "@freelensapp/cert-manager-extension",

@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-21T23:04:27Z",
   "updatedAt": "2026-11-21T23:11:37Z",
-  "pushedAt": "2026-12-31T17:43:47Z",
+  "pushedAt": "2026-12-31T22:12:23Z",
   "defaultBranch": "main",
   "topics": [
     "capi",
@@ -31,7 +31,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/capi-extension",
-    "version": "1.0.0-0",
+    "version": "1.0.0-1",
     "description": "Freelens extension for Cluster API",
     "repository": {
       "type": "git",
@@ -168,12 +168,116 @@
     ],
     "packageManager": "pnpm@12.30.1"
   },
-  "releases": [],
-  "tags": [],
-  "versionHistory": [],
-  "tarFiles": [],
+  "releases": [
+    {
+      "id": 505735609,
+      "tagName": "v1.0.0-1",
+      "name": "v1.0.0-1",
+      "draft": false,
+      "prerelease": true,
+      "createdAt": "2026-12-31T19:01:11Z",
+      "publishedAt": "2026-12-31T19:02:11Z",
+      "body": "The first package of the Freelens extension for Cluster API, to try the way that the release will take: the tag, the package on npm and the files of this release. It has every view and every action, and is not the release. Do not count on it for your work: `1.0.0` replaces it.\n\nIt needs Freelens 2.2.0 or a later 2.x release and a management cluster that serves Cluster API at `v1beta2`, which it does from v1.11.\n\nTo try it, enter `@freelensapp/capi-extension@1.0.0-1` on the Extensions page of Freelens.\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-capi-extension-1.0.0-1-cdx.json",
+          "size": 129816,
+          "downloadCount": 4,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-1/freelensapp-capi-extension-1.0.0-1-cdx.json",
+          "createdAt": "2026-12-31T19:02:13Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-capi-extension-1.0.0-1-cdx.json.sha256",
+          "size": 110,
+          "downloadCount": 4,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-1/freelensapp-capi-extension-1.0.0-1-cdx.json.sha256",
+          "createdAt": "2026-12-31T19:02:13Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-capi-extension-1.0.0-1-spdx.json",
+          "size": 237103,
+          "downloadCount": 4,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-1/freelensapp-capi-extension-1.0.0-1-spdx.json",
+          "createdAt": "2026-12-31T19:02:13Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-capi-extension-1.0.0-1-spdx.json.sha256",
+          "size": 111,
+          "downloadCount": 4,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-1/freelensapp-capi-extension-1.0.0-1-spdx.json.sha256",
+          "createdAt": "2026-12-31T19:02:13Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-capi-extension-1.0.0-1.tgz",
+          "size": 1997938,
+          "downloadCount": 4,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-1/freelensapp-capi-extension-1.0.0-1.tgz",
+          "createdAt": "2026-12-31T19:02:13Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-capi-extension-1.0.0-1.tgz.sha256",
+          "size": 105,
+          "downloadCount": 4,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-1/freelensapp-capi-extension-1.0.0-1.tgz.sha256",
+          "createdAt": "2026-12-31T19:02:13Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "name": "v1.0.0-1",
+      "commitSha": "eaab84d11b7e197ab26698433bbca827ca129306",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-capi-extension/commits/eaab84d11b7e197ab26698433bbca827ca129306",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-capi-extension/zipball/refs/tags/v1.0.0-1",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-capi-extension/tarball/refs/tags/v1.0.0-1"
+    }
+  ],
+  "versionHistory": [
+    {
+      "version": "v1.0.0-1",
+      "name": "v1.0.0-1",
+      "publishedAt": "2026-12-31T19:02:11Z",
+      "isPrerelease": true,
+      "notes": "The first package of the Freelens extension for Cluster API, to try the way that the release will take: the tag, the package on npm and the files of this release. It has every view and every action, and is not the release. Do not count on it for your work: `1.0.0` replaces it.\n\nIt needs Freelens 2.2.0 or a later 2.x release and a management cluster that serves Cluster API at `v1beta2`, which it does from v1.11.\n\nTo try it, enter `@freelensapp/capi-extension@1.0.0-1` on the Extensions page of Freelens.\n"
+    }
+  ],
+  "tarFiles": [
+    {
+      "filename": "freelensapp-capi-extension-1.0.0-1.tgz",
+      "releaseTag": "v1.0.0-1",
+      "releaseName": "v1.0.0-1",
+      "size": 1997938,
+      "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-1/freelensapp-capi-extension-1.0.0-1.tgz",
+      "downloadCount": 4,
+      "type": "tar.gz",
+      "createdAt": "2026-12-31T19:02:13Z"
+    }
+  ],
   "latestRelease": null,
-  "totalReleases": 0,
-  "hasTarFiles": false,
-  "lastScanned": "2026-12-31T18:07:42.505Z"
+  "totalReleases": 1,
+  "hasTarFiles": true,
+  "lastScanned": "2026-12-31T23:28:28.156Z"
 }
