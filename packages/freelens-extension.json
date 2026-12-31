@@ -1,0 +1,128 @@
+{
+  "name": "@net-benchmark/freelens-extension",
+  "repoName": "freelens-extension",
+  "fullName": "net-benchmark/freelens-extension",
+  "description": "Benchmark the routes of an Ingress from Freelens, with net-benchmark",
+  "homepage": "https://github.com/net-benchmark/freelens-extension",
+  "stars": 0,
+  "forks": 0,
+  "language": "TypeScript",
+  "createdAt": "2026-12-30T23:35:15Z",
+  "updatedAt": "2026-12-30T23:35:25Z",
+  "pushedAt": "2026-12-30T23:35:21Z",
+  "defaultBranch": "main",
+  "topics": [],
+  "license": "MIT",
+  "owner": {
+    "login": "net-benchmark",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/281995018?v=4",
+    "url": "https://github.com/net-benchmark"
+  },
+  "repository": {
+    "url": "https://github.com/net-benchmark/freelens-extension",
+    "cloneUrl": "https://github.com/net-benchmark/freelens-extension.git",
+    "sshUrl": "git@github.com:net-benchmark/freelens-extension.git"
+  },
+  "packageJson": {
+    "name": "@net-benchmark/freelens-extension",
+    "version": "0.1.0-0",
+    "description": "Benchmark the routes of an Ingress from Freelens, with net-benchmark",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/net-benchmark/freelens-extension.git",
+      "directory": "."
+    },
+    "main": "dist/main.js",
+    "renderer": "dist/renderer.js",
+    "files": [
+      "dist/**/*"
+    ],
+    "engines": {
+      "node": ">= 24.0.0",
+      "freelens": "^2.2.0"
+    },
+    "copyright": "© 2026 net-benchmark contributors",
+    "license": "MIT",
+    "type": "module",
+    "author": {
+      "name": "Joseph Oseh Frank",
+      "url": "https://github.com/frankovo"
+    },
+    "publishConfig": {
+      "access": "public",
+      "registry": "https://registry.npmjs.org/"
+    },
+    "scripts": {
+      "biome": "pnpm dlx @biomejs/biome@2.6.11",
+      "biome:check": "pnpm biome check",
+      "biome:fix": "pnpm biome check --fix",
+      "biome:migrate": "pnpm biome migrate --write",
+      "lint": "pnpm lint:check",
+      "lint:check": "pnpm biome:check",
+      "lint:fix": "pnpm biome:fix",
+      "knip": "pnpm dlx knip@6.56.2 --dependencies --files --no-gitignore --no-config-hints",
+      "knip:check": "pnpm \"/^knip:(?!check\\$)/\"",
+      "knip:development": "pnpm knip",
+      "knip:production": "pnpm knip --production --strict",
+      "test": "pnpm test:unit",
+      "test:unit": "vitest run",
+      "type:check": "pnpm type:check:sources && pnpm type:check:tests && pnpm type:check:tooling && pnpm type:check:environments",
+      "type:check:sources": "tsc -p src/main && tsc -p src/renderer",
+      "type:check:tests": "tsc -p src/tsconfig.json",
+      "type:check:tooling": "tsc -p tsconfig.json",
+      "type:check:environments": "tsc -p environment-tests/tsconfig.main.json && tsc -p environment-tests/tsconfig.renderer.json && tsc -p environment-tests",
+      "build": "vite build && vite build --mode main",
+      "dev": "pnpm \"/^dev:/\"",
+      "dev:main": "vite build --watch --mode main",
+      "dev:renderer": "vite build --watch --no-emptyOutDir",
+      "bump-version": "pnpm version --no-commit-hooks --no-git-checks --no-git-tag-version",
+      "pack:dev": "pnpm bump-version prerelease && pnpm build && pnpm clean:tgz && pnpm pack && pnpm dlx shx@0.4.0 ls \"$PWD/*.tgz\"",
+      "clean": "pnpm clean:dist",
+      "clean:dist": "pnpm dlx shx@0.4.0 rm -rf dist",
+      "clean:dts": "pnpm dlx shx@0.4.0 rm -f \"src/**/*.d.css.ts\" \"src/**/*.d.scss.ts\"",
+      "clean:node_modules": "pnpm dlx shx@0.4.0 rm -rf node_modules",
+      "clean:tgz": "pnpm dlx shx@0.4.0 rm -f \"*.tgz\"",
+      "clean:all": "pnpm \"/^clean:(?!all\\$)/\""
+    },
+    "devDependencies": {
+      "@freelensapp/extensions": "2.2.0",
+      "@testing-library/dom": "10.4.2",
+      "@testing-library/react": "16.3.3",
+      "@types/node": "24.19.5",
+      "@types/react": "19.3.4",
+      "@types/react-dom": "19.3.0",
+      "@vitejs/plugin-react": "6.3.1",
+      "electron": "44.13.3",
+      "esbuild": "0.28.2",
+      "jsdom": "31.3.0",
+      "mobx": "7.1.8",
+      "mobx-react": "10.0.4",
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "sass-embedded": "1.109.0",
+      "typescript": "7.0.2",
+      "vite": "8.4.4",
+      "vitest": "5.1.2"
+    },
+    "keywords": [
+      "freelens",
+      "freelensapp",
+      "extension",
+      "kubernetes",
+      "ingress",
+      "http",
+      "benchmark",
+      "latency"
+    ],
+    "packageManager": "pnpm@12.30.1",
+    "homepage": "https://github.com/net-benchmark/freelens-extension"
+  },
+  "releases": [],
+  "tags": [],
+  "versionHistory": [],
+  "tarFiles": [],
+  "latestRelease": null,
+  "totalReleases": 0,
+  "hasTarFiles": false,
+  "lastScanned": "2026-12-31T03:08:02.209Z"
+}
