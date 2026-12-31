@@ -256,10 +256,10 @@
     "name": "@net-benchmark/freelens-extension",
     "repoName": "freelens-extension",
     "fullName": "net-benchmark/freelens-extension",
-    "description": "Benchmark the routes of an Ingress from Freelens, with net-benchmark",
+    "description": "Check every Ingress of a cluster with net-benchmark: status, latency, TLS and certificates",
     "stars": 0,
     "updatedAt": "2026-12-30T23:35:25Z",
-    "latestVersion": "0.1.0-0",
+    "latestVersion": "0.2.0-0",
     "hasReleases": false,
     "hasTarFiles": false
   },
