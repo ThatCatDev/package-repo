@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2025-04-23T16:59:51Z",
   "updatedAt": "2026-12-17T07:48:43Z",
-  "pushedAt": "2026-12-31T15:10:11Z",
+  "pushedAt": "2027-01-01T16:10:50Z",
   "defaultBranch": "main",
   "topics": [
     "force-graph",
@@ -30,7 +30,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/resource-map-extension",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "description": "Freelens extension to visualize Kubernetes resources and their relations",
     "repository": {
       "type": "git",
@@ -144,6 +144,62 @@
     "packageManager": "pnpm@12.15.0+sha512.b3951d6d6ff4a9f13dc7cf56cd28d2b8eb37dbcc9c68e52e1e1191873ea9f82a017287ab50baadc5ccc494f036c67c0e47eb13608c2fa36f47711b61ea128e61"
   },
   "releases": [
+    {
+      "id": 506647994,
+      "tagName": "v2.1.0",
+      "name": "v2.1.0",
+      "draft": false,
+      "prerelease": false,
+      "createdAt": "2027-01-01T16:10:39Z",
+      "publishedAt": "2027-01-01T16:11:33Z",
+      "body": "Two settings to hide the maps you don't need. This version needs Freelens 2.1.0 or a later 2.x (`engines.freelens: ^2.1.0`), and 2.0.0 stays the release for Freelens 2.0.\n\n### Added\n\n- **Preferences to hide the maps** (#67, asked for in #63). The tab of the extension in the Preferences has a checkbox for the Resources panel of the Workloads Overview and one for the Resources map in the details of an object. Both are on by default, and an open view follows a change right away. The Resource Map page is always there. Thank you @louis-kauer!\n\n### Changed\n\n- Built against `@freelensapp/extensions` 2.1.0 with the stack of Freelens 2.1.0, and the integration tests run against the Freelens `v2.1.0` tag (#48, #62).\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/resource-map-extension\n```\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-resource-map-extension-2.1.0-spdx.json",
+          "size": 194500,
+          "downloadCount": 1,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.1.0/freelensapp-resource-map-extension-2.1.0-spdx.json",
+          "createdAt": "2027-01-01T16:11:32Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-resource-map-extension-2.1.0-spdx.json.sha256",
+          "size": 117,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.1.0/freelensapp-resource-map-extension-2.1.0-spdx.json.sha256",
+          "createdAt": "2027-01-01T16:11:32Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-resource-map-extension-2.1.0.tgz",
+          "size": 326640,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.1.0/freelensapp-resource-map-extension-2.1.0.tgz",
+          "createdAt": "2027-01-01T16:11:32Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-resource-map-extension-2.1.0.tgz.sha256",
+          "size": 111,
+          "downloadCount": 1,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.1.0/freelensapp-resource-map-extension-2.1.0.tgz.sha256",
+          "createdAt": "2027-01-01T16:11:32Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
     {
       "id": 430604044,
       "tagName": "v2.0.0",
@@ -281,6 +337,13 @@
   ],
   "tags": [
     {
+      "name": "v2.1.0",
+      "commitSha": "7b790138b0a7a59e28824da8579900253f984dd0",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-resource-map-extension/commits/7b790138b0a7a59e28824da8579900253f984dd0",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-resource-map-extension/zipball/refs/tags/v2.1.0",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-resource-map-extension/tarball/refs/tags/v2.1.0"
+    },
+    {
       "name": "v2.0.0",
       "commitSha": "ed5f1ad00b1f1b80e8c970c3995112d5476f6af8",
       "commitUrl": "https://api.github.com/repos/freelensapp/freelens-resource-map-extension/commits/ed5f1ad00b1f1b80e8c970c3995112d5476f6af8",
@@ -311,6 +374,13 @@
   ],
   "versionHistory": [
     {
+      "version": "v2.1.0",
+      "name": "v2.1.0",
+      "publishedAt": "2027-01-01T16:11:33Z",
+      "isPrerelease": false,
+      "notes": "Two settings to hide the maps you don't need. This version needs Freelens 2.1.0 or a later 2.x (`engines.freelens: ^2.1.0`), and 2.0.0 stays the release for Freelens 2.0.\n\n### Added\n\n- **Preferences to hide the maps** (#67, asked for in #63). The tab of the extension in the Preferences has a checkbox for the Resources panel of the Workloads Overview and one for the Resources map in the details of an object. Both are on by default, and an open view follows a change right away. The Resource Map page is always there. Thank you @louis-kauer!\n\n### Changed\n\n- Built against `@freelensapp/extensions` 2.1.0 with the stack of Freelens 2.1.0, and the integration tests run against the Freelens `v2.1.0` tag (#48, #62).\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/resource-map-extension\n```\n"
+    },
+    {
       "version": "v2.0.0",
       "name": "v2.0.0",
       "publishedAt": "2026-11-01T13:30:13Z",
@@ -340,6 +410,16 @@
     }
   ],
   "tarFiles": [
+    {
+      "filename": "freelensapp-resource-map-extension-2.1.0.tgz",
+      "releaseTag": "v2.1.0",
+      "releaseName": "v2.1.0",
+      "size": 326640,
+      "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.1.0/freelensapp-resource-map-extension-2.1.0.tgz",
+      "downloadCount": 1,
+      "type": "tar.gz",
+      "createdAt": "2027-01-01T16:11:32Z"
+    },
     {
       "filename": "freelensapp-resource-map-extension-2.0.0.tgz",
       "releaseTag": "v2.0.0",
@@ -382,62 +462,62 @@
     }
   ],
   "latestRelease": {
-    "id": 430604044,
-    "tagName": "v2.0.0",
-    "name": "v2.0.0",
+    "id": 506647994,
+    "tagName": "v2.1.0",
+    "name": "v2.1.0",
     "draft": false,
     "prerelease": false,
-    "createdAt": "2026-11-01T13:29:11Z",
-    "publishedAt": "2026-11-01T13:30:13Z",
-    "body": "The first release for Freelens 2.x. It needs Freelens 2.0.0 or a later 2.x (`engines.freelens: ^2.0.0`), and 1.0.2 stays the release for Freelens 1.6 and later 1.x, which is why this is a major version.\n\n### Changed\n\n- **Ported to the Freelens v2 extension API** (#43): ESM bundles in `dist/` built with Vite after freelens-example-extension, the host's React 19 and mobx 7 with standard decorators, the stylesheet as `dist/renderer.css`, error boundaries around the page, the details maps and the Workloads Overview panel, and one TypeScript program per runtime environment. Built against `@freelensapp/extensions` 2.0.0 with the stack of Freelens 2.0.0; the integration tests run against the Freelens `v2.0.0` tag.\n- **The maps follow the cluster and the namespace filter.** The page and the panel load and watch the stores of Freelens for the selected namespaces, and the map in the details of an object also works when the filter does not select the namespace of the object. A kind that the user may not list is left out, and the maps draw the others.\n- **The whole graph stays inside its canvas** (#47): the first zoom leaves room for the names below the nodes of the bottom row, and a small graph that went past the canvas is zoomed out to fit.\n- Fixed while porting, as they were in 1.x:\n  - a click on a Helm release opens it under Helm > Releases;\n  - an Ingress without rules, with a rule without `http` or with a `resource` backend no longer breaks the maps;\n  - two objects of the same kind and name in two namespaces are two nodes;\n  - the canvas takes the size of its container, so the bottom of the graph is visible;\n  - Ingresses have their tooltip on the page;\n  - the maps of a pod, a Service and an Ingress find the Deployment of a pod in its own namespace only, and a Deployment without `matchLabels` takes no pod;\n  - the legend shows readable names of the kinds.\n- The README has a video demo, screenshots, the authors of the extension and new sections on the supported resources, the features and the limits (#49).\n",
+    "createdAt": "2027-01-01T16:10:39Z",
+    "publishedAt": "2027-01-01T16:11:33Z",
+    "body": "Two settings to hide the maps you don't need. This version needs Freelens 2.1.0 or a later 2.x (`engines.freelens: ^2.1.0`), and 2.0.0 stays the release for Freelens 2.0.\n\n### Added\n\n- **Preferences to hide the maps** (#67, asked for in #63). The tab of the extension in the Preferences has a checkbox for the Resources panel of the Workloads Overview and one for the Resources map in the details of an object. Both are on by default, and an open view follows a change right away. The Resource Map page is always there. Thank you @louis-kauer!\n\n### Changed\n\n- Built against `@freelensapp/extensions` 2.1.0 with the stack of Freelens 2.1.0, and the integration tests run against the Freelens `v2.1.0` tag (#48, #62).\n\n### Install\n\nFrom the Freelens Extensions page, by npm name:\n\n```text\n@freelensapp/resource-map-extension\n```\n",
     "author": {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
     },
     "assets": [
       {
-        "name": "freelensapp-resource-map-extension-2.0.0-spdx.json",
-        "size": 196868,
-        "downloadCount": 4,
+        "name": "freelensapp-resource-map-extension-2.1.0-spdx.json",
+        "size": 194500,
+        "downloadCount": 1,
         "contentType": "application/json",
-        "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0-spdx.json",
-        "createdAt": "2026-11-01T13:30:12Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.1.0/freelensapp-resource-map-extension-2.1.0-spdx.json",
+        "createdAt": "2027-01-01T16:11:32Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-resource-map-extension-2.0.0-spdx.json.sha256",
+        "name": "freelensapp-resource-map-extension-2.1.0-spdx.json.sha256",
         "size": 117,
-        "downloadCount": 4,
+        "downloadCount": 1,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0-spdx.json.sha256",
-        "createdAt": "2026-11-01T13:30:12Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.1.0/freelensapp-resource-map-extension-2.1.0-spdx.json.sha256",
+        "createdAt": "2027-01-01T16:11:32Z",
         "isTarGz": false,
         "isTar": false
       },
       {
-        "name": "freelensapp-resource-map-extension-2.0.0.tgz",
-        "size": 324111,
-        "downloadCount": 61,
+        "name": "freelensapp-resource-map-extension-2.1.0.tgz",
+        "size": 326640,
+        "downloadCount": 1,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0.tgz",
-        "createdAt": "2026-11-01T13:30:12Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.1.0/freelensapp-resource-map-extension-2.1.0.tgz",
+        "createdAt": "2027-01-01T16:11:32Z",
         "isTarGz": true,
         "isTar": false
       },
       {
-        "name": "freelensapp-resource-map-extension-2.0.0.tgz.sha256",
+        "name": "freelensapp-resource-map-extension-2.1.0.tgz.sha256",
         "size": 111,
-        "downloadCount": 19,
+        "downloadCount": 1,
         "contentType": "application/octet-stream",
-        "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.0.0/freelensapp-resource-map-extension-2.0.0.tgz.sha256",
-        "createdAt": "2026-11-01T13:30:12Z",
+        "downloadUrl": "https://github.com/freelensapp/freelens-resource-map-extension/releases/download/v2.1.0/freelensapp-resource-map-extension-2.1.0.tgz.sha256",
+        "createdAt": "2027-01-01T16:11:32Z",
         "isTarGz": false,
         "isTar": false
       }
     ]
   },
-  "totalReleases": 4,
+  "totalReleases": 5,
   "hasTarFiles": true,
-  "lastScanned": "2027-01-01T11:56:12.347Z"
+  "lastScanned": "2027-01-01T19:17:45.819Z"
 }

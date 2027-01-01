@@ -187,13 +187,13 @@
     "hasTarFiles": true
   },
   {
-    "name": "@freelensapp/eso-extension",
+    "name": "freelens-eso-extension",
     "repoName": "freelens-eso-extension",
-    "fullName": "freelensapp/freelens-eso-extension",
+    "fullName": "nidiodolfini/freelens-eso-extension",
     "description": "Freelens extension for External Secrets Operator",
-    "stars": 1,
-    "updatedAt": "2026-11-14T11:36:34Z",
-    "latestVersion": "v2.4.0",
+    "stars": 0,
+    "updatedAt": "2026-11-08T15:10:38Z",
+    "latestVersion": "v2.3.0",
     "hasReleases": true,
     "hasTarFiles": true
   },
@@ -589,7 +589,7 @@
     "description": "Freelens extension to visualize Kubernetes resources and their relations",
     "stars": 14,
     "updatedAt": "2026-12-17T07:48:43Z",
-    "latestVersion": "v2.0.0",
+    "latestVersion": "v2.1.0",
     "hasReleases": true,
     "hasTarFiles": true
   },
