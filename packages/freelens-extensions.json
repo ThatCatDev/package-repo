@@ -9,7 +9,7 @@
   "language": "JavaScript",
   "createdAt": "2026-12-30T14:43:45Z",
   "updatedAt": "2026-12-30T14:44:53Z",
-  "pushedAt": "2026-12-30T17:05:35Z",
+  "pushedAt": "2027-01-02T12:17:38Z",
   "defaultBranch": "main",
   "topics": [],
   "license": null,
@@ -42,7 +42,7 @@
         {
           "name": "freelens-restart-window-0.2.0.tgz",
           "size": 3958,
-          "downloadCount": 5,
+          "downloadCount": 6,
           "contentType": "application/x-gtar",
           "downloadUrl": "https://github.com/sphr2k/freelens-extensions/releases/download/restart-window-v0.2.0/freelens-restart-window-0.2.0.tgz",
           "createdAt": "2026-12-30T17:05:31Z",
@@ -117,7 +117,7 @@
       "releaseName": "Restart Window 0.2.0",
       "size": 3958,
       "downloadUrl": "https://github.com/sphr2k/freelens-extensions/releases/download/restart-window-v0.2.0/freelens-restart-window-0.2.0.tgz",
-      "downloadCount": 5,
+      "downloadCount": 6,
       "type": "tar.gz",
       "createdAt": "2026-12-30T17:05:31Z"
     },
@@ -149,7 +149,7 @@
       {
         "name": "freelens-restart-window-0.2.0.tgz",
         "size": 3958,
-        "downloadCount": 5,
+        "downloadCount": 6,
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/sphr2k/freelens-extensions/releases/download/restart-window-v0.2.0/freelens-restart-window-0.2.0.tgz",
         "createdAt": "2026-12-30T17:05:31Z",
@@ -160,5 +160,5 @@
   },
   "totalReleases": 2,
   "hasTarFiles": true,
-  "lastScanned": "2027-01-02T07:15:15.031Z"
+  "lastScanned": "2027-01-02T14:30:40.053Z"
 }

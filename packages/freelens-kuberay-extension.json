@@ -90,7 +90,7 @@
         {
           "name": "freelens-kuberay-extension-0.1.1.tgz.sha256",
           "size": 103,
-          "downloadCount": 13,
+          "downloadCount": 14,
           "contentType": "application/octet-stream",
           "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.1/freelens-kuberay-extension-0.1.1.tgz.sha256",
           "createdAt": "2026-12-26T12:29:23Z",
@@ -217,7 +217,7 @@
       {
         "name": "freelens-kuberay-extension-0.1.1.tgz.sha256",
         "size": 103,
-        "downloadCount": 13,
+        "downloadCount": 14,
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/vmourikis/freelens-kuberay-extension/releases/download/v0.1.1/freelens-kuberay-extension-0.1.1.tgz.sha256",
         "createdAt": "2026-12-26T12:29:23Z",
@@ -228,5 +228,5 @@
   },
   "totalReleases": 2,
   "hasTarFiles": true,
-  "lastScanned": "2027-01-02T07:15:16.726Z"
+  "lastScanned": "2027-01-02T14:30:41.910Z"
 }
