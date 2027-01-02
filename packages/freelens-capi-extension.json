@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-21T23:04:27Z",
   "updatedAt": "2026-11-21T23:11:37Z",
-  "pushedAt": "2027-01-01T18:36:52Z",
+  "pushedAt": "2027-01-01T22:34:35Z",
   "defaultBranch": "main",
   "topics": [
     "capi",
@@ -31,7 +31,7 @@
   },
   "packageJson": {
     "name": "@freelensapp/capi-extension",
-    "version": "1.0.0-1",
+    "version": "1.0.0-2",
     "description": "Freelens extension for Cluster API",
     "repository": {
       "type": "git",
@@ -170,6 +170,82 @@
   },
   "releases": [
     {
+      "id": 506978968,
+      "tagName": "v1.0.0-2",
+      "name": "v1.0.0-2",
+      "draft": false,
+      "prerelease": true,
+      "createdAt": "2027-01-01T22:34:17Z",
+      "publishedAt": "2027-01-01T22:35:16Z",
+      "body": "The extension of `1.0.0-1` with the corrections of a review of its code, published through the trusted publisher of npm, with the provenance of the package. It is there to try that way, to see that an update keeps the workload clusters that were added to Freelens, and for the last pass over every view and every action in the official Freelens. It has all that `1.0.0` will have but its pictures and its video. It is not the release: `1.0.0` replaces it.\n\nThe corrections:\n\n- **A Cluster that was Healthy** stayed among those that need a look when an object of its provider writes no `Ready` condition. Such an object is now read by the field of its contract, as Cluster API reads it (https://github.com/freelensapp/freelens-capi-extension/pull/187), and a control plane also by its ready replicas (https://github.com/freelensapp/freelens-capi-extension/pull/195).\n- **An open confirmation** goes on from the value that the cluster has now, and says when a pause kept a write out (https://github.com/freelensapp/freelens-capi-extension/pull/189).\n- **Scaling a MachineDeployment** whose rollouts are paused says when its number waits for the resume, when the new Machines are of the old kind, and which go first (https://github.com/freelensapp/freelens-capi-extension/pull/190, https://github.com/freelensapp/freelens-capi-extension/pull/201, https://github.com/freelensapp/freelens-capi-extension/pull/204). Pausing them says when the rollout that is on ends all the same (https://github.com/freelensapp/freelens-capi-extension/pull/201), and the upgrade of a Cluster names a MachineDeployment whose rollouts were paused ahead of it (https://github.com/freelensapp/freelens-capi-extension/pull/202).\n- **The form that creates a Cluster** keeps a pasted text of several lines as it is, and what was typed for a class when another one is chosen (https://github.com/freelensapp/freelens-capi-extension/pull/191), also when its field is turned into JSON (https://github.com/freelensapp/freelens-capi-extension/pull/196, https://github.com/freelensapp/freelens-capi-extension/pull/203).\n- **Deleting, remediating and scaling** say what holds a new Machine back, when none is made in the place of the one that goes, and how long the volumes of a Node, or a workload cluster that does not answer, are waited for (https://github.com/freelensapp/freelens-capi-extension/pull/192, https://github.com/freelensapp/freelens-capi-extension/pull/197, https://github.com/freelensapp/freelens-capi-extension/pull/199, https://github.com/freelensapp/freelens-capi-extension/pull/200, https://github.com/freelensapp/freelens-capi-extension/pull/204).\n- **Management Cluster** opens at its numbers. It opened at its end, at the list of the clusters that need a look (https://github.com/freelensapp/freelens-capi-extension/pull/194).\n\nIt needs Freelens 2.2.0 or a later 2.x release and a management cluster that serves Cluster API at `v1beta2`, which it does from v1.11.\n\nTo try it, enter `@freelensapp/capi-extension@1.0.0-2` on the Extensions page of Freelens.\n",
+      "author": {
+        "login": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "assets": [
+        {
+          "name": "freelensapp-capi-extension-1.0.0-2-cdx.json",
+          "size": 129816,
+          "downloadCount": 2,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-2/freelensapp-capi-extension-1.0.0-2-cdx.json",
+          "createdAt": "2027-01-01T22:35:17Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-capi-extension-1.0.0-2-cdx.json.sha256",
+          "size": 110,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-2/freelensapp-capi-extension-1.0.0-2-cdx.json.sha256",
+          "createdAt": "2027-01-01T22:35:17Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-capi-extension-1.0.0-2-spdx.json",
+          "size": 237103,
+          "downloadCount": 2,
+          "contentType": "application/json",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-2/freelensapp-capi-extension-1.0.0-2-spdx.json",
+          "createdAt": "2027-01-01T22:35:17Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-capi-extension-1.0.0-2-spdx.json.sha256",
+          "size": 111,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-2/freelensapp-capi-extension-1.0.0-2-spdx.json.sha256",
+          "createdAt": "2027-01-01T22:35:17Z",
+          "isTarGz": false,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-capi-extension-1.0.0-2.tgz",
+          "size": 2033935,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-2/freelensapp-capi-extension-1.0.0-2.tgz",
+          "createdAt": "2027-01-01T22:35:17Z",
+          "isTarGz": true,
+          "isTar": false
+        },
+        {
+          "name": "freelensapp-capi-extension-1.0.0-2.tgz.sha256",
+          "size": 105,
+          "downloadCount": 2,
+          "contentType": "application/octet-stream",
+          "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-2/freelensapp-capi-extension-1.0.0-2.tgz.sha256",
+          "createdAt": "2027-01-01T22:35:17Z",
+          "isTarGz": false,
+          "isTar": false
+        }
+      ]
+    },
+    {
       "id": 505735609,
       "tagName": "v1.0.0-1",
       "name": "v1.0.0-1",
@@ -248,6 +324,13 @@
   ],
   "tags": [
     {
+      "name": "v1.0.0-2",
+      "commitSha": "1a98d83f71136b92f7653d71c2c8ee2fd9245ffd",
+      "commitUrl": "https://api.github.com/repos/freelensapp/freelens-capi-extension/commits/1a98d83f71136b92f7653d71c2c8ee2fd9245ffd",
+      "zipballUrl": "https://api.github.com/repos/freelensapp/freelens-capi-extension/zipball/refs/tags/v1.0.0-2",
+      "tarballUrl": "https://api.github.com/repos/freelensapp/freelens-capi-extension/tarball/refs/tags/v1.0.0-2"
+    },
+    {
       "name": "v1.0.0-1",
       "commitSha": "eaab84d11b7e197ab26698433bbca827ca129306",
       "commitUrl": "https://api.github.com/repos/freelensapp/freelens-capi-extension/commits/eaab84d11b7e197ab26698433bbca827ca129306",
@@ -257,6 +340,13 @@
   ],
   "versionHistory": [
     {
+      "version": "v1.0.0-2",
+      "name": "v1.0.0-2",
+      "publishedAt": "2027-01-01T22:35:16Z",
+      "isPrerelease": true,
+      "notes": "The extension of `1.0.0-1` with the corrections of a review of its code, published through the trusted publisher of npm, with the provenance of the package. It is there to try that way, to see that an update keeps the workload clusters that were added to Freelens, and for the last pass over every view and every action in the official Freelens. It has all that `1.0.0` will have but its pictures and its video. It is not the release: `1.0.0` replaces it.\n\nThe corrections:\n\n- **A Cluster that was Healthy** stayed among those that need a look when an object of its provider writes no `Ready` condition. Such an object is now read by the field of its contract, as Cluster API reads it (https://github.com/freelensapp/freelens-capi-extension/pull/187), and a control plane also by its ready replicas (https://github.com/freelensapp/freelens-capi-extension/pull/195).\n- **An open confirmation** goes on from the value that the cluster has now, and says when a pause kept a write out (https://github.com/freelensapp/freelens-capi-extension/pull/189).\n- **Scaling a MachineDeployment** whose rollouts are paused says when its number waits for the resume, when the new Machines are of the old kind, and which go first (https://github.com/freelensapp/freelens-capi-extension/pull/190, https://github.com/freelensapp/freelens-capi-extension/pull/201, https://github.com/freelensapp/freelens-capi-extension/pull/204). Pausing them says when the rollout that is on ends all the same (https://github.com/freelensapp/freelens-capi-extension/pull/201), and the upgrade of a Cluster names a MachineDeployment whose rollouts were paused ahead of it (https://github.com/freelensapp/freelens-capi-extension/pull/202).\n- **The form that creates a Cluster** keeps a pasted text of several lines as it is, and what was typed for a class when another one is chosen (https://github.com/freelensapp/freelens-capi-extension/pull/191), also when its field is turned into JSON (https://github.com/freelensapp/freelens-capi-extension/pull/196, https://github.com/freelensapp/freelens-capi-extension/pull/203).\n- **Deleting, remediating and scaling** say what holds a new Machine back, when none is made in the place of the one that goes, and how long the volumes of a Node, or a workload cluster that does not answer, are waited for (https://github.com/freelensapp/freelens-capi-extension/pull/192, https://github.com/freelensapp/freelens-capi-extension/pull/197, https://github.com/freelensapp/freelens-capi-extension/pull/199, https://github.com/freelensapp/freelens-capi-extension/pull/200, https://github.com/freelensapp/freelens-capi-extension/pull/204).\n- **Management Cluster** opens at its numbers. It opened at its end, at the list of the clusters that need a look (https://github.com/freelensapp/freelens-capi-extension/pull/194).\n\nIt needs Freelens 2.2.0 or a later 2.x release and a management cluster that serves Cluster API at `v1beta2`, which it does from v1.11.\n\nTo try it, enter `@freelensapp/capi-extension@1.0.0-2` on the Extensions page of Freelens.\n"
+    },
+    {
       "version": "v1.0.0-1",
       "name": "v1.0.0-1",
       "publishedAt": "2026-12-31T19:02:11Z",
@@ -265,6 +355,16 @@
     }
   ],
   "tarFiles": [
+    {
+      "filename": "freelensapp-capi-extension-1.0.0-2.tgz",
+      "releaseTag": "v1.0.0-2",
+      "releaseName": "v1.0.0-2",
+      "size": 2033935,
+      "downloadUrl": "https://github.com/freelensapp/freelens-capi-extension/releases/download/v1.0.0-2/freelensapp-capi-extension-1.0.0-2.tgz",
+      "downloadCount": 2,
+      "type": "tar.gz",
+      "createdAt": "2027-01-01T22:35:17Z"
+    },
     {
       "filename": "freelensapp-capi-extension-1.0.0-1.tgz",
       "releaseTag": "v1.0.0-1",
@@ -277,7 +377,7 @@
     }
   ],
   "latestRelease": null,
-  "totalReleases": 1,
+  "totalReleases": 2,
   "hasTarFiles": true,
-  "lastScanned": "2027-01-01T19:18:21.938Z"
+  "lastScanned": "2027-01-02T00:47:38.848Z"
 }

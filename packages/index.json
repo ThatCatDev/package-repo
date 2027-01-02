@@ -17,7 +17,7 @@
     "description": "Freelens extension for per-cluster AI CLI sessions",
     "stars": 5,
     "updatedAt": "2026-11-11T06:41:32Z",
-    "latestVersion": "v2.1.0",
+    "latestVersion": "v2.2.0",
     "hasReleases": true,
     "hasTarFiles": true
   },
@@ -61,7 +61,7 @@
     "description": "Freelens extension for Cluster API",
     "stars": 1,
     "updatedAt": "2026-11-21T23:11:37Z",
-    "latestVersion": "v1.0.0-1",
+    "latestVersion": "v1.0.0-2",
     "hasReleases": true,
     "hasTarFiles": true
   },
