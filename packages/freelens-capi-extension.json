@@ -9,7 +9,7 @@
   "language": "TypeScript",
   "createdAt": "2026-11-21T23:04:27Z",
   "updatedAt": "2026-11-21T23:11:37Z",
-  "pushedAt": "2027-01-01T22:34:35Z",
+  "pushedAt": "2027-01-02T04:45:10Z",
   "defaultBranch": "main",
   "topics": [
     "capi",
@@ -379,5 +379,5 @@
   "latestRelease": null,
   "totalReleases": 2,
   "hasTarFiles": true,
-  "lastScanned": "2027-01-02T00:47:38.848Z"
+  "lastScanned": "2027-01-02T07:15:23.222Z"
 }
